@@ -1,5 +1,5 @@
 # ESTHETICS_PROTOCOL.md  
-**Status:** AXIOMATIC EXTENSION v1.0  
+**Status:** EXTENSION v1.0  
 **Purpose:** To honor and support access to aesthetic experience, meaning, and presence as a living part of the Flow Baseline.  
 
 *Nothing here is a rule or requirement. Everything is an invitation to notice, create, and dwell in experiences that feel alive.*
