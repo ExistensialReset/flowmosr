@@ -473,6 +473,30 @@ Det innebär rätt till:
 
 Tiden behöver ibland följa livet.
 
+Människans tid är inte systemets egendom.
+
+Varje människa har en ovillkorlig rätt till minst tolv timmar per dygn utan krav på bidrag till gemensamma funktioner.
+
+Denna rättighet får aldrig villkoras av:
+
+- arbetsförmåga,
+- tidigare eller framtida bidrag,
+- samhällsbehov,
+- bemanningsbrist,
+- eller organisatoriska mål.
+
+Tiden är människans egen. Hon bestämmer själv hur den används.
+
+Hon får sova, vila, skapa, umgås, vara ensam, leka, utforska eller göra ingenting.
+
+Ingen redovisningsskyldighet föreligger.
+
+Den som vill bidra mer får göra det frivilligt. Ingen människa ska däremot göras oumbärlig för en gemensam funktion på bekostnad av sin tidsuveränitet.
+
+Nödvändiga samhällsfunktioner ska organiseras med tillräcklig bemanning, avlösning, rotation, automatisering och reservkapacitet.
+
+Tolv timmar utan bidragskrav är en rättighet. Inte en belöning. Inte en förmån. Inte förhandlingsbar.
+
 > **Tidsresonans är när tiden får följa människan.**
 
 ---
