@@ -15,7 +15,11 @@ Arbetets organisering ska säkerställa att gemensamma behov tillgodoses med min
 
 ---
 
-Allt liv på Jorden har ett eget skyddsvärde inom Baslinjen, inte enbart ett värde genom sin betydelse för människan. Tiden tillhör människan. Det gemensamma får organisera nödvändigt arbete, men aldrig göra anspråk på människans hela vakna liv. 
+Allt liv på Jorden har ett eget skyddsvärde inom Baslinjen, inte enbart ett värde genom sin betydelse för människan. 
+
+---
+
+Tiden tillhör människan. Det gemensamma får organisera nödvändigt arbete, men aldrig göra anspråk på människans hela vakna liv. 
 
 **TIDSSUVERÄNITET**
 Varje människa har rätt till minst tolv timmar individuell, självbestämd tid per dygn.
@@ -437,7 +441,7 @@ Som referens gäller möjlighet till omkring:
 
 - **7-9 timmars sömn per dygn**.
 
-Människan dessutom ha:
+Människan ska dessutom ha:
 
 - **autonom tid varje dygn**. 
 
@@ -471,11 +475,11 @@ Det innebär rätt till:
 - gemenskap,
 - och förändrad rytm.
 
-Tiden behöver ibland följa livet.
+Tiden behöver ibland följa livet... 
 
 Människans tid är inte systemets egendom.
 
-Varje människa har en ovillkorlig rätt till minst tolv timmar per dygn utan krav på bidrag till gemensamma funktioner.
+Varje människa har en individuell, ovillkorlig rätt till minst tolv timmar per dygn utan krav på bidrag till gemensamma funktioner.
 
 Denna rättighet får aldrig villkoras av:
 
@@ -494,6 +498,8 @@ Ingen redovisningsskyldighet föreligger.
 Den som vill bidra mer får göra det frivilligt. Ingen människa ska däremot göras oumbärlig för en gemensam funktion på bekostnad av sin tidsuveränitet.
 
 Nödvändiga samhällsfunktioner ska organiseras med tillräcklig bemanning, avlösning, rotation, automatisering och reservkapacitet.
+
+Arbetsminimering aldrig får ske på bekostnad av säkerhet, kvalitet, mänsklig kontakt eller ekologisk hållbarhet.
 
 Tolv timmar utan bidragskrav är en rättighet. Inte en belöning. Inte en förmån. Inte förhandlingsbar.
 
