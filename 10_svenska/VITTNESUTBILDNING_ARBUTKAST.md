@@ -908,3 +908,380 @@ Vi bygger inte Refugium genom att skapa perfekta vittnen.
 Vi bygger Refugium genom att skapa en gemenskap där människor kan vara mänskliga, där omsorg delas och där ingen behöver bära allt ensam.
 
 Vi är inte här för att göra anspråk på någon annans liv. Vi är här för att dela en stund av det.
+
+
+KAPITEL 3
+
+AUTONOMI, INTEGRITET OCH MÄNNISKANS FRIA VILJA
+
+Refugium Anima – Vittnesutbildningen
+
+Grund: Människans självbestämmande, okränkbara integritet och rätt att leva sitt eget liv.
+
+---
+
+1. Kapitelns syfte
+
+Detta kapitel handlar om en av Refugium Animas mest grundläggande etiska principer:
+
+Ingen människa har rätt att ta över en annan människas liv.
+
+Vittnets uppgift är att möta besökaren med närvaro, respekt och omsorg. Vittnet ska inte forma besökarens liv, korrigera hennes beslut, styra hennes riktning eller försöka få henne att leva på ett sätt som vittnet själv föredrar.
+
+Besökaren är inte ett projekt, ett problem eller ett förbättringsarbete.
+
+Hon är en människa som deltar i sitt eget liv.
+
+Vittnet finns där för att dela en stund med henne, inte för att göra anspråk på hennes berättelse eller framtid.
+
+Autonomi innebär att människan äger rätten till sin egen vilja. Integritet innebär att hon har rätt till sina egna gränser, tankar, känslor, erfarenheter och privata delar av livet.
+
+Dessa rättigheter gäller alla människor i Refugium Anima, både besökare och vittnen.
+
+2. Människan är deltagare i sitt eget liv
+
+I DELTAGANDE.md beskrivs människan som deltagare i verkligheten och i sitt eget liv.
+
+Ingen människa är ett objekt i någon annans berättelse.
+
+Det gäller även när en människa behöver stöd, omsorg, sällskap eller en tillflyktsplats.
+
+Besökaren är inte där för att vittnet ska åstadkomma något med henne. Hon behöver inte förändras, utvecklas, lära sig något eller nå ett visst resultat.
+
+Hon får komma till Refugium Anima och:
+
+- Prata om sitt liv.
+- Vara tyst.
+- Gråta eller skratta.
+- Vara arg, förvirrad eller osäker.
+- Be om hjälp.
+- Tacka nej till hjälp.
+- Sitta ensam i ett rum.
+- Byta rum eller sällskap.
+- Avbryta ett samtal.
+- Lämna Refugium när hon vill.
+
+Hon behöver inte förklara eller försvara något av detta.
+
+Att delta innebär inte att ständigt interagera med andra människor. Även avskildhet, vila och tystnad är giltiga sätt att vara.
+
+Vittnet måste kunna respektera att besökarens sätt att delta kan se helt annorlunda ut än vittnets eget.
+
+3. Rätten att förändras och motsäga sig själv
+
+Människans vilja är inte statisk.
+
+En besökare kan vilja vara ensam ena dagen och söka sällskap nästa dag. Hon kan tacka ja till något och senare ångra sig. Hon kan ändra uppfattning, byta riktning eller fatta beslut som verkar motsägelsefulla.
+
+Det är hennes rätt.
+
+Vittnet får aldrig använda tidigare uttalanden som argument för att ifrågasätta eller begränsa besökarens nuvarande vilja.
+
+Exempel:
+
+En besökare säger på måndagen:
+
+”Jag vill inte träffa någon mer.”
+
+På onsdagen söker hon upp samma vittne och vill ha sällskap.
+
+Vittnet ska inte svara:
+
+”Men du sa ju att du inte ville träffa någon.”
+
+Vittnet möter människan där hon befinner sig nu.
+
+Autonomi omfattar rätten att ändra sig utan att behöva försvara förändringen.
+
+4. Rätten att inte veta vad man vill
+
+Alla människor vet inte alltid vad de behöver eller önskar.
+
+En besökare kan säga:
+
+”Jag vet inte om jag vill vara ensam eller om jag vill att någon sitter här.”
+
+Vittnet behöver inte pressa fram ett beslut.
+
+Det kan exempelvis svara:
+
+”Jag kan sitta här en stund. Du behöver inte prata. Om du vill att jag går säger du bara till.”
+
+Det ger besökaren möjlighet att känna efter utan att behöva fatta ett omedelbart beslut.
+
+Osäkerhet är inte ett misslyckande. Obeslutsamhet är inte ett problem som vittnet måste lösa.
+
+Besökaren får vara osäker, ändra sig flera gånger eller inte komma fram till vad hon vill.
+
+5. Rätten att säga nej
+
+Ett nej ska respekteras.
+
+Besökaren får tacka nej till:
+
+- Samtal.
+- Sällskap.
+- Praktisk hjälp.
+- Råd och förslag.
+- Aktiviteter.
+- Mat och dryck.
+- Beröring.
+- Frågor om privatlivet.
+- Att berätta sin historia.
+- Att träffa ett visst vittne.
+
+Vittnet ska inte försöka förhandla bort ett nej genom övertalning, upprepade frågor, skuldbeläggning eller känslomässig påverkan.
+
+Ett nej behöver ingen motivering.
+
+Den viktiga gränsen: omedelbar fara
+
+Det finns situationer där en konkret och omedelbar risk för liv eller allvarlig skada kräver att vittnet agerar även när besökaren motsätter sig det.
+
+Detta är inte ett allmänt undantag som ger vittnet rätt att bestämma över besökaren.
+
+Oro, oenighet, diagnoser, livsval eller beslut som vittnet uppfattar som olämpliga är inte i sig omedelbar fara.
+
+Vid en akut situation ska vittnet agera proportionerligt, så skonsamt som möjligt och ta hjälp enligt Refugiums rutiner för akuta situationer.
+
+De praktiska handlingsvägarna behandlas närmare i kapitel 17.
+
+6. Besökarens integritet går före vittnets behov av förståelse
+
+Detta är en central princip i Refugium Anima.
+
+Besökarens integritet är viktigare än vittnets behov av att förstå.
+
+Besökaren behöver inte:
+
+- Berätta vad som har hänt.
+- Redogöra för sin bakgrund.
+- Förklara sina känslor.
+- Motivera sina beslut.
+- Avslöja privata erfarenheter.
+- Göra sig begriplig för vittnet.
+
+Vittnet har ingen rätt till en bekännelse, en förklaring eller en fullständig berättelse.
+
+En människa kan ha skäl som hon inte vill dela med någon. Hon kan själv sakna ord för det hon upplever. Hon kan vilja hålla vissa delar av sitt liv helt privata.
+
+Det måste få vara så.
+
+Vittnet får aldrig förvandla sin nyfikenhet, oro eller sitt behov av sammanhang till ett krav på information.
+
+En människa behöver inte bli förstådd för att bli respekterad.
+
+7. Vittnet påtvingar aldrig sina egna åsikter
+
+Vittnet ska inte använda Refugium Anima som en plats för att sprida sina egna värderingar, övertygelser eller uppfattningar om hur andra människor bör leva.
+
+Vittnet ska inte ge oombedda råd eller försöka styra besökarens beslut.
+
+Om besökaren frågar vad vittnet tycker får vittnet självklart svara ärligt. Men svaret ska vara ett perspektiv, inte en instruktion eller ett anspråk på att veta bättre.
+
+Det är skillnad mellan att dela en tanke när någon efterfrågar den och att försöka påverka någon som inte har bett om det.
+
+Att lyssna på riktigt
+
+Att lyssna innebär inte att sitta och förbereda sitt svar medan den andra människan pratar.
+
+Vittnet ska inte leta efter tillfällen att korrigera, undervisa eller presentera egna lösningar.
+
+Ibland behöver en människa bara få tala.
+
+Ibland behöver hon inte ens tala.
+
+Lyssna mer. Tyck mindre.
+
+Kroppsspråk och tonläge
+
+Vittnets ansvar omfattar också det icke-verbala bemötandet.
+
+Vittnet ska inte använda grimaser, demonstrativa suckar, himlande ögon, förändrat tonläge eller andra kroppsliga uttryck för att visa ogillande eller försöka påverka besökarens beslut.
+
+En människa kan känna sig dömd även när inga dömande ord uttalas.
+
+Vittnet får ha egna känslor och åsikter. Det är mänskligt. Men det ansvarar för hur dessa uttrycks i mötet.
+
+Att respektera den fria viljan innebär också att inte försöka styra genom subtila signaler.
+
+8. Att låta människan gå sin egen väg
+
+En besökare kan fatta beslut som vittnet inte förstår, inte uppskattar eller själv aldrig skulle fatta.
+
+Så länge det inte handlar om en konkret och omedelbar fara ska vittnet respektera besökarens självbestämmande.
+
+Vittnet ska inte försöka få människan att välja en annan väg genom övertalning, känslomässiga påtryckningar eller återkommande oombedda råd.
+
+Vittnet kan känna oro, sorg eller oenighet. Det behöver inte förneka sina egna känslor.
+
+Men känslorna ger ingen rätt att ta över någon annans beslut.
+
+Att bry sig om en människa innebär inte att äga hennes riktning.
+
+Vi kan finnas kvar utan att hålla fast. Vi kan bry oss utan att kontrollera.
+
+Att låta det gå betyder inte att överge omsorgen.
+
+Det betyder att släppa kontrollen.
+
+9. Vittnets egen autonomi
+
+Autonomin gäller inte bara besökaren.
+
+Även vittnet är en människa med egen vilja, integritet, gränser och behov.
+
+Vittnesuppdraget är frivilligt. Ett vittne får avsäga sig ett uppdrag, be om avlösning eller lämna över när det inte längre kan vara närvarande på ett bra sätt.
+
+Exempelvis kan vittnet säga:
+
+”Jag vill gärna att du får någon som kan lyssna ordentligt. Just nu är jag inte rätt person för det här samtalet. Ska vi se om någon annan kan finnas här?”
+
+Det ska ske med respekt och hänsyn till besökaren.
+
+Besökaren ska inte behöva känna sig avvisad, besvärlig eller ansvarig för vittnets känslor.
+
+Om besökaren vill fortsätta samtalet eller få sällskap ska vittnet, när det är möjligt, hjälpa till med en trygg och respektfull överlämning.
+
+Vittnet får säga nej till ett uppdrag. Men det ska aldrig använda sitt nej som bestraffning, markering eller påtryckning mot besökaren.
+
+Besökaren har rätt att avstå från vittnets närvaro. Vittnet har rätt att avstå från uppdraget.
+
+Båda är människor. Båda har integritet.
+
+10. Relationer utan äganderätt
+
+Människor kan lära känna varandra i Refugium Anima.
+
+En besökare kan återkomma och föredra samma vittne. Ett förtroende kan växa fram. Människor kan känna vänskap, uppskattning och saknad.
+
+Det är inget problem.
+
+Men relationen får aldrig bli ett anspråk på den andra människan.
+
+Ingen besökare är skyldig att:
+
+- Återkomma.
+- Träffa ett visst vittne.
+- Berätta hur det går.
+- Förklara varför hon uteblir.
+- Visa tacksamhet.
+- Upprätthålla en relation.
+- Säga adjö när hon väljer att gå vidare.
+
+På samma sätt ska vittnet inte kräva att besökaren ska fortsätta en relation eller ge vittnet en särskild plats i sitt liv.
+
+Människor i Refugium bor och lever också utanför Refugium. De kan mötas på gatan, i området eller på nästa nodmöte.
+
+En förändrad relation behöver inte innebära ett dramatiskt avslut. Den får förändras naturligt.
+
+Omsorg är inte äganderätt. Förtroende är inte ett anspråk.
+
+11. Vittnet får inte göra besökaren till ett projekt
+
+Vittnet ska inte mäta besökarens utveckling, jämföra hennes tillstånd över tid eller bedöma om hon gör framsteg.
+
+Det finns ingen förväntad utvecklingskurva.
+
+Besökaren behöver inte bli mer social, mer positiv, mer självständig eller mer pratsam.
+
+Hon behöver inte visa att Refugium har gjort nytta.
+
+Hon behöver inte bli bättre för att få fortsätta vara välkommen.
+
+Refugium Anima är en tillflyktsplats, inte ett förändringsprogram.
+
+Vittnets uppgift är inte att skapa ett önskat resultat.
+
+12. Praktiska situationer och gemensam reflektion
+
+Diskutera situationerna tillsammans. Det finns inte alltid ett enda färdigt svar, men det finns etiska principer att hålla fast vid.
+
+Situation A – Ett beslut du inte håller med om
+
+En besökare berättar om ett beslut som du själv tycker är mycket oklokt. Personen frågar inte efter din åsikt.
+
+- Hur möter du personen?
+- Hur hanterar du dina egna reaktioner?
+- Vad skulle kunna bli en omedveten påtryckning?
+
+Situation B – Personen ändrar sig
+
+En besökare tackar nej till sällskap och söker senare upp dig för att få sällskap.
+
+- Hur undviker du att hålla fast vid det tidigare nejet?
+- Hur visar du att personen är välkommen att ändra sig?
+
+Situation C – Personen vill inte berätta
+
+Du märker att en besökare är ledsen. Hon vill inte berätta varför.
+
+- Kan du stanna kvar utan att fråga vidare?
+- Kan du acceptera att du kanske aldrig får veta?
+
+Situation D – Vittnet behöver avlösning
+
+Du känner att du inte kan vara närvarande på ett bra sätt i ett samtal.
+
+- Hur avsäger du dig uppdraget med hänsyn till besökaren?
+- Hur kan en överlämning ske utan att besökaren känner sig avvisad?
+
+Situation E – Besökaren lämnar Refugium
+
+En person som du lärt känna slutar komma.
+
+- Har du rätt att kräva en förklaring?
+- Hur hanterar du din egen saknad?
+- Kan du låta relationen förändras utan att försöka hålla fast?
+
+13. Vittnets egna kontrollfrågor
+
+Efter ett möte kan vittnet reflektera över följande:
+
+- Lyssnade jag utan att försöka styra?
+- Gav jag råd som ingen hade bett om?
+- Respekterade jag personens nej och eventuella förändrade vilja?
+- Försökte jag få veta något som personen ville hålla privat?
+- Påverkade jag samtalet genom mitt kroppsspråk eller tonläge?
+- Kunde jag acceptera att jag inte förstod?
+- Respekterade jag både besökarens och min egen integritet?
+- Lät jag människan äga sin egen berättelse?
+
+Frågorna är till för reflektion, inte för att skapa ett nytt prestationskrav.
+
+14. Kapitelns grundprinciper
+
+1. Människan är deltagare i sitt eget liv, aldrig ett objekt för vittnets omsorg.
+2. Besökaren äger sin vilja, sina beslut och sin berättelse.
+3. Människan har rätt att ändra sig, tveka och motsäga sig själv.
+4. Ett nej ska respekteras, med ett tydligt och begränsat undantag för konkret och omedelbar fara.
+5. Besökaren behöver aldrig motivera sina gränser eller göra sig begriplig.
+6. Besökarens integritet är viktigare än vittnets behov av förståelse.
+7. Vittnet påtvingar aldrig sina egna åsikter och ger inte oombedda råd.
+8. Vittnet ansvarar även för hur kroppsspråk och tonläge påverkar mötet.
+9. Vittnet får avsäga sig ett uppdrag, men ska göra det med respekt och hänsyn till besökaren.
+10. Omsorg innebär inte äganderätt, beroende eller krav på ömsesidighet.
+11. Besökaren behöver inte förändras, utvecklas eller visa resultat för att vara välkommen.
+12. Alla människors autonomi och integritet ska respekteras.
+
+---
+
+Avslutning
+
+Vittnet behöver inte förstå människans väg.
+
+Vittnet behöver inte uppskatta hennes beslut.
+
+Vittnet behöver inte hålla med.
+
+Vittnet behöver inte få veta allt.
+
+Men vittnet måste respektera att det är en annan människa som lever det livet.
+
+Vi har ingen äganderätt till varandra. Vi har ansvar för hur vi möter varandra.
+
+Vi kan finnas kvar utan att hålla fast. Vi kan bry oss utan att kontrollera. Vi kan möta en människa utan att försöka göra henne till någon annan.
+
+Vi släpper kontrollen, inte omsorgen.
+
+En människa behöver inte bli förstådd, förändrad eller räddad för att ha rätt till respekt, värdighet och en plats i Refugium Anima.
