@@ -10,7 +10,22 @@ Baslinjen måste upprätthållas genom verkligt arbete. Människan behöver aldr
 
 --- 
 
-Allt liv på Jorden har ett eget skyddsvärde inom Baslinjen, inte enbart ett värde genom sin betydelse för människan.
+
+Arbetets organisering ska säkerställa att gemensamma behov tillgodoses med minsta nödvändiga mänskliga arbetsinsats, utan att människans värde, rättigheter eller tillgång till Baslinjen villkoras av hennes bidrag.
+
+---
+
+Allt liv på Jorden har ett eget skyddsvärde inom Baslinjen, inte enbart ett värde genom sin betydelse för människan. Tiden tillhör människan. Det gemensamma får organisera nödvändigt arbete, men aldrig göra anspråk på människans hela vakna liv. 
+
+**TIDSSUVERÄNITET**
+Varje människa har rätt till minst tolv timmar individuell, självbestämd tid per dygn.
+
+Denna tid får inte disponeras av Flow, arbetsorganisationer eller gemensamma verksamheter.
+Nödvändiga samhällsfunktioner ska organiseras med tillräcklig bemanning, avlösning, rotation och tekniskt stöd så att ingen människas tidsmässiga suveränitet blir beroende av att någon annan avstår från sin.
+
+Människan får bidra mer om hon vill. Hon får skapa, arbeta, forska och engagera sig så mycket hon själv önskar.
+
+Bidrag är frivilligt. Fri tid är en rättighet.
 
 ---
 
