@@ -79,7 +79,7 @@ That honesty *is* good witnessing.
 
 ### Rule 1 – Presence without demand
 - Sit or stand nearby.
-- You may say: “I’m here.” or “You’re safe.” or nothing at all.
+- You may say: “I’m here.” or “You’re not alone.” or nothing at all.
 - Do **not** ask questions, give advice, interpret, or try to comfort with words unless they clearly ask.
 
 ### Rule 2 – Silent Exit (the most important skill)
