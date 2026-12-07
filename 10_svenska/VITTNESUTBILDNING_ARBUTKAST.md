@@ -2594,4 +2594,560 @@ Vittnet ska kunna möta människan med kunskap, närvaro och respekt. Ibland inn
 Och ibland innebär det viktigaste att inte göra någonting alls – utan att stanna kvar och låta människan få vara människa.
 
 
+Kapitel 6 – Tystnad, kroppsspråk och kommunikation
+
+Vittnesutbildning för Refugium Anima
+
+---
+
+6.1 Syftet med kapitlet
+
+Kommunikation är mycket mer än talade ord. Människor kommunicerar genom rörelser, blickar, ansiktsuttryck, ljud, skrift, kroppshållning, handlingar och tystnad.
+
+Ibland vill en människa prata. Ibland vill hon inte prata alls. Ibland vill hon ha sällskap utan att behöva föra ett samtal. Det kan också hända att människor sitter tillsammans och samtalet gradvis klingar av. Sorlet lägger sig och en gemensam tystnad uppstår.
+
+Det behöver inte betyda att något är fel. Det kan vara precis så som människorna i rummet vill ha det.
+
+Vittnets uppgift är inte att få människor att prata, tolka varje rörelse eller försöka förstå sådant som gästen inte själv vill berätta.
+
+Vittnets uppgift är att vara uppmärksamt, tillgängligt och lyhört, samtidigt som gästens integritet och självbestämmande respekteras.
+
+Vi utbildar inte människor i att bli professionella på att vara människor.
+
+Vi ger dem kunskap och trygghet att möta andra medmänniskor med respekt, värme, omdöme och närvaro.
+
+6.2 Välkomnandet – grunden för fortsatt kommunikation
+
+Det första mötet har betydelse. En gäst som kommer till Refugium ska få ett tydligt och vänligt välkomnande.
+
+Vittnet ska:
+
+- presentera sig med namn,
+- önska gästen välkommen,
+- visa eller berätta var dryck finns,
+- visa var det finns sittplatser,
+- erbjuda en rundvandring om gästen inte känner till lokalerna,
+- berätta att vittnen finns tillgängliga om gästen önskar sällskap eller praktisk hjälp.
+
+Ett välkomnande kan exempelvis låta så här:
+
+”Hej och välkommen! Jag heter … Här finns kaffe, te och vatten, och du får gärna välja vilken sittplats du vill. Vill du att jag visar dig runt? Jag finns här om du vill ha sällskap en stund. Vi behöver inte prata om du inte vill.”
+
+Det ska vara enkelt och naturligt. Gästen ska inte behöva svara på en mängd frågor eller redogöra för varför hen har kommit.
+
+Vittnet kan också säga:
+
+”Du behöver inte ropa på mig. Jag finns här borta, och du får gärna komma till mig när du vill.”
+
+Det ger gästen möjlighet att själv ta initiativ till kontakt.
+
+Ett välkomnande innebär inte att gästen måste delta i något. Det är en inbjudan till en plats där människan själv bestämmer över sin tid, sitt utrymme och sitt deltagande.
+
+6.3 Frivillighet – ett nej ska alltid kunna vara ett nej
+
+Alla erbjudanden i Refugium ska vara frivilliga.
+
+Vittnet får erbjuda kaffe, sällskap, rundvandring, en plats i trädgården eller något annat som kan vara till hjälp. Gästen ska alltid kunna tacka ja eller nej utan att behöva förklara sitt beslut.
+
+Exempel på enkla erbjudanden:
+
+- ”Vill du ha en kopp kaffe?”
+- ”Vill du ha lite sällskap en stund?”
+- ”Är det okej om jag hämtar en stol och sätter mig här lite?”
+- ”Vill du att jag visar dig var de olika rummen finns?”
+- ”Skulle du vilja följa med ut i Sinnesträdgården?”
+- ”Vill du hellre vara för dig själv just nu?”
+
+Ett nej får aldrig leda till att vittnet blir avvisande, besviket, irriterat eller mindre vänligt.
+
+Gästen ska inte behöva trösta vittnet, förklara sitt beslut eller känna ansvar för vittnets känslor.
+
+Ett nej idag behöver inte betyda nej imorgon. Gästen får ändra sig när som helst.
+
+Vittnet kan erbjuda kontakt igen vid ett senare tillfälle. Det får däremot aldrig bli tjat, påtryckning eller ett försök att nöta ner ett nej.
+
+Erbjudanden får vara återkommande. Förväntningar får aldrig bli det.
+
+Vittnen är människor och kan naturligtvis ha egna känslor och reaktioner. Men de ansvarar för att hantera dessa utan att belasta gästen. Om ett möte väcker egna känslor får vittnet söka stöd hos en kollega.
+
+En gäst ska aldrig behöva betala för ett erbjudande med sin tacksamhet, sitt deltagande eller sin uppmärksamhet.
+
+6.4 Tystnad är också en del av kommunikationen
+
+Tystnad kan betyda många olika saker.
+
+En människa kan vara tyst för att hon:
+
+- vill vara ensam,
+- vill ha sällskap utan samtal,
+- behöver tid att tänka,
+- inte vet vad hon ska säga,
+- är trött,
+- är ledsen eller orolig,
+- har svårt att hitta orden,
+- inte vill svara på en fråga,
+- kommunicerar på andra sätt än genom tal.
+
+Det kan också vara så att tystnaden inte betyder någonting särskilt.
+
+Vittnet behöver inte lösa tystnaden eller göra den begriplig.
+
+Vi behöver inte förstå en människas tystnad för att respektera den.
+
+Den gemensamma tystnaden
+
+I ett gemensamt rum kan samtal och sorl gradvis klinga av. Någon fortsätter läsa. Någon dricker kaffe. Någon tittar ut genom fönstret. Någon målar eller ägnar sig åt något annat.
+
+Tystnaden uppstår av sig själv.
+
+Vittnet behöver inte börja prata för att fylla tomrummet. Det behöver inte starta en ny aktivitet eller fråga om alla mår bra bara för att det blivit tyst.
+
+Det kan vara gott att sitta tillsammans utan att samtalet behöver bära relationen.
+
+Tystnad som kravlös närvaro
+
+En särskilt värdefull form av närvaro är att vittnet ägnar sig åt något stillsamt i närheten av gästerna.
+
+Det kan exempelvis vara att:
+
+- måla eller teckna i ett eget block,
+- sticka eller brodera,
+- lösa korsord eller sudoku,
+- läsa,
+- arbeta med något annat som vittnet själv tycker om.
+
+Detta är inte en aktivitet som gästen förväntas delta i.
+
+Vittnet är tillgängligt, men inte påträngande. Gästen kan bli nyfiken, ställa frågor, titta på det som görs, delta eller fortsätta med sitt eget.
+
+Kontakten får uppstå naturligt.
+
+Vittnet behöver inte vara den som håller samtalet vid liv. Ibland är det viktigaste vittnet gör att låta samtalet få dö ut i fred.
+
+Att erbjuda sällskap igen
+
+Om en gäst har valt att sitta ensam en längre stund kan vittnet efter ungefär en timme erbjuda sällskap på nytt.
+
+Exempelvis:
+
+”Stina, vill du ha lite sällskap en stund?”
+
+Eller:
+
+”Är det okej om jag hämtar en stol och sätter mig här lite och pysslar med mitt?”
+
+Vittnet kan då hämta sin stickning, sitt broderi, skissblock eller något annat som det tycker om att ägna sig åt.
+
+Det kan skapa en kravlös möjlighet till gemenskap.
+
+En timme är en ungefärlig riktlinje, inte en tidsgräns. Vittnet använder sitt omdöme och tar hänsyn till gästens önskemål och situation.
+
+Gästen behöver aldrig acceptera erbjudandet.
+
+6.5 Att öva på tystnad
+
+Att förstå tystnad teoretiskt är inte samma sak som att kunna vara tyst tillsammans med en annan människa.
+
+Vittnen behöver få praktisk erfarenhet av att vara närvarande utan att prata, fråga, underhålla eller försöka åstadkomma någonting.
+
+Därför ska utbildningen innehålla en gemensam tystnadsövning på minst 30 minuter.
+
+Deltagarna sitter tillsammans i tystnad under hela övningen.
+
+De behöver inte ha ögonkontakt, sitta blickstilla eller försöka skapa någon särskild stämning. De får sitta bekvämt och inta en naturlig kroppshållning.
+
+Efteråt följer gemensam reflektion.
+
+Frågor att fundera över:
+
+- När började tystnaden kännas bekväm eller obekväm?
+- Fick jag lust att börja prata?
+- Varför ville jag i så fall prata?
+- Kände jag ett behov av att kontrollera hur den andra mådde?
+- Kunde jag låta den andra vara utan att tolka varje rörelse?
+- Kunde jag vara närvarande utan att kräva respons?
+- Vad lärde jag mig om min egen relation till tystnad?
+
+Övningen ska inte bedöma vem som är bäst på att vara tyst. Syftet är att deltagarna ska upptäcka sina egna reaktioner och förstå att närvaro inte kräver samtal.
+
+Denna övning hör till vittnesutbildningen. Den får aldrig göras till ett krav på gästerna.
+
+Det är vittnet som ska lära sig att tåla tystnaden. Gästen ska inte behöva anpassa sig till vittnets utbildning.
+
+6.6 Kroppsspråk – information, inte facit
+
+Människor kommunicerar också genom kroppen.
+
+Vittnet kan uppmärksamma kroppshållning, rörelser, ansiktsuttryck och andra synliga uttryck. Men det måste vara försiktigt med att dra slutsatser om vad dessa betyder.
+
+Samma beteende kan ha många olika förklaringar.
+
+Exempel:
+
+Det vittnet ser| Möjliga förklaringar
+Personen tittar bort| Koncentration, trötthet, obehag eller personlig vana
+Personen korsar armarna| Bekväm sittställning, kyla eller behov av att skydda sitt utrymme
+Personen går fram och tillbaka| Tankeverksamhet, rastlöshet, smärta eller behov av rörelse
+Personen ler| Glädje, artighet, nervositet eller ett sätt att hantera situationen
+Personen gråter| Sorg, lättnad, frustration, smärta eller flera känslor samtidigt
+Personen sitter helt stilla| Vila, koncentration, rädsla eller utmattning
+Personen skakar| Kyla, rädsla, smärta, kroppsliga besvär eller andra orsaker
+
+Kroppsliga uttryck kan också påverkas av funktionsnedsättningar, neurologiska förutsättningar, mediciner, sjukdom, smärta, trötthet och sinnesintryck.
+
+Det finns inga universella regler för hur en människa ska se ut när hon är glad, ledsen, rädd eller trygg.
+
+Vittnen ska därför inte utbildas till amatörpsykologer eller kroppsspråksexperter.
+
+En grundregel är:
+
+Beskriv det du ser. Fråga om det du undrar. Bestäm inte vad den andra känner.
+
+Exempel:
+
+I stället för:
+
+”Du är rädd.”
+
+Kan vittnet säga:
+
+”Jag märker att du tittar mycket mot dörren. Vill du sitta någon annanstans, eller känns det bra här?”
+
+I stället för:
+
+”Du verkar arg.”
+
+Kan vittnet säga:
+
+”Jag märker att du rör dig ganska mycket. Vill du ha mer utrymme?”
+
+Vittnet behöver inte alltid kommentera det som observeras. Ibland är det bäst att bara låta gästen vara.
+
+6.7 Trygghetsorientering och personligt utrymme
+
+Människor kan ha olika behov av att kunna se dörrar, fönster och utgångar.
+
+En gäst kanske väljer en plats med ryggen mot en stadig vägg och god uppsikt över rummets öppningar.
+
+Det kan exempelvis hänga samman med tidigare erfarenheter av hot, våld, krig eller flykt. Det kan också bero på ångest, rädsla, otrygghet i en ny miljö eller personlig vana.
+
+Det behöver inte betyda något av detta.
+
+Vittnet ska inte försöka ta reda på gästens bakgrund eller dra slutsatser om personens liv utifrån var hen väljer att sitta.
+
+Det kan i stället erbjuda valmöjligheter:
+
+”Vill du sitta här, eller skulle du föredra en plats där du ser dörren lite bättre?”
+
+Det är viktigt att gäster får välja sittplatser som känns trygga för dem, så långt lokalernas utformning och säkerhet tillåter.
+
+Skyddsägget och avstånd
+
+Skyddsägget kan användas som en pedagogisk riktlinje för personligt utrymme.
+
+Vittnet bör som utgångspunkt hålla minst en armslängds avstånd till gästen.
+
+Det är inte en exakt eller universell regel. Vissa människor behöver större avstånd, andra vill själva komma närmare. Vittnet får försöka känna av situationen och vara uppmärksamt på gästens önskemål.
+
+Det är också viktigt att tänka på att en armslängd kan upplevas olika beroende på hur människor befinner sig i förhållande till varandra. En person som sitter i rullstol kan exempelvis uppleva att någon som står över personen kommer mycket nära. När man pratar med någon i rullstol är det schysst att sätta sig på huk eller på en stol så man pratar ansikte mot ansikte. 
+
+Vittnet ska inte kliva in i gästens personliga utrymme utan anledning.
+
+Skyddsägget påminner oss om att varje människa har ett eget utrymme omkring sig som ska respekteras.
+
+6.8 Att inte kategorisera människor
+
+Observationer av kroppsspråk, rörelser och val av plats får aldrig användas för att värdera gäster eller dela in dem i grupper.
+
+En människa som vill ha uppsikt över utgångar är inte automatiskt farlig. En människa som talar högt är inte automatiskt aggressiv. En människa som undviker ögonkontakt är inte oärlig.
+
+Vittnet ska inte tänka:
+
+”Den där personen tillhör en farlig grupp. Honom måste vi vara försiktiga med.”
+
+Det är inte vittnets uppgift att bedöma en människas status, grupptillhörighet eller människovärde.
+
+Vi observerar beteenden för att kunna anpassa vårt eget bemötande och erbjuda en tryggare miljö.
+
+Vi kategoriserar inte människor.
+
+6.9 Kommunikation är mer än tal
+
+Alla människor kommunicerar inte genom tal, och alla använder inte tal på samma sätt.
+
+Kommunikation kan ske genom:
+
+- tal,
+- skrift,
+- tecken och gester,
+- ansiktsuttryck,
+- kroppsrörelser,
+- bilder och symboler,
+- kommunikationshjälpmedel,
+- ljud och musik,
+- pekningar och konkreta val,
+- blickar och pauser.
+
+En person som inte talar saknar inte kommunikation.
+
+En person som talar mycket behöver inte automatiskt ha lätt att förstå eller ta emot information.
+
+Vittnet ska vara berett att anpassa sin kommunikation och erbjuda olika sätt att uttrycka sig.
+
+Exempel:
+
+”Vill du berätta, skriva, visa eller peka? Du får själv välja.”
+
+Vittnet ska ge tid för svar. Det ska inte ställa flera frågor efter varandra eller upprepa och omformulera en fråga så snabbt att gästen inte hinner bearbeta den.
+
+Om vittnet inte förstår kan det säga:
+
+”Jag förstår inte riktigt än. Kan du hjälpa mig att förstå?”
+
+Det är inte gästens ansvar att vara lätt att förstå. Kommunikation är ett gemensamt ansvar.
+
+6.10 Hörsel, ljud och samtalsmiljö
+
+Att höra ljud är inte samma sak som att uppfatta och förstå vad någon säger.
+
+Människor kan ha hörselnedsättning, tinnitus, ljudkänslighet eller svårigheter att sortera flera samtidiga ljud.
+
+Bakgrundssorl, flera röster, dålig akustik och otydligt tal kan göra kommunikationen svår.
+
+Vittnet bör därför tänka på att:
+
+- tala tydligt och naturligt,
+- se till att gästen kan se ansiktet om det underlättar,
+- inte ropa automatiskt,
+- undvika att tala från ett annat rum,
+- minska bakgrundsljud om gästen önskar det,
+- ge gästen tid att svara,
+- fråga hur personen föredrar att kommunicera.
+
+Om en gäst inte svarar behöver det inte betyda att personen ignorerar vittnet.
+
+Refugium ska inte förutsätta att alla människor trivs i samma ljudmiljö. Vissa uppskattar sorl och gemenskap, andra behöver lugnare miljöer.
+
+Tystnad behöver inte betyda total ljudlöshet. Ett svagt porlande vatten, fågelsång eller ett vindspel kan vara behagligt för vissa, medan andra föredrar att slippa ljud helt.
+
+Det viktiga är att det finns valmöjligheter.
+
+6.11 Röst, tonfall och samtalstempo
+
+Hur något sägs kan påverka hur det uppfattas.
+
+Vittnet bör tala med ett naturligt och respektfullt tonfall. Det ska inte tala nedlåtande, överdrivet pedagogiskt eller som om gästen vore ett barn.
+
+Det ska också vara uppmärksamt på samtalstempot.
+
+Vissa människor behöver längre tid för att formulera ett svar. Andra behöver få tänka färdigt innan nästa fråga kommer.
+
+Vittnet ska inte prata över gästen eller föra samtal om gästen med andra medan personen sitter bredvid.
+
+Ett högt tonläge betyder inte automatiskt att någon är aggressiv. Ett lågt tonläge betyder inte automatiskt att någon är lugn.
+
+Ironi och humor kan vara uppskattat i vissa möten, men vittnet behöver vara lyhört för hur det tas emot.
+
+6.12 När ord och kroppsliga uttryck inte verkar stämma överens
+
+Ibland säger en människa att allt är bra samtidigt som hon gråter. En annan kanske skrattar när hon berättar om något mycket svårt.
+
+Vittnet ska inte bestämma att orden är fel och kroppsspråket avslöjar sanningen.
+
+Människor kan uttrycka sig på många sätt. Skratt kan förekomma tillsammans med sorg, rädsla eller obehag. Gråt behöver inte betyda att någon vill ha tröst.
+
+Om gästen säger att allt är bra kan vittnet ta personen på orden:
+
+”Okej. Jag finns här om du skulle vilja prata senare.”
+
+Om det känns lämpligt kan vittnet fråga:
+
+”Vill du ha sällskap, eller vill du helst vara för dig själv?”
+
+Gästens egna ord och önskemål ska respekteras. Kroppsspråk ensamt ger inte vittnet rätt att åsidosätta gästens självbestämmande.
+
+Om det däremot finns konkreta tecken på akut fara följer vittnet Refugiums säkerhetsrutiner.
+
+6.13 Beröring och kroppsliga gränser
+
+Beröring kan vara ett sätt att visa omtanke och närhet, men kan också upplevas som obehaglig eller hotfull.
+
+En hand på axeln, en kram eller att hålla någon i handen kan vara välkommet för en person och helt fel för en annan.
+
+Att någon gråter, är rädd eller har svårt att prata innebär inte att personen vill bli berörd.
+
+Vittnet ska fråga innan det tar fysisk kontakt.
+
+Ett ja gäller den beröring som personen har godkänt. Det kan ändras när som helst.
+
+Vittnet ska också vara försiktigt med sin placering i rummet. Det ska inte ställa sig så att gästen känner sig instängd, blockera en utgång eller tränga in personen i ett hörn.
+
+Gästen ska kunna välja avstånd och röra sig fritt.
+
+Vid praktisk fysisk hjälp, exempelvis förflyttningar eller hjälp med kläder, krävs både samtycke och rätt kompetens.
+
+6.14 När kommunikation misslyckas
+
+Missförstånd händer. Vittnet kan uttrycka sig otydligt, gästen kan uppfatta något på ett annat sätt än det var avsett, eller så kan situationen vara svår att kommunicera i.
+
+Vittnet ska kunna stanna upp och försöka igen.
+
+Det kan säga:
+
+”Jag tror att jag uttryckte mig otydligt. Jag försöker igen.”
+
+Eller:
+
+”Jag tror att jag missförstod dig. Vill du försöka förklara på ett annat sätt?”
+
+Om gästen blir irriterad över något vittnet har sagt eller gjort ska vittnet inte automatiskt börja försvara sig.
+
+Det kan lyssna, försöka förstå och be om ursäkt när det är befogat.
+
+Vittnet behöver inte alltid förstå allt. Det viktiga är att vara berett att lyssna och rätta till missförstånd utan att lägga skulden på gästen.
+
+6.15 Den ofärdiga ateljén och Sinnesträdgården
+
+Miljön kan erbjuda möjligheter till kontakt utan att kräva samtal.
+
+Den ofärdiga ateljén kan vara ett sådant exempel. En gäst som inte vill prata kanske själv vill prova att arbeta med lera, färg eller något annat material.
+
+Självtorkande lera och enkel akrylfärg kan vara praktiska materialval.
+
+Men skapandet ska alltid vara frivilligt. Gästen behöver inte färdigställa något, visa upp något eller ens börja skapa. Det går bra att bara titta på materialen.
+
+Sinnesträdgården kan vara en annan möjlighet för den som vill lämna det gemensamma rummet en stund.
+
+Där kan exempelvis finnas porlande vatten, en liten fontän, växter, stenar och kristaller, vindspel med mjuka ljud, färgat glas som fångar solljuset och fågelbord.
+
+Trädgården kan vara en plats för en utflykt tillsammans med ett vittne, men också en plats där gästen får sitta ensam om det är tryggt och praktiskt möjligt.
+
+Det behöver inte finnas något mål med vistelsen där.
+
+Den ofärdiga ateljén och Sinnesträdgården beskrivs mer utförligt i kapitlet om Refugiums rum och miljöer. Här är poängen att visa hur en miljö kan erbjuda andra former av gemenskap än samtal.
+
+6.16 Överlämning och fortsatt närvaro
+
+Ett vittne kan behöva gå på rast, avsluta sitt arbetspass eller lämna över till en kollega.
+
+Om en gäst har önskat sällskap är det viktigt att övergången sker på ett respektfullt sätt.
+
+Vittnet kan i god tid uppmärksamma en kollega:
+
+”Jag sitter här med en gäst som gärna ville ha sällskap. Jag går på rast om fem minuter. Kan du vara tillgänglig och fråga om gästen vill att du sitter här en stund?”
+
+När det är möjligt bör vittnet presentera kollegan för gästen och låta gästen själv avgöra om hen vill ha fortsatt sällskap.
+
+Exempel:
+
+”Jag ska snart gå på rast. Det här är … som arbetar här också. Vill du att hen sitter kvar en stund, eller vill du hellre vara själv?”
+
+Gästen ska inte behöva känna sig övergiven eller bli föremål för en intern diskussion som hen inte får vara delaktig i.
+
+Om gästen hellre vill vara ensam ska det respekteras.
+
+6.17 Praktiska utbildningsövningar
+
+Kunskap ska inte stanna vid teori. Vittnen ska ha fått möjlighet att förstå, se, pröva och reflektera över de verktyg de förväntas kunna använda.
+
+Övningarna ska vara en del av utbildningen. De ska inte innebära att deltagare tvingas berätta om privata erfarenheter, bli berörda eller delta i känslomässigt laddade rollspel.
+
+Övning 1 – Gemensam tystnad
+
+Deltagarna sitter tillsammans i tystnad i minst 30 minuter.
+
+Efteråt reflekterar gruppen över sina reaktioner och erfarenheter.
+
+Övning 2 – Kravlös närvaro
+
+Deltagarna övar på att sitta i närheten av varandra och ägna sig åt en egen stillsam sysselsättning.
+
+Syftet är att uppleva skillnaden mellan att erbjuda kontakt och att kräva kontakt.
+
+Övning 3 – Observation och tolkning
+
+Deltagarna får beskriva olika kroppsliga uttryck och skilja mellan vad de faktiskt observerar och vad de antar.
+
+Exempel:
+
+- Observation: Personen tittar mot dörren.
+- Tolkning: Personen är rädd.
+- Fråga: ”Vill du sitta någon annanstans?”
+
+Övning 4 – Avstånd och placering
+
+Deltagarna provar olika placeringar i ett rum och reflekterar över hur avstånd, sittställning och placering i förhållande till dörrar påverkar upplevelsen.
+
+Skyddsägget används som utgångspunkt för att diskutera personligt utrymme.
+
+Övning 5 – Att erbjuda utan att förvänta sig
+
+Deltagarna tränar på att erbjuda kaffe, sällskap, rundvandring och andra enkla möjligheter.
+
+De övar också på att ta emot ett nej med oförändrad vänlighet.
+
+Övning 6 – Olika sätt att kommunicera
+
+Deltagarna får prova att förmedla och ta emot enkel information genom exempelvis skrift, bilder, symboler och gester.
+
+Syftet är att öka förståelsen för att kommunikation inte är beroende av tal.
+
+Övning 7 – Missförstånd och omtag
+
+Deltagarna övar på att stanna upp, be om förtydligande och ta ansvar för sin egen kommunikation.
+
+Ingen ska behöva spela upp traumatiska eller personligt utlämnande situationer.
+
+Efter varje övning ska det finnas utrymme för gemensam reflektion.
+
+6.18 Sammanfattande principer
+
+Ett vittne ska komma ihåg:
+
+1. Välkomna gästen och presentera dig.
+2. Visa var dryck, sittplatser och viktiga utrymmen finns.
+3. Erbjud en rundvandring om gästen inte känner till lokalerna.
+4. Berätta att du finns tillgänglig om gästen önskar sällskap.
+5. Kom ihåg att sällskap inte behöver innebära samtal.
+6. Låt gemensam tystnad uppstå utan att känna behov av att fylla den.
+7. Erbjud kontakt utan att förvänta dig ett ja.
+8. Respektera nej utan att ta det personligt.
+9. Använd minst en armslängds avstånd som utgångspunkt och var lyhörd för gästens personliga utrymme.
+10. Observera utan att kategorisera eller dra förhastade slutsatser.
+11. Kom ihåg att kommunikation kan ske på många olika sätt.
+12. Ge människor tid att uttrycka sig och bearbeta information.
+13. Fråga innan du berör någon.
+14. Ta ansvar för din egen kommunikation när missförstånd uppstår.
+15. Säkerställ en respektfull övergång när du behöver lämna över till ett annat vittne.
+
+6.19 Avslutande reflektion
+
+Vittnet kommer i princip aldrig att förstå vad en annan människa tänker, känner eller behöver.
+
+Det behöver inte heller göra det.
+
+Det viktiga är att kunna möta en annan människa utan att ta över, utan att tränga sig på och utan att kräva förklaringar.
+
+Ibland behövs ord. Ibland behövs frågor. Ibland behövs praktisk hjälp.
+
+Och ibland behövs bara en människa som sitter i närheten och målar i sitt eget block.
+
+En människa som går att prata med om man vill, men som inte kräver att någon gör det.
+
+Det är kravlös närvaro.
+
+Vi behöver inte fylla tystnaden för att visa att vi bryr oss.
+
+Vi behöver inte förstå allt för att visa respekt.
+
+Vi behöver inte göra oss oumbärliga för att vara betydelsefulla.
+
+Vi ska kunna finnas där, erbjuda vår närvaro och samtidigt låta den andra människan äga sitt eget utrymme.
+
+Det är en del av att vara ett vittne i Refugium Anima.
+
+
+
+
+
 
