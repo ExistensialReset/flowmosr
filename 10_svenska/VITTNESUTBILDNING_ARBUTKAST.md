@@ -1700,3 +1700,898 @@ Vi kan dela en kopp kaffe utan att behöva dela samma uppfattning om universum.
 Vi behöver inte veta allt om en annan människa för att kunna möta henne med respekt.
 
 Vi möter inte människor för att göra deras verklighet till vår egen. Vi möter dem för att dela en stund av den verklighet vi alla redan befinner oss i.
+
+
+Kapitel 5 – Sorg, rädsla, ilska och starka känslor
+
+Att förstå känslornas språk och möta en människa utan att ta ifrån henne rätten att känna.
+
+1. Varför behöver vittnen kunskap om känslor?
+
+Människor kommer till Refugium Anima av många olika anledningar. Någon har förlorat en människa eller ett djur. Någon har blivit sviken, förödmjukad eller utsatt för våld. Någon är rädd för framtiden. Någon känner en ilska som inte längre går att hålla inom sig. En annan känner ingenting alls, trots att livet har rasat samman.
+
+Det finns ingen gemensam mall för hur lidande ser ut.
+
+En människa kan gråta högljutt. En annan kan skratta. En tredje kan vara tyst, rastlös, misstänksam eller till synes helt oberörd. En människa kan växla mellan flera känslor på kort tid. En annan kan bära samma känsla under lång tid utan att visa den.
+
+Vittnets uppgift är inte att avgöra vad en människa borde känna. Vittnet ska kunna förstå känslornas språk tillräckligt väl för att möta människan med respekt, närvaro och omdöme.
+
+Det kräver mer än god vilja. Det kräver kunskap om ord, betydelser, skillnader, mänskliga reaktioner och praktiska verktyg.
+
+1.1 Vad menar vi med starka känslor?
+
+Med starka känslor menar vi känslor som upplevs med hög intensitet, som kan bli överväldigande eller som påtagligt påverkar människans förmåga att tänka, kommunicera, fatta beslut eller hantera situationen hon befinner sig i.
+
+Styrka kan visa sig på flera sätt:
+
+- Intensitet: Känslan upplevs mycket kraftigt.
+- Överväldigande: Känslan tar så stor plats att det blir svårt att tänka på eller hantera något annat.
+- Varaktighet: Känslan finns kvar under lång tid, även om intensiteten varierar.
+- Påverkan: Känslan påverkar sömn, koncentration, kropp, relationer eller vardag.
+- Inre belastning: Känslan kan vara mycket stark även om den inte syns utanpå.
+
+En kort stund av intensiv rädsla kan vara en stark känsla. En långvarig sorg kan växla mellan stunder av förtvivlan, saknad, lättnad och stillhet. Båda kan vara starka, men på olika sätt.
+
+Vi ska inte mäta människors känslor mot varandra. Det finns ingen tävling i vem som har störst anledning att lida.
+
+En händelse som verkar obetydlig för en utomstående kan väcka en mycket stark reaktion hos den som upplever den. Vittnet behöver inte förstå hela bakgrunden för att respektera upplevelsen.
+
+Reflektionsfråga: Kan en känsla vara stark även om ingen annan märker den?
+
+2. Känslornas språk – definitioner och betydelser
+
+Orden vi använder påverkar hur vi kan förstå och beskriva våra upplevelser. Den som har ett begränsat känsloordförråd kan ha svårt att förklara vad som händer inuti. Vittnet behöver därför känna till fler ord än de allra vanligaste.
+
+Definitionerna nedan är arbetsdefinitioner för utbildningen. De utgår från ordens vanliga betydelser i svenskan och beskriver hur de kan användas för att förstå mänskliga upplevelser. De är inte diagnoser eller absoluta beskrivningar av hur varje människa känner.
+
+Ett ord kan dessutom användas på olika sätt i olika sammanhang. Att känna hat är exempelvis inte samma sak som att handla hatiskt. Att känna begär är inte detsamma som att agera på det.
+
+2.1 Sorg, saknad och förlust
+
+Sorg
+En känslomässig reaktion på en förlust eller något som upplevs som djupt smärtsamt. Sorg kan uppstå när en människa, ett djur, en relation, en möjlighet, en trygghet eller en framtidsbild går förlorad. Sorg kan innehålla gråt, tomhet, ilska, längtan, skuld, lättnad eller många andra känslor.
+
+Saknad
+En känsla av att någon eller något fattas. Saknad riktar sig ofta mot en människa, ett djur, en plats, en tid eller ett tillstånd som har betydelse. Saknad kan finnas även när förlusten inte är definitiv.
+
+Längtan
+En stark önskan eller känsla av att vilja nå, återse, uppleva eller komma nära någon eller något. Längtan kan vara hoppfull, smärtsam eller båda samtidigt.
+
+Hjärtesorg
+En djup känslomässig smärta som ofta förknippas med kärlek, separation, svek eller förlust av en betydelsefull relation.
+
+Förlust
+Att något som haft betydelse inte längre finns kvar, inte längre är tillgängligt eller inte längre kan vara som tidigare. En förlust behöver inte handla om dödsfall. Det kan också vara förlust av hälsa, självständighet, bostad, arbete, identitet eller framtidsmöjligheter.
+
+Övergivenhet
+En upplevelse av att ha blivit lämnad, bortvald eller inte längre vara viktig för någon som man behöver eller har knutit an till. Upplevelsen kan finnas även när den andra personen inte avsett att överge någon.
+
+Nedstämdhet
+Ett tillstånd av sänkt sinnesstämning, där glädje, energi och lust kan vara mindre närvarande. Nedstämdhet kan vara tillfällig eller mer långvarig. Ordet är inte i sig en diagnos.
+
+Melankoli
+En lågmäld, ofta långvarig känsla av vemod eller sorgsenhet. Melankoli kan vara förenad med eftertanke, saknad eller en känsla av att något betydelsefullt fattas.
+
+2.2 Rädsla, oro och ångest
+
+Dessa ord ska inte användas som om de betydde samma sak. De har olika betydelser och kan beskriva olika upplevelser, även om de ibland förekommer samtidigt.
+
+Rädsla
+En känsla av hot eller fara. Rädsla kan uppstå inför något som händer just nu, något som människan tror ska hända eller något som påminner om en tidigare farlig upplevelse. Rädsla kan leda till att människan vill fly, försvara sig, söka skydd eller bli stilla.
+
+Skräck
+En mycket intensiv rädsla, ofta förknippad med en upplevelse av akut fara eller något som känns fasansfullt. Skräck kan göra det svårt att tänka klart eller agera som vanligt.
+
+Fasa
+En stark känsla av avsky, skräck eller djup förskräckelse inför något som upplevs som fruktansvärt.
+
+Oro
+En känsla av ängslan, bekymmer eller olust inför något som kan inträffa eller som man inte vet hur det ska gå med. Oro är ofta knuten till tankar om framtiden, men kan också handla om något som pågår i nuet. En människa kan exempelvis oroa sig för sin ekonomi, ett barn, sin bostad eller ett besked som väntas.
+
+Ängslan
+En känsla av osäkerhet, rädsla eller oro inför något. Ängslan kan vara diffus eller knuten till en bestämd situation.
+
+Ångest
+Ett plågsamt känslotillstånd som kan innebära starkt obehag, hotkänsla eller en upplevelse av att något är fel eller farligt. Ångest kan kännas tydligt i kroppen, exempelvis genom hjärtklappning, tryck över bröstet, andningssvårigheter, darrningar eller rastlöshet. Den kan också upplevas som overklighet eller ett svårt obehag utan att personen kan förklara varför.
+
+Panik
+Ett tillstånd av mycket stark rädsla eller ångest där människan kan uppleva att hon måste fly, komma undan eller få hjälp omedelbart. Panik kan påverka förmågan att tänka och orientera sig.
+
+Otrygghet
+En upplevelse av att inte vara säker, skyddad eller kunna lita på situationen eller människorna omkring sig. Otrygghet kan vara knuten till en verklig fara, tidigare erfarenheter eller en känsla av osäkerhet.
+
+Misstro
+En brist på tillit till en person, situation eller uppgift. Misstro kan uppstå efter svek, lögner, övergrepp eller andra erfarenheter som skadat tilliten. Misstro är inte automatiskt ett tecken på att människan tänker fel.
+
+Osäkerhet
+En känsla av att inte veta, inte kunna förutse eller inte känna sig säker på vad man själv eller andra ska göra. Osäkerhet kan handla om beslut, relationer, framtid eller den egna förmågan.
+
+Förvirring
+En upplevelse av att ha svårt att förstå, sortera eller orientera sig i det som händer. Förvirring kan vara känslomässig, tankemässig eller kroppslig. Vittnet ska inte automatiskt tolka den som en viss diagnos.
+
+2.3 Ilska, vrede och andra former av upprördhet
+
+Ilska är inte en enda sorts upplevelse. Den kan vara mild och kortvarig eller intensiv och långvarig. Den kan handla om orättvisa, rädsla, besvikelse, gränsöverskridanden, maktlöshet eller något helt annat.
+
+Ilska
+En känsla av starkt missnöje eller upprördhet inför något som upplevs som fel, hotande, orättvist eller frustrerande. Ilska kan ge energi att protestera, säga ifrån eller försvara en gräns.
+
+Vrede
+En kraftig och intensiv ilska. Vrede kan kännas överväldigande och ta stor plats i kroppen och tankarna. Den kan uttryckas högljutt, men kan också hållas helt inom människan.
+
+Raseri
+Ett mycket intensivt tillstånd av vrede eller ilska där känslan kan upplevas som svår att hejda. Raseri beskriver känslans styrka, inte automatiskt vad människan kommer att göra.
+
+Förargelse
+Irritation eller missnöje över något som upplevs störande, olämpligt eller orätt. Förargelse kan vara relativt kortvarig men ändå stark.
+
+Irritation
+En känsla av otålighet eller lättare ilska inför något som stör, hindrar eller upprepas. Irritation kan byggas upp och övergå i starkare ilska.
+
+Frustration
+En känsla av motstånd eller otillfredsställelse när något man vill, behöver eller försöker göra hindras eller inte fungerar. Frustration kan komma av maktlöshet, väntan, missförstånd eller upprepade hinder.
+
+Indignation
+En stark upprördhet över något som uppfattas som orättvist, kränkande eller moraliskt fel. Indignation kan vara riktad mot en handling, en person eller ett samhällsförhållande.
+
+Förbittring
+En mer långvarig känsla av bitterhet och missnöje, ofta efter upplevda orättvisor, svek eller kränkningar som inte blivit bearbetade eller erkända.
+
+Bitterhet
+En kvarvarande känsla av besvikelse, sorg eller ilska över något som upplevts som orättvist eller smärtsamt. Bitterhet kan färga hur människan ser på en situation eller relation.
+
+Aggression
+Ett begrepp som kan användas om fientliga eller angreppsinriktade impulser, uttryck eller handlingar. Aggression är inte alltid en känsla i sig. Det är viktigt att skilja mellan att känna ilska, att uttrycka ilska och att skada någon.
+
+Hat
+En stark och ofta långvarig känsla av fientlighet eller avsky riktad mot någon eller något. Hat kan växa ur upplevt svek, rädsla, förtryck, smärta eller ideologiska föreställningar. Att känna hat innebär inte automatiskt att man kommer att handla våldsamt.
+
+Avsky
+En stark känsla av motvilja eller obehag inför något eller någon. Avsky kan vara kroppslig, känslomässig eller moralisk.
+
+Förakt
+En känsla av att betrakta någon eller något som mindre värd, ovärdigt eller underlägset. Förakt kan uttryckas genom ord, blickar eller handlingar och kan skada relationer.
+
+Missnöje
+En känsla av att något inte motsvarar ens behov, förväntningar eller uppfattning om vad som är rimligt.
+
+2.4 Avund, svartsjuka och missunnsamhet
+
+Dessa ord blandas ofta ihop, men de beskriver olika saker.
+
+Avund
+En känsla som uppstår när någon annan har något man själv önskar sig, exempelvis en egenskap, möjlighet, relation, framgång eller ägodel. Avund kan vara smärtsam och ibland väcka skam.
+
+Svartsjuka
+En känsla av oro, rädsla eller hot inför risken att förlora någon man har en nära relation till, ofta till förmån för en annan person. Svartsjuka kan också innehålla ilska, sorg, misstänksamhet och osäkerhet.
+
+Missunnsamhet
+En negativ känsla eller inställning inför att någon annan får något gott eller lyckas. Den missunnsamma människan kan ha svårt att glädjas åt någon annans framgång eller lycka.
+
+Jämförelse
+Att värdera sig själv eller sin situation i förhållande till någon annan. Jämförelse är inte automatiskt en känsla, men kan väcka avund, skam, sorg, inspiration eller missnöje.
+
+2.5 Skam, skuld och förödmjukelse
+
+Skam
+En smärtsam känsla av att själv vara fel, otillräcklig eller ovärdig. Skam handlar ofta om hur människan uppfattar sig själv och hur hon tror att andra ser på henne.
+
+Skuld
+En känsla av ansvar eller ånger över något man har gjort eller inte gjort. Skuld kan vara rimlig, överdriven eller felaktigt riktad mot den egna personen.
+
+Skuldkänslor
+Känslor av att ha orsakat skada, gjort fel eller svikit någon. Skuldkänslor kan finnas även när människan inte faktiskt bär ansvaret.
+
+Självanklagelse
+Att rikta anklagelser mot sig själv och lägga skulden på sig själv. Självanklagelse kan förekomma efter exempelvis övergrepp, olyckor, förlust eller konflikter.
+
+Förödmjukelse
+En upplevelse av att ha blivit förnedrad, förminskad eller behandlad på ett sätt som kränker ens värdighet.
+
+Kränkning
+En handling eller behandling som upplevs angripa en människas värdighet, integritet eller rätt att bli respekterad. Ordet kan också användas juridiskt i särskilda sammanhang.
+
+Otillräcklighet
+En känsla av att inte räcka till eller inte kunna motsvara egna eller andras förväntningar.
+
+Skamkänslighet
+En benägenhet att lätt uppleva skam eller känna sig avslöjad, bedömd eller förminskad. Det är en beskrivning av ett mönster, inte en diagnos.
+
+2.6 Förtvivlan, hopplöshet och maktlöshet
+
+Förtvivlan
+En mycket stark känsla av sorg, smärta eller desperation, ofta när människan upplever att en situation är outhärdlig eller att en väg framåt saknas.
+
+Hopplöshet
+En upplevelse av att det inte finns någon möjlighet till förbättring eller förändring. Hopplöshet kan vara mycket tung och behöver tas på allvar, även när människan inte uttrycker den högt.
+
+Maktlöshet
+En känsla av att sakna möjlighet att påverka det som händer eller att inte kunna skydda sig själv eller någon annan.
+
+Vanmakt
+En stark upplevelse av maktlöshet, ofta inför något som känns övermäktigt eller omöjligt att förändra.
+
+Desperation
+Ett tillstånd av intensiv oro, förtvivlan eller brådska där människan upplever att hon måste hitta en lösning omedelbart.
+
+Uppgivenhet
+En känsla av att ha slutat hoppas eller kämpa för något, ofta efter upprepade motgångar. Uppgivenhet kan vara ett uttryck för utmattning, inte brist på vilja.
+
+Tomhet
+En upplevelse av inre frånvaro, innehållslöshet eller avsaknad av känslomässig kontakt. Tomhet kan vara svår att beskriva och behöver inte betyda att människan inte bryr sig.
+
+Ensamhet
+En känsla av att sakna den kontakt, närhet eller gemenskap man behöver. Ensamhet kan upplevas även när andra människor finns i närheten.
+
+Övergivenhet
+En upplevelse av att stå ensam utan det stöd eller den närhet man behöver. Den kan vara särskilt smärtsam när den gäller någon man tidigare litat på.
+
+2.7 Glädje, lättnad och positiva känslor
+
+Starka känslor är inte alltid smärtsamma. Även glädje, kärlek, lättnad och förväntan kan vara intensiva och överväldigande.
+
+Glädje
+En positiv känsla av välbefinnande, tillfredsställelse eller lycka. Glädje kan vara stillsam eller sprudlande.
+
+Lättnad
+En känsla av att en belastning, oro eller fara har minskat eller upphört. Lättnad kan komma efter en lång period av anspänning.
+
+Hopp
+En känsla eller förväntan om att något gott eller möjligt kan finnas i framtiden. Hopp behöver inte innebära säkerhet eller optimism.
+
+Kärlek
+En stark känsla av tillgivenhet, närhet, omsorg eller djup betydelse för någon eller något. Kärlek kan ta sig många uttryck och behöver inte vara romantisk.
+
+Ömhet
+En varm känsla av omtanke, varsamhet och närhet.
+
+Tacksamhet
+En känsla av uppskattning för något man har fått, upplevt eller blivit bemött med. Tacksamhet får aldrig krävas av en besökare.
+
+Förväntan
+En känsla eller tanke inför något som man tror eller hoppas ska hända. Förväntan kan vara positiv, negativ eller blandad.
+
+2.8 Begär, längtan och motstridiga känslor
+
+Begär
+En stark önskan eller drift att få, uppleva eller komma nära något. Begär kan vara kroppsligt, känslomässigt eller knutet till föremål, relationer, upplevelser eller handlingar.
+
+Lust
+En känsla av vilja, intresse eller dragning till något som upplevs lockande eller njutbart. Lust kan vara fysisk, känslomässig, kreativ eller social.
+
+Motvilja
+En känsla av ovilja eller avståndstagande inför något man inte vill göra, möta eller uppleva.
+
+Ambivalens
+Att samtidigt känna eller vilja två eller flera saker som står i konflikt med varandra. En människa kan exempelvis längta efter närhet och samtidigt vara rädd för att släppa någon nära.
+
+Tvekan
+Osäkerhet inför ett beslut eller en handling. Tvekan kan bero på rädsla, brist på information, motstridiga önskningar eller behov av mer tid.
+
+Blandade känslor
+När flera känslor finns samtidigt, exempelvis sorg och lättnad, kärlek och ilska eller saknad och vrede.
+
+2.9 Känsla, tillstånd, drift, inställning och handling är inte samma sak
+
+Alla ord som beskriver människors inre liv betecknar inte samma slags fenomen.
+
+- En känsla är en subjektiv upplevelse, exempelvis sorg, glädje eller ilska.
+- Ett känslotillstånd är ett mer sammansatt eller utdraget tillstånd, exempelvis förtvivlan eller nedstämdhet.
+- En drift eller ett begär är en inre impuls eller önskan som kan påverka vad människan vill göra.
+- En inställning är ett sätt att förhålla sig till någon eller något, exempelvis misstro eller förakt.
+- Ett beteendemönster är ett återkommande sätt att handla, exempelvis att dra sig undan eller kontrollera andra.
+- Ett personlighetsdrag är en mer varaktig tendens i hur en människa brukar tänka, känna eller agera.
+
+Exempelvis är snålhet inte automatiskt en känsla. Det kan vara ett beteendemönster eller en inställning till pengar och resurser. Det kan ha olika bakgrund: rädsla för brist, kontrollbehov, tidigare fattigdom, misstro eller en vana att hålla hårt i det man har.
+
+Vittnet ska inte försöka diagnostisera människan utifrån ett ord eller en enskild handling.
+
+3. Känslor är individuella – och kan förändras
+
+Två människor kan uppleva samma händelse på helt olika sätt. Det beror bland annat på deras erfarenheter, relationer, förväntningar, kroppsliga förutsättningar och livssituation.
+
+En människa kan bli arg när hon är rädd. En annan blir tyst. En tredje börjar skratta. En fjärde vill lämna rummet.
+
+Det finns inget säkert kroppsspråk som alltid avslöjar en viss känsla.
+
+Vittnet behöver skilja mellan tre saker:
+
+1. Observation: Vad ser eller hör jag faktiskt?
+2. Hypotes: Vad skulle det möjligen kunna betyda?
+3. Fråga: Hur kan jag fråga utan att bestämma åt personen?
+
+Exempel:
+
+- Observation: ”Jag märker att du skakar lite.”
+- Försiktig fråga: ”Är du rädd, eller är det något annat som händer?”
+- Tolkning som bör undvikas: ”Du är rädd.”
+
+Människan själv är den viktigaste källan till vad hon känner. Hon får också avvisa våra ord.
+
+En besökare behöver inte kunna sätta namn på sin upplevelse. Hon får säga ”jag vet inte”, ”det är bara för mycket” eller ingenting alls.
+
+3.1 Känslor behöver inte följa en logisk ordning
+
+En människa kan komma in arg och börja gråta. Hon kan skratta mitt i en berättelse om något fruktansvärt. Hon kan känna lättnad över en förlust och sedan skämmas över lättnaden. Hon kan vara rädd och samtidigt längta efter det som skrämmer henne.
+
+Vittnet ska inte kräva att känslorna följer en viss ordning eller att människan ska komma fram till en slutsats.
+
+En människa måste få ha tid att känna färdigt.
+
+Det betyder inte att vittnet kan veta när en känsla är färdig. Det betyder att vi inte ska skynda på, avbryta eller försöka rätta människans upplevelse bara för att den är svår att vara nära.
+
+4. Vittnets verktygslåda
+
+Verktygen i Refugium Anima är inte recept som ska användas på alla. De är möjligheter som kan erbjudas när de verkar relevanta.
+
+Ett verktyg kan hjälpa en människa i en viss stund och vara helt fel i en annan. Det är besökaren som avgör om hon vill pröva ett erbjudande. Ett nej ska respekteras.
+
+Vittnet behöver kunna verktygen praktiskt. Det räcker inte att ha läst om dem.
+
+4.1 Välkomnande och grundläggande omsorg
+
+Det första verktyget är ofta ett vanligt mänskligt välkomnande.
+
+Exempel:
+
+”Hej, jag heter Elinor. Välkommen hit. Vill du sitta en stund?”
+
+”Fryser du? Vi har en filt om du vill ha.”
+
+”Vill du ha ett glas vatten?”
+
+”Vill du vara här inne eller skulle du hellre vilja gå ut en stund?”
+
+Erbjud en stol, en plats att vila på eller något att dricka. Fråga innan du hjälper till, rör vid någon eller flyttar personens tillhörigheter.
+
+Alla erbjudanden kan tackas nej till. Ett nej behöver inte förklaras.
+
+4.2 Närvaro
+
+Närvaro innebär att vittnet är tillgängligt utan att ta över.
+
+Det kan vara att sätta sig bredvid någon, sitta tyst, lyssna eller bara finnas i närheten.
+
+Vittnet behöver inte fylla varje paus med ord. Tystnad kan vara ett verkligt stöd.
+
+Exempel:
+
+”Jag sitter gärna här en stund om du vill.”
+
+”Du behöver inte prata om du inte vill.”
+
+”Jag finns här.”
+
+4.3 Aktivt lyssnande och små bekräftelser
+
+Aktivt lyssnande innebär att försöka förstå vad människan berättar utan att styra berättelsen mot en egen slutsats.
+
+Små bekräftelser kan hjälpa:
+
+- ”Ja.”
+- ”Mm.”
+- ”Jaha.”
+- ”Okej.”
+- ”Jag hör dig.”
+- ”Berätta gärna mer om du vill.”
+
+Bekräftelserna ska vara naturliga. De får inte bli ett mekaniskt ljud som vittnet upprepar utan att lyssna.
+
+Undvik att avbryta med egna erfarenheter, råd eller förklaringar innan du vet om personen vill ha dem.
+
+4.4 Öppna frågor
+
+En öppen fråga ger människan utrymme att själv välja vad hon vill berätta.
+
+Exempel:
+
+”Vill du berätta något om hur du har det?”
+
+”Vad skulle kännas hjälpsamt just nu?”
+
+”Vill du att jag lyssnar, eller vill du hellre att vi gör något annat en stund?”
+
+”Finns det något du behöver just nu?”
+
+Frågan ”Varför känner du så?” kan ibland uppfattas som ifrågasättande. Den kan också vara svår att svara på. Fråga hellre hur personen själv beskriver sin upplevelse.
+
+4.5 Att erbjuda ord utan att bestämma känslan
+
+Ibland saknar en människa ord för det hon känner. Vittnet kan försiktigt erbjuda några möjliga ord.
+
+”Kan det vara en känsla av oro, eller är det mer som rädsla?”
+
+”Är det mest sorg, ilska eller kanske både och?”
+
+”Känns det som tomhet, eller är det ett annat ord som passar bättre?”
+
+Orden är förslag, inte bedömningar. Besökaren får säga nej, rätta vittnet eller använda ett helt annat ord.
+
+4.6 När samma berättelse kommer igen
+
+En besökare kan berätta samma sak flera gånger. Vittnet ska inte automatiskt avbryta med ”det där har du redan berättat”.
+
+Upprepning kan ha många orsaker. Människan kanske behöver få höra sig själv berätta. Hon kanske behöver bli lyssnad på igen. Berättelsen kanske fortfarande gör ont. Det kan också finnas minnessvårigheter eller andra omständigheter som påverkar.
+
+Lyssna igen om du kan.
+
+Om du blir trött kan du vara vänlig och ärlig utan att förödmjuka personen. Ibland kan en kopp kaffe eller en liten paus vara ett sätt att byta tempo.
+
+4.7 Humor och vardaglighet
+
+Humor kan skapa kontakt och ge en stunds lättnad. Men humor måste vara lyhörd. Det som känns varmt och befriande för en människa kan upplevas som förminskande av en annan.
+
+Ett skämtsamt tilltal kan exempelvis fungera med en person som tydligt uppskattar den sortens jargong:
+
+”Vet du, din gamle gaphals, nu går vi in här och sätter oss du och jag så kan du berätta för mig vad som händer. Jag, som heter Elinor, lyssnar gärna på ditt tjötande! Jag bjuder gärna på en kaffe också så kan vi skrika och svära ikapp halva natten. Taget?”
+
+Det här är inte en standardreplik. Det är ett exempel på humor som förutsätter att vittnet känner av situationen och att personen själv verkar välkomna den.
+
+Skratta inte automatiskt med någon som berättar något hemskt. Om personen skrattar kan det vara ett sätt att hantera situationen, men vittnet behöver inte härma uttrycket.
+
+Ett lugnt bemötande kan vara:
+
+”Jag hör dig.”
+
+”Det låter väldigt jobbigt.”
+
+”Vad jobbigt för dig.”
+
+”Hur känns det för dig att det här har hänt?”
+
+Undvik att säga ”jag förstår” om du egentligen inte vet hur personen upplever situationen.
+
+4.8 Att erbjuda en annan miljö
+
+En människa som är mycket upprörd kan ibland behöva ett annat rum eller en annan miljö.
+
+Erbjud, bestäm inte.
+
+”Vill du följa med till ett lugnare rum?”
+
+”Vill du vara ensam en stund, eller vill du att jag följer med?”
+
+”Skulle det kännas bättre att sitta ute i trädgården?”
+
+Om personen tackar nej ska vittnet inte automatiskt tolka det som trots eller ovilja att ta emot hjälp.
+
+En besökare kan ha goda skäl att vilja stanna i det gemensamma rummet.
+
+4.9 Trädgården och den vanliga pausen
+
+Trädgården kan erbjuda ett miljöombyte utan krav på samtal eller aktivitet. Man kan sitta tillsammans, vara tyst, titta på växter eller bara få luft.
+
+En vanlig social paus kan också vara värdefull. Kaffe, vatten eller en stunds vardagligt sällskap kan göra situationen mindre formell.
+
+En besökare kan exempelvis vilja röka en cigarett tillsammans med någon ute. Det kan förekomma som ett frivilligt socialt sammanhang, men rökning ska inte framställas som en behandlingsmetod eller som något Refugium behöver tillhandahålla. Rökregler, hänsyn till andra och rökfria alternativ måste respekteras.
+
+4.10 Skrik- och slagrummet
+
+Refugium kan ha ett särskilt rum för starkt kroppsligt och känslomässigt uttryck.
+
+Där kan det finnas en boxningssäck eller annan säker utrustning som gör det möjligt att slå mot ett föremål och uttrycka sig högljutt.
+
+Det är frivilligt. Alla vill inte skrika eller slå. Det är inte heller ett krav att använda rummet för att få vara arg.
+
+Om rummet är upptaget kan vittnet berätta det och erbjuda ett annat rum under väntetiden.
+
+Vittnet ska känna till rummets säkerhetsregler och utrustning. Ingen ska uppmuntras att slå mot människor, skada sig själv eller använda föremål på ett farligt sätt.
+
+4.11 Att få uttrycka ilska i det gemensamma rummet
+
+En besökare kan vägra att flytta sig och hävda sin rätt att vara kvar. Den rätten ska tas på allvar.
+
+Om personen behöver uttrycka ilska verbalt kan vittnet ibland låta personen tala, svära och vara upprörd utan att genast avbryta.
+
+Exempel:
+
+”Ja, okej. Jag hör din vrede.”
+
+”Okej. Jag finns här.”
+
+”Du får berätta vad som har hänt.”
+
+Men rätten att uttrycka känslor är inte en rätt att hota, trakassera eller skada andra. Vittnet är inte en mänsklig slagpåse. Om uttrycket övergår i hot eller handlingar som utsätter någon för fara måste vittnet sätta gränser och skydda både besökaren och andra människor.
+
+4.12 Att låta känslan ta tid
+
+En människa kan behöva vara arg länge. Hon kan behöva gråta, svära, vara tyst eller återkomma till samma sak.
+
+Vittnet ska inte bestämma att nu är det dags att bli lugn.
+
+Det finns ingen tidsgräns för hur länge en människa får känna. Däremot behöver Refugium ha rutiner för bemanning, trygghet och avlösning så att vittnet inte lämnas ensamt med ett ansvar som blir för stort.
+
+4.13 Avledning som frivilligt erbjudande
+
+Ibland vill en människa för en stund rikta uppmärksamheten mot något annat än det som gör ont.
+
+Avledning betyder här att erbjuda ett frivilligt miljö- eller uppmärksamhetsbyte, inte att förneka känslan eller tvinga bort den.
+
+Exempel:
+
+- lyssna på musik,
+- välja musik själv eller vara sin egen DJ,
+- sitta i trädgården,
+- titta på något vackert,
+- lägga ett pussel,
+- måla eller skapa,
+- baka eller göra något enkelt tillsammans.
+
+Det kan också vara helt rätt att inte erbjuda någon aktivitet alls.
+
+Fråga exempelvis:
+
+”Vill du fortsätta prata, eller skulle du vilja lyssna på lite musik en stund?”
+
+”Vill du välja något själv?”
+
+En människa ska inte behöva distraheras från sin sorg för att andra tycker att den är svår att vara nära.
+
+5. Kroppsliga och personliga verktyg
+
+Människor kan ha olika erfarenheter av verktyg som hjälper dem att finna stadga, kontakt med kroppen eller en känsla av skydd. Några av dessa kan användas i Refugium som frivilliga erbjudanden.
+
+De är inte universella lösningar. De ska inte användas för att korrigera människors känslor eller för att få någon att uppträda på ett visst sätt.
+
+5.1 Utandningen
+
+En medveten utandning kan för vissa människor vara ett enkelt sätt att rikta uppmärksamheten mot kroppen och stunden.
+
+Vittnet kan fråga:
+
+”Vill du prova att bara lägga märke till utandningen en stund?”
+
+Det ska inte bli ett krav på att andas på ett visst sätt. Personen ska inte pressas att ta djupa andetag eller hålla andan. Om övningen känns obehaglig avbryter man.
+
+5.2 Skyddsägget
+
+Skyddsägget är en visualiseringsövning som användaren lärde sig inom psykiatrisk sjukgymnastik.
+
+Föreställ dig ett transparent och poröst ägg som omsluter kroppen från midjan och uppåt. Det kan också börja vid knäna. Inuti ägget finns människans själ, symboliskt placerad i bröstet.
+
+Ägget är inte en hård mur. Det är ett föreställt skydd som släpper in det goda men låter svår smärta rinna av. Det ska inte absorbera andra människors trauma eller göra människan ansvarig för att bära andras lidande.
+
+Övningen kan användas i sociala situationer och som ett sätt att skapa en upplevelse av personlig gräns.
+
+Den kan avslutas med en utandning och genom att föreställa sig att ägget fälls ned eller avslutas.
+
+Skyddsägget är frivilligt och individuellt. Det kräver ingen religiös tro. Det kan anpassas så att det fungerar sittande och utan armrörelser.
+
+Det får aldrig påtvingas någon och får aldrig ersätta paus, avlösning, handledning eller faktisk hjälp.
+
+5.3 Kraftövningar – BOXA BORT SKITEN
+
+Kraftövningarna är kroppsliga uttryck som kan hjälpa en människa att känna glädje, styrka och kontakt med sitt eget jag.
+
+Exempel på övningar:
+
+- stampa hårt med fötterna,
+- boxa ut i luften,
+- ropa eller sjunga vokalerna A, E och Ö.
+
+Övningarna kan anpassas efter kroppens förutsättningar. Den som inte kan stå eller stampa kan behöva andra sätt att delta, eller välja att avstå.
+
+Det centrala är inte att få bort ilska eller aggressiva tendenser. Övningarna handlar om kraft, uttryck, glädje och kontakt med den egna kroppen.
+
+De ska inte utföras mot en annan människa eller på ett sätt som riskerar att skada deltagaren.
+
+5.4 Hegu
+
+Hegu är namnet på en akupressurpunkt på handen, i området mellan tummen och pekfingret.
+
+Akupressur innebär att man använder tryck mot en punkt på kroppen. Hegu kan presenteras som ett frivilligt kroppsligt verktyg som vissa människor upplever som behagligt eller hjälpsamt.
+
+Vittnet ska inte utöva tryck på någon annan utan uttryckligt samtycke. Personen ska själv kunna välja om hon vill prova och avbryta när som helst.
+
+Utbildningen behöver beskriva exakt hur övningen ska utföras innan vittnen förväntas använda den. Den ska inte beskrivas som medicinsk behandling eller som en metod med garanterad effekt.
+
+5.5 Whiskypinnen
+
+Whiskypinnen är ett verktyg som har nämnts i vår tidigare verktygsdiskussion i samband med akupressur.
+
+Dess exakta utförande, placering och användning behöver beskrivas tydligt i den praktiska verktygsinstruktionen innan den kan läras ut. Vittnen ska inte improvisera fram en teknik eller använda ett redskap på en annan människa utan tydliga instruktioner och samtycke.
+
+5.6 Bön
+
+Bön kan vara ett personligt verktyg för den människa som själv vill använda det.
+
+En människa kan be tyst, högt, ensam eller tillsammans med någon. Bön kan ge tröst, riktning, hopp eller en känsla av närvaro.
+
+Vittnet får erbjuda sällskap om besökaren önskar det, men får aldrig förutsätta att personen tror på Gud eller vill be.
+
+Ingen trosuppfattning ska krävas i Refugium.
+
+5.7 Klangskål
+
+En klangskål kan användas för att skapa ljud och vibrationer som vissa människor upplever som behagliga eller samlande.
+
+Fråga först om personen vill höra ljudet. En del människor kan uppskatta det, medan andra kan uppleva ljudet som störande eller obehagligt.
+
+Volym, avstånd och ljudkänslighet behöver respekteras. Klangskålen ska vara ett erbjudande, inte en ljudmiljö som påtvingas alla i rummet.
+
+5.8 Ljusaltaret
+
+Ljusaltaret är ett personligt eller gemensamt inslag som kan erbjuda en plats för stillhet, eftertanke, symbolik eller bön.
+
+Det kan ha betydelse för den som vill tända ett ljus eller sitta en stund vid det. Det behöver inte ha någon religiös betydelse för den som använder det.
+
+Brandsäkerhet och tillgänglighet måste vara ordnade. Ingen ska behöva delta eller förklara varför den avstår.
+
+5.9 Sanduret
+
+Sanduret kan användas som ett synligt sätt att markera en avgränsad stund, exempelvis när någon vill sitta tyst eller prova en kort övning.
+
+Det får inte bli ett sätt att mäta hur länge en människa får sörja, vara arg eller behöva stöd.
+
+Tidtagning får aldrig ersätta människans egen upplevelse av när hon vill avsluta.
+
+5.10 Att fråga innan man använder ett verktyg
+
+Ett verktyg är inte hjälpsamt bara för att vittnet tycker om det.
+
+Fråga först:
+
+”Vill du att jag ska visa ett verktyg som du kan prova?”
+
+”Vill du att jag ska trycka på den?”
+
+”Vill du göra det själv, eller vill du att jag visar?”
+
+Om personen säger nej ska det respekteras. Om personen ändrar sig ska det också respekteras.
+
+Besökaren behöver inte motivera sitt nej.
+
+6. När vittnet möter svåra berättelser
+
+6.1 När någon skrattar åt något smärtsamt
+
+En människa kan skratta när hon berättar om något hemskt. Det kan vara nervositet, ett sätt att skapa distans, en vana eller ett uttryck för något som vittnet inte känner till.
+
+Vittnet ska inte automatiskt skratta med eller visa avsky.
+
+Ett lugnt ansiktsuttryck, en respektfull blick och enkla bekräftelser kan räcka.
+
+”Jag hör dig.”
+
+”Det låter väldigt svårt.”
+
+”Vill du berätta mer om hur det var för dig?”
+
+6.2 När någon säger att det var deras eget fel
+
+En person som berättar om våld, övergrepp eller annan kränkande behandling kan säga:
+
+”Det var nog mitt eget fel.”
+
+Vittnet ska inte förhöra personen eller bestämma vad hon borde ha gjort. Men vittnet ska heller inte förstärka självanklagelsen.
+
+En möjlig fråga är:
+
+”Jag hör att du tänker att du själv bär en del av ansvaret. Vill du berätta mer om hur du tänker?”
+
+Att lyssna på personens upplevelse är inte detsamma som att hålla med om att personen bär skulden.
+
+Den som utsätter någon för våld eller övergrepp ansvarar för sina egna handlingar. Den utsatta människan ska inte göras ansvarig för att någon annan valde att skada henne.
+
+Vittnet ska inte bedriva egen utredning. Om en vuxen vill ha stöd att kontakta polis eller socialtjänst kan vittnet erbjuda praktisk hjälp. Om ett barn berättar om våld eller övergrepp gäller särskilda skydds- och rapporteringsrutiner. Dessa ska beskrivas i utbildningens avsnitt om barnskydd och ansvar.
+
+6.3 När någon inte vill prata
+
+En människa behöver inte berätta sin historia för att få finnas i Refugium.
+
+Hon kan sitta tyst, gå undan, vila eller bara vara i närheten av andra.
+
+Vittnet kan säga:
+
+”Du behöver inte berätta något.”
+
+”Jag finns här om du vill ha sällskap.”
+
+”Vill du att jag sitter kvar eller vill du vara ensam?”
+
+Tystnad är inte ett misslyckande.
+
+6.4 När känslorna växlar
+
+En besökare kan först vara arg, sedan gråta, sedan skratta och därefter bli arg igen.
+
+Vittnet behöver inte förklara växlingen eller försöka återställa ett tidigare tillstånd.
+
+Människans känslor får förändras. Hon behöver inte vara konsekvent för att bli respekterad.
+
+7. Vittnets egna reaktioner och gränser
+
+Att möta en annan människas starka känslor kan väcka egna reaktioner. Vittnet kan bli rädd, ledsen, arg, utmattad eller påmind om något personligt.
+
+Det är inte ett misslyckande att märka att man själv påverkas. Det är en del av ansvaret att känna igen sina gränser.
+
+Om en berättelse berör vittnet så starkt att det blir svårt att lyssna kan vittnet behöva be om avlösning.
+
+Exempel:
+
+”Vet du, jag är inte lämplig just nu. Kan jag gå ut och höra efter om något annat vittne kan lyssna?”
+
+Eller:
+
+”Jag märker att det här berör mig väldigt personligt. Skulle det kännas okej om vi frågar någon annan?”
+
+Vittnet behöver inte redovisa privata erfarenheter för besökaren.
+
+En kollega ska kunna säga:
+
+”Jag klarar inte det här just nu. Kan du ta över?”
+
+Det ska gå att be om hjälp utan skam eller bestraffning. Den som tar över behöver göra det på ett sätt som inte lämnar besökaren ensam eller får henne att känna sig bortvald.
+
+Vittnen behöver också få möjlighet att prata med varandra efter svåra möten. Det ska ske med respekt för besökarens integritet. Personliga berättelser ska inte bli allmänt samtalsmaterial.
+
+8. När verktygen inte räcker
+
+Vittnen är medmänniskor, inte behandlare.
+
+En stark känsla innebär inte automatiskt att en människa är sjuk eller farlig. Men ibland kan en situation kräva mer stöd än Refugiums vanliga närvaro och verktyg kan erbjuda.
+
+Vittnet behöver känna till när det är dags att be om hjälp, kontakta ansvarig funktion eller följa Refugiums rutiner för akuta situationer.
+
+Det gäller exempelvis när:
+
+- en människa riskerar att skada sig själv eller någon annan,
+- någon är i omedelbar fara,
+- en person behöver akut medicinsk hjälp,
+- ett barn kan vara utsatt för våld eller annan allvarlig fara,
+- vittnet inte längre kan upprätthålla tryggheten,
+- situationen kräver kompetens som vittnet saknar.
+
+Vid akut fara ska gällande larmrutiner följas. I Sverige är nödnumret 112.
+
+Att be om hjälp är inte att svika besökaren. Det är att ta ansvar.
+
+9. Praktisk utbildning – varje verktyg ska prövas
+
+Kunskap ska inte stanna vid teori. Vittnen ska ha fått möjlighet att förstå, se, pröva och reflektera över de verktyg de förväntas kunna använda.
+
+För varje verktyg ska utbildningen innehålla fem moment:
+
+1. Förstå: Vad är verktyget, vad innebär det och varför kan det vara användbart?
+2. Se: En utbildare eller deltagare visar hur det kan användas.
+3. Pröva: Deltagaren får själv prova verktyget.
+4. Diskutera: Gruppen talar om hur det kändes och vad som hände.
+5. Reflektera: När kan verktyget passa, när passar det inte och vilka anpassningar kan behövas?
+
+Det är viktigt att skilja mellan att prova ett verktyg under utbildning och att använda det med en besökare. I ett verkligt möte krävs alltid lyhördhet, samtycke och respekt för personens vilja.
+
+Ingen ska tvingas berätta om privata erfarenheter, bli berörd fysiskt eller delta i en känslomässigt belastande övning för att bli godkänd. Det ska finnas likvärdiga alternativ för den som avstår.
+
+9.1 Övning: Känslornas ord
+
+Deltagarna får arbeta med känsloorden i kapitlet.
+
+Uppgift:
+
+- Välj ett ord.
+- Förklara ordets betydelse med egna ord.
+- Beskriv hur känslan skulle kunna upplevas.
+- Ge exempel på ett ord som lätt blandas ihop med det.
+- Förklara skillnaden.
+
+Exempel: oro och ångest.
+
+Diskutera varför det är viktigt att inte använda orden som om de betydde samma sak.
+
+9.2 Övning: Observation eller tolkning?
+
+En deltagare beskriver vad hon ser hos en annan person.
+
+Exempel:
+
+”Du skakar.”
+
+”Du verkar rädd.”
+
+”Jag märker att du skakar lite. Är du rädd, eller är det något annat?”
+
+Gruppen diskuterar vad som är observation, vad som är tolkning och hur en fråga kan ge personen möjlighet att själv beskriva sin upplevelse.
+
+9.3 Övning: Den arga besökaren
+
+En deltagare spelar en besökare som är mycket arg och vill stanna i det gemensamma rummet.
+
+En annan deltagare är vittne.
+
+Vittnet får öva på att:
+
+- lyssna utan att avbryta,
+- bekräfta utan att hålla med om allt,
+- erbjuda ett annat rum utan att tvinga,
+- respektera ett nej,
+- sätta gränser om uttrycket övergår i hot eller angrepp.
+
+Efteråt diskuterar gruppen vad som fungerade och vad som kunde ha gjorts annorlunda.
+
+9.4 Övning: Tyst närvaro
+
+En deltagare spelar en besökare som inte vill prata.
+
+Vittnet övar på att erbjuda sällskap utan att ställa upprepade frågor eller fylla tystnaden.
+
+Efteråt diskuterar deltagarna hur det kändes att vara tyst tillsammans och om vittnet kunde låta bli att ta över.
+
+9.5 Övning: Verktygsryggsäcken
+
+Deltagarna får bekanta sig praktiskt med de verktyg som ingår i utbildningen:
+
+- utandningen,
+- Skyddsägget,
+- kraftövningarna och BOXA BORT SKITEN,
+- Hegu,
+- Whiskypinnen när utförandet är fastställt,
+- bön,
+- klangskål,
+- Ljusaltaret,
+- sanduret,
+- musik och frivillig avledning,
+- trädgården och miljöbyte,
+- skrik- och slagutrymmet.
+
+Varje deltagare ska få möjlighet att prova verktygen på ett säkert sätt eller genomföra ett likvärdigt alternativ.
+
+Gruppen diskuterar vilka verktyg som passar olika människor och situationer. Ingen behöver tycka om alla verktyg eller använda dem själv i framtiden.
+
+9.6 Övning: Överlämning till ett annat vittne
+
+En deltagare spelar vittne som märker att en berättelse väcker starka personliga reaktioner.
+
+Deltagaren får öva på att be en kollega ta över utan att skuldbelägga sig själv eller lämna besökaren ensam.
+
+En annan deltagare övar på att ta emot överlämningen.
+
+Gruppen diskuterar hur ett byte kan ske tryggt och respektfullt.
+
+10. Frågor för gemensam reflektion
+
+- Vad betyder det att en känsla är stark?
+- Kan en känsla vara stark utan att synas?
+- Vad är skillnaden mellan oro och ångest?
+- Vad är skillnaden mellan avund och svartsjuka?
+- Kan en människa känna både sorg och lättnad efter samma händelse?
+- Varför är det viktigt att inte bestämma vad någon annan känner?
+- Hur kan humor vara hjälpsam – och när kan den bli sårande?
+- Hur visar vi respekt när någon inte vill prata?
+- Hur kan vi ge utrymme åt ilska utan att acceptera hot eller våld?
+- Vilka verktyg kan vi erbjuda utan att göra dem till krav?
+- Hur märker ett vittne att det behöver avlösning?
+- Vad behöver vi göra när ett verktyg inte räcker?
+
+11. Grundprinciper för vittnet
+
+1. Känslor är inte fel. Människor har rätt att känna även sådant som är svårt för andra att möta.
+2. Starka känslor är inte automatiskt tecken på sjukdom eller fara.
+3. Känslor och handlingar är olika saker. Rätten att känna innebär inte rätt att skada andra.
+4. Människan själv har företräde när hon beskriver sin upplevelse.
+5. Vittnet ska fråga hellre än anta.
+6. Tystnad är tillåten. Ingen måste berätta sin historia.
+7. En människa får ta tid på sig. Vittnet ska inte skynda på känslor.
+8. Verktyg är erbjudanden, inte krav eller behandling.
+9. Samtycke och möjlighet att avbryta gäller alltid.
+10. Vittnet ska känna sina gränser och kunna be om avlösning.
+11. Det är ett ansvar att söka mer hjälp när situationen kräver det.
+12. Besökarens värdighet och självbestämmande ska respekteras även när känslorna är starka.
+
+---
+
+Avslutning
+
+Refugium Anima är inte en plats där människor ska lära sig att känna på rätt sätt.
+
+Det är en plats där en människa får komma med det hon bär på. Hon kan vara arg, rädd, ledsen, förtvivlad, glad, misstänksam, förvirrad, tyst eller full av motstridiga känslor.
+
+Hon behöver inte göra sig begriplig för att få stanna.
+
+Vittnets uppgift är inte att ta bort känslan, lösa människans liv eller bestämma vad som ska hända härnäst.
+
+Vittnet ska kunna möta människan med kunskap, närvaro och respekt. Ibland innebär det att lyssna. Ibland att vara tyst. Ibland att erbjuda ett verktyg, en filt, ett glas vatten, en plats i trädgården eller ett annat vittne.
+
+Och ibland innebär det viktigaste att inte göra någonting alls – utan att stanna kvar och låta människan få vara människa.
+
+
+
