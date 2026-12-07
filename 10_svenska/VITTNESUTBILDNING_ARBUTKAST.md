@@ -3148,6 +3148,544 @@ Det är en del av att vara ett vittne i Refugium Anima.
 
 
 
+Kapitel 7 – Vittnet som människa: självkännedom och gränser
+
+Vittnesutbildning för Refugium Anima
+
+---
+
+7.1. Vittnet är också en människa
+
+Ett vittne är inte en funktion utan känslor, behov eller ett eget liv. Bakom vittnesuppdraget finns en människa med erfarenheter, relationer, glädjeämnen, sorger, styrkor, osäkerheter och begränsningar.
+
+Vittnen kan bli berörda, ledsna, arga, trötta, irriterade, osäkra eller överväldigade. De kan känna sympati för vissa människor och motstånd inför andra. De kan göra misstag, missförstå situationer och ibland behöva hjälp av sina kollegor.
+
+Det är inte ett misslyckande.
+
+Vi ska inte utbilda människor till känslolösa vittnen. Vi ska hjälpa dem att bli medvetna om sina känslor och ta ansvar för hur de möter andra människor.
+
+Vittnet är en funktion. Människan bakom vittnet har samma mänskliga rättigheter som alla andra.
+
+Vittnesuppdraget får aldrig bli viktigare än människan som utför det.
+
+Ingen ska behöva offra sin egen hälsa för att vara ett gott vittne. Ingen ska behöva bevisa sin duglighet genom att orka mer än andra. Ingen ska behöva bli en viss sorts person för att passa in i vittnesgemenskapen.
+
+7.2. Självkännedom – att känna igen sina egna reaktioner
+
+Självkännedom innebär bland annat att kunna lägga märke till vad som händer inom en själv.
+
+Ett möte kan väcka känslor som vittnet inte hade förväntat sig. En besökares berättelse kan påminna om något ur vittnets eget liv. En människas sätt att tala eller agera kan väcka irritation, rädsla, sorg eller motvilja.
+
+Det första steget är att uppmärksamma reaktionen.
+
+Det andra är att undersöka den utan att omedelbart göra den till en sanning om den andra människan.
+
+Exempel:
+
+- Jag märker att jag blir irriterad.
+- Jag känner mig osäker på hur jag ska bemöta situationen.
+- Den här berättelsen berör något personligt hos mig.
+- Jag märker att jag har svårt att känna sympati för den här personen.
+- Jag känner mig trött och har svårare än vanligt att vara närvarande.
+
+En känsla är information om vad som händer inom oss. Den är inte automatiskt information om vem den andra människan är.
+
+Att känna motvilja innebär inte att besökaren har gjort något fel. Att känna rädsla innebär inte automatiskt att besökaren är farlig. Att känna irritation innebär inte att besökarens behov är orimliga.
+
+Vittnet behöver kunna skilja mellan:
+
+- Observation: Vad har jag faktiskt sett eller hört?
+- Egen reaktion: Vad känner jag?
+- Tolkning: Vad tror jag att situationen betyder?
+- Kunskap: Vad vet jag faktiskt?
+- Handling: Vad behöver jag göra nu?
+
+Denna åtskillnad är viktig för att inte låta egna känslor eller antaganden styra bemötandet.
+
+7.3. När en besökares berättelse berör något personligt
+
+Ibland berättar en besökare om något som ligger nära vittnets egna erfarenheter. Det kan handla om sorg, övergrepp, sjukdom, förlust, rädsla eller andra svåra händelser.
+
+Vittnet kan bli starkt berört. Det kan komma en tår i ögat eller uppstå en känsla av att inte längre kunna lyssna med tillräcklig närvaro.
+
+Vi kan inte alltid välja våra spontana reaktioner. En tår är inte automatiskt ett gränsöverskridande.
+
+Men det finns en viktig gräns:
+
+Besökaren ska aldrig behöva ta hand om vittnets känslor.
+
+Besökaren ska inte behöva trösta vittnet, tona ned sin berättelse, ändra sitt sätt att uttrycka sig eller försäkra vittnet om att allt är bra.
+
+Om vittnet blir berört behöver det samla sig och återvända till mötet. Om det inte fungerar behöver vittnet be en kollega ta över.
+
+Vittnet kan exempelvis säga:
+
+”Jag märker att jag inte har tillräcklig kapacitet att ta in det här just nu. Skulle det kännas okej för dig om en kollega till mig fortsätter lyssna?”
+
+Vittnet behöver inte berätta varför. Besökarens berättelse ska inte bli ett tillfälle för vittnet att redogöra för sitt eget liv.
+
+En varm överlämning
+
+Om ett vittne behöver lämna över ska besökaren inte behöva uppleva att bli övergiven mitt i ett möte.
+
+En kollega kan komma in, presenteras och ta över samtalet. Vittnet kan därefter dra sig undan.
+
+Det är en gemensam uppgift att se till att överlämningen blir trygg.
+
+7.4. Att reglera sina egna reaktioner
+
+Självreglering handlar om att kunna uppmärksamma och hantera sina egna reaktioner så att de inte tar över mötet.
+
+Det finns flera möjliga verktyg. De passar inte alla och ska inte användas som obligatoriska metoder. Vittnet behöver lära känna vilka sätt som fungerar för den egna kroppen och situationen.
+
+Exempel på verktyg:
+
+Stanna upp.
+
+Lägg märke till att en reaktion har uppstått. Försök att inte agera på den omedelbart.
+
+Återvänd till rummet.
+
+Lägg märke till kontakten med stolen, fötterna mot golvet eller händerna mot ett föremål. Orientera dig i den faktiska omgivningen.
+
+Andas naturligt.
+
+Låt andningen få vara som den är. Om det känns behagligt kan en lugn och naturlig utandning hjälpa till att samla uppmärksamheten. Tvinga aldrig fram en viss andning.
+
+Skilj mellan berättelsen och dina egna minnen.
+
+Påminn dig om att du lyssnar på en annan människas erfarenhet. Det som berättas kan beröra dig utan att du behöver ta över berättelsen.
+
+Be om stöd.
+
+Självreglering betyder inte att man alltid måste klara situationen ensam.
+
+En enkel inre påminnelse kan vara:
+
+”Det här är besökarens stund. Jag kan vara berörd utan att ta över.”
+
+Om vittnet märker att det inte längre kan vara närvarande på ett tryggt sätt ska det be om avlastning.
+
+7.5. När ett vittne inte tycker om en besökare
+
+Det måste vara tillåtet att erkänna även obekväma känslor.
+
+Ett vittne kan känna motvilja mot en besökare. Det kan finnas personliga skäl, tidigare erfarenheter, missförstånd eller fördomar bakom reaktionen.
+
+Det är inte meningsfullt att förbjuda känslan. Däremot måste vittnet ta ansvar för hur känslan påverkar beteendet.
+
+Besökaren får aldrig behöva märka att vittnet personligen ogillar hen.
+
+Det innebär bland annat att vittnet inte får:
+
+- Bli demonstrativt kort eller kyligt.
+- Visa irritation genom blickar, suckar eller kroppsspråk.
+- Undvika besökaren på ett sätt som får personen att känna sig ovälkommen.
+- Söka bekräftelse hos andra vittnen genom att utbyta blickar eller kommentarer.
+- Låta personliga uppfattningar påverka hur mycket respekt eller närvaro besökaren får.
+
+Om känslan påverkar bemötandet ska vittnet kunna be en kollega om hjälp eller överlämna mötet.
+
+Att prata om obekväma känslor
+
+Vittnen ska kunna prata ärligt med varandra om sina egna reaktioner.
+
+Det kan exempelvis vara:
+
+”Jag märker att jag har svårt för den här besökaren. Jag vet inte riktigt varför, men jag behöver undersöka det.”
+
+Sådana samtal ska ske i avskildhet, utom hörhåll för besökarna.
+
+De ska ha ett tydligt syfte: självkännedom, stöd och ansvarstagande.
+
+Det får inte bli skvaller, förlöjligande eller ett sätt att skapa en gemensam negativ bild av en besökare.
+
+En kollega ska hjälpa vittnet att undersöka sin reaktion, inte förstärka den.
+
+7.6. Vittnesgemenskapen – att hålla ryggen på varandra
+
+Tryggheten i Refugium börjar också med att vittnena kan vara trygga med varandra.
+
+Vittnen behöver kunna berätta när de har en dålig dag, känner sig ledsna, är trötta eller har något privat som påverkar dem.
+
+Ingen ska behöva redogöra för privata omständigheter för att få stöd.
+
+En kollega kan exempelvis säga:
+
+”Du, jag håller ryggen på dig idag.”
+
+Det kan betyda:
+
+- Jag ser att du kanske har det lite kämpigt.
+- Du behöver inte förklara någonting.
+- Jag finns här om du behöver hjälp.
+- Jag litar på att du själv känner vad du behöver.
+- Du är inte ensam.
+
+Vi behöver inte alltid fråga vad en människa behöver. Ibland räcker det att visa att vi finns där.
+
+Gemenskap utan tvång
+
+Vittnesgruppen får gärna präglas av värme, humor, vänskap och en känsla av samhörighet.
+
+Man ska kunna skratta tillsammans, skoja, vara lite fånig och inte behöva vara allvarlig hela tiden.
+
+Det ska också vara tillåtet att vara mer privat. Ingen ska behöva berätta om sitt liv, bli nära vän med alla eller delta i sociala aktiviteter för att räknas som en del av gemenskapen.
+
+Öppenhet är en möjlighet, inte en skyldighet.
+
+Det ska finnas plats för både den som gärna delar med sig och den som föredrar att hålla sitt privatliv för sig själv.
+
+7.7. Kritik, beröm och återkoppling
+
+Vittnesgemenskapen måste alltid vara öppen för både kritik och beröm.
+
+Kritik kan visa att något behöver förändras. Beröm kan visa att något fungerar bra och är värt att fortsätta med.
+
+Ingen ska behöva vara rädd för att framföra en annan uppfattning, inte heller när den utmanar etablerade arbetssätt eller gruppens självbild.
+
+Att lyssna på kritik betyder inte att automatiskt hålla med. Det betyder att vara beredd att undersöka det som sägs.
+
+Vi behöver kunna:
+
+- Lyssna utan att omedelbart gå i försvar.
+- Fråga vad kritiken grundas på.
+- Försöka förstå den andra personens perspektiv.
+- Beskriva vår egen uppfattning utan att förminska någon annan.
+- Erkänna när vi har missat något.
+- Ändra oss när det finns anledning.
+
+Vi behöver också kunna ta emot beröm utan att bli självbelåtna eller göra oss själva till förebilder.
+
+Återkoppling mellan kollegor
+
+Om ett vittne märker att en kollega exempelvis blir kort i tonen, undviker en besökare eller visar irritation behöver det kunna tas upp.
+
+Sådan återkoppling ska inte framföras inför besökare.
+
+En kollega kan exempelvis fråga:
+
+”Tommy, har du fem?”
+
+Om Tommy har möjlighet går de undan till personalutrymmet. Om han inte har möjlighet får de komma överens om en annan tid eller hitta en annan kollega.
+
+Vid omedelbara säkerhetsproblem ska man naturligtvis agera direkt. Man väntar inte med att skydda en besökare för att få till ett ostört samtal.
+
+En återkoppling ska inte kastas ur sig och sedan lämnas därhän. Den som tar upp något behöver också vara beredd att lyssna på kollegans svar.
+
+Ingen ska behöva ta emot kritik utan att också få möjlighet att bemöta den. Ingen ska heller kunna avfärda återkoppling utan att först ha lyssnat på vad kollegan vill förmedla.
+
+Syftet är att förstå, lära och vid behov förändra.
+
+7.8. Att göra fel och ta ansvar
+
+Ett vittne behöver inte vara felfritt.
+
+Men ett vittne måste vara berett att ta ansvar för sina fel.
+
+Det innebär att kunna:
+
+1. Upptäcka eller ta emot information om att något blivit fel.
+2. Lyssna på hur handlingen påverkade en annan människa.
+3. Erkänna sin egen del utan att skylla ifrån sig.
+4. Be om ursäkt utan att kräva förlåtelse.
+5. Försöka reparera det som går att reparera.
+6. Förändra sitt handlande när det behövs.
+
+En ursäkt är inte ett krav på att den andra människan ska förlåta.
+
+Att någon har blivit illa bemött måste tas på allvar. Den som drabbats har rätt att bli lyssnad på och få situationen hanterad.
+
+Men förödmjukelse och skambeläggning hjälper inte människor att ta ansvar. De riskerar i stället att göra att misstag döljs.
+
+Vi ska inte vara rädda för varandras mänsklighet. Vi ska ta ansvar för hur vi möter den.
+
+7.9. När ett vittne behöver avlastning
+
+Ibland räcker det inte att samla sig en stund.
+
+Ett vittne kan behöva lämna över ett möte, ta en paus eller avsluta sitt pass.
+
+Det ska vara möjligt utan att personen behöver skämmas eller försvara sig.
+
+En kollega kan exempelvis säga:
+
+Till gästen: "Jag behöver akut låna Mia i fem minuter, klarar du en liten stund ensam?" 
+
+Och i personalens utrymme, med stängd dörr och låg röst:
+
+”Mia, orkar du nu? Eller vill du rasta lite? Jag tar Lenarto om du inte pallar just nu.”
+
+Det kan vara en enkel och varm fråga som gör det möjligt att svara ärligt.
+
+Om Mia inte orkar fortsätta kan hon gå hem.
+
+Det finns flera olika situationer:
+
+- Paus: Vittnet behöver samla sig en stund.
+- Avlastning: Vittnet behöver lämna över ett möte eller en uppgift.
+- Avslutat pass: Vittnet har inte kapacitet att fortsätta arbeta den dagen.
+
+Det är inte ett misslyckande att behöva något av detta.
+
+Att gå hem efter en svår dag
+
+Ibland kan det vara skönt att få promenera ensam efter en jobbig dag. Man kanske behöver frisk luft, tystnad och tid att tänka färdigt.
+
+Kollegorna behöver inte automatiskt följa med eller göra hemgången till ett grupprojekt.
+
+Men det kan vara omtänksamt att skicka ett enkelt sms:
+
+”Kom du hem okej?”
+
+Eller nästa morgon:
+
+”Har du sovit okej i natt? Jag tänker på dig. /Nancy”
+
+Sådan kontakt ska vara frivillig. Den får inte bli en kontrollrutin eller skapa förväntningar på att personen måste svara eller berätta hur den mår.
+
+Vi erbjuder omsorg, men respekterar också varandras behov av avstånd.
+
+7.10. När ett vittne behöver en längre paus
+
+Om ett vittne upprepade gånger behöver mer stöd än kollegorna förmår ge behöver situationen undersökas tillsammans.
+
+Det kan vara dags för ett allvarligt men respektfullt samtal.
+
+Frågan ska inte vara om personen duger som människa. Frågan är om vittnesuppdraget just nu är rätt sammanhang och om det finns andra arbetsuppgifter som passar bättre.
+
+Kanske skulle personen må bra av en paus från vittnesuppdraget och i stället ägna sig åt något annat under en tid.
+
+Det kan exempelvis vara:
+
+- En period i Lyceum Musaeum.
+- Att hålla i eller utveckla vittnesutbildningen.
+- Att arbeta mer i odlingarna.
+- Att baka bröd.
+- Att delta i någon annan praktisk eller kreativ verksamhet.
+
+Det här är inte en degradering eller ett straff.
+
+En människa kan behöva lämna en funktion utan att lämna gemenskapen.
+
+Att hjälpa någon att hitta ett annat sammanhang kan vara lika mycket omsorg som att be någon stanna.
+
+Samtal om återgång
+
+Om personen senare vill återvända till vittnesuppdraget är det rimligt att ha ett gemensamt samtal med andra som arbetar i vittnesuppdraget.
+
+Man kan undersöka:
+
+- Hur personen själv upplever sin beredskap.
+- Vad som har förändrats sedan pausen.
+- Vilka situationer som känns möjliga att möta.
+- Vilket stöd som kan behövas.
+- Hur en försiktig återgång skulle kunna se ut.
+
+Det kan också vara lämpligt att pröva vittnesuppdraget tillsammans med en kollega och sedan följa upp erfarenheterna.
+
+Detta är inte en hemlig examination eller ett prov på människans värde, lojalitet eller duglighet.
+
+Syftet är att gemensamt undersöka om förutsättningarna för ett tryggt uppdrag finns.
+
+En paus är inte en bestraffning. En återgång är inte en belöning. Båda är delar av ett gemensamt ansvar.
+
+7.11. Att vara vittne och besökare
+
+Ett vittne kan själv behöva Refugium.
+
+När det händer ska personen kunna komma dit som besökare och få samma respekt, värme och värdighet som alla andra.
+
+Vittnet ska inte behöva förklara varför det behöver stöd.
+
+Det kan vara praktiskt att använda ett annat Refugium än det där man arbetar, om det finns möjlighet. Men det ska inte vara ett krav. Ingen ska nekas tillträde till sitt eget Refugium för att det saknas ett alternativ.
+
+Vittnet kan säga:
+
+”Just nu behöver jag vara besökare, inte vittne.”
+
+Det ska inte automatiskt innebära att personen förlorar sitt uppdrag eller sin plats i gemenskapen.
+
+Att själv behöva stöd är inte ett tecken på olämplighet. Det avgörande är om personen har förutsättningar att utföra vittnesuppdraget tryggt när hen återgår till funktionen.
+
+7.12. Vänskap mellan vittnen och besökare
+
+Äkta vänskap kan uppstå mellan människor som möts på Refugium. Det är inte något som går att förbjuda eller planera fram.
+
+Men vittnesuppdraget innebär ett särskilt ansvar.
+
+En besökare är aldrig skyldig att återvända, hålla kontakt, visa uppskattning eller utveckla en personlig relation med ett vittne.
+
+Ett gott möte skapar ingen återbetalningsskyldighet.
+
+En vänskap får inte användas för att påverka besökarens beslut eller skapa en förväntan om fortsatt kontakt.
+
+Om en besökare och ett vittne utvecklar en nära privat vänskap behöver de också vara medvetna om att det kan uppstå en intressekonflikt om vännen senare söker stöd på Refugium.
+
+Då bör en annan kollega ta vittnesfunktionen.
+
+Om de möts utanför Refugium är det besökaren som avgör om hen vill hälsa, prata eller hålla avstånd. Vittnet ska inte förutsätta att den privata relationen får visas eller nämnas inför andra.
+
+Vittnets privata känslor får aldrig bli besökarens ansvar.
+
+7.13. Vittnesgemenskapens professionella stolthet
+
+På Refugium finns ingen stolthet utom yrkesstolthet!
+
+Med det menas inte prestige, status eller att vara den bästa och mest uppskattade personen i gruppen.
+
+Yrkesstolthet handlar om att:
+
+- Kunna erkänna misstag.
+- Respektera en besökares nej.
+- Be om hjälp när det behövs.
+- Lämna över utan prestige.
+- Ta emot kritik och beröm.
+- Behandla människor värdigt även när man själv känner motstånd.
+- Inte kräva tacksamhet.
+- Inte mäta sitt värde genom hur många besökare som föredrar en.
+
+Om en besökare hellre vill prata med en annan kollega ska vittnet kunna acceptera det utan att bli sårat eller defensivt.
+
+Besökarens val är inte ett betyg på vittnets människovärde eller arbetsinsats.
+
+Vittnen behöver också uppskattning och bekräftelse. Det behovet ska kunna tillgodoses i vittnesgemenskapen, genom kollegial uppskattning, samtal och gemensamma aktiviteter.
+
+Det ska aldrig bli besökarens uppgift att tillfredsställa vittnets behov av uppskattning.
+
+Vi ger inte för att få. Vi finns där för att en annan människa har rätt att få finnas.
+
+7.14. Skam, skuld och ansvar
+
+Detta behöver sägas utan omsvep:
+
+INGENTING ÄR SKAM ELLER SKULD I VITTNESUPPDRAGET!
+
+Att bli berörd är ingen skam.
+
+Att bli trött är ingen skam.
+
+Att behöva hjälp är ingen skam.
+
+Att göra fel är ingen skam.
+
+Att be om ursäkt är ingen skam.
+
+Att lämna över är ingen skam.
+
+Att ta en paus är ingen skam.
+
+Att byta arbetsuppgift är ingen skam.
+
+Att inse att man inte längre vill vara vittne är ingen skam.
+
+Men frånvaro av skam och skuld betyder inte frånvaro av ansvar.
+
+Om ett vittne gör någon illa behöver det tas på allvar. Den som drabbats ska få upprättelse och vittnet behöver ta ansvar för sina handlingar.
+
+Det går att göra detta utan att förödmjuka, skuldbelägga eller stämpla människan.
+
+Ingen ska behöva dölja sina begränsningar av rädsla för bestraffning eller förlust av människovärde.
+
+Vi tar ansvar för våra handlingar, lär av våra misstag och hjälper varandra vidare.
+
+Människovärdet är aldrig föremål för omprövning.
+
+7.15. Praktiska övningar och gemensam träning
+
+Självkännedom och ansvarstagande kan inte läras enbart genom att läsa en text.
+
+Vittnen behöver få möjlighet att förstå, se, pröva och reflektera över de situationer och verktyg som beskrivs i utbildningen.
+
+Övningarna ska vara återkommande. Det ska vara naturligt att träna på att be om hjälp, lämna över, ta emot kritik och erkänna misstag.
+
+Ingen ska tvingas att berätta om privata erfarenheter eller delta i känslomässigt laddade rollspel. Det ska alltid finnas alternativa sätt att delta.
+
+Övning 1 – Känna igen den egna reaktionen
+
+Deltagarna får beskriva fiktiva möten där ett vittne kan känna irritation, rädsla, sorg eller osäkerhet.
+
+Uppgiften är att skilja mellan observation, egen känsla, tolkning och handling.
+
+Syftet är att upptäcka hur lätt en egen reaktion kan bli en förhastad slutsats om någon annan.
+
+Övning 2 – Be om avlastning
+
+Deltagarna får öva på att säga:
+
+”Jag behöver att du tar över en stund.”
+
+Kollegan får öva på att svara utan att ifrågasätta eller skuldbelägga:
+
+”Självklart. Jag tar över.”
+
+Övningen ska också innehålla en varm överlämning till besökaren.
+
+Övning 3 – Ta emot återkoppling
+
+Deltagarna får öva på att ge och ta emot saklig återkoppling.
+
+Den som får återkoppling tränar på att lyssna färdigt, ställa frågor och beskriva sin egen upplevelse.
+
+Den som ger återkoppling tränar på att beskriva konkreta observationer utan att tillskriva kollegan motiv eller egenskaper.
+
+Övning 4 – Erkänna ett misstag
+
+Deltagarna får arbeta med fiktiva situationer där ett vittne har agerat olämpligt.
+
+De får träna på att:
+
+- Erkänna vad som hände.
+- Lyssna på konsekvenserna.
+- Ta ansvar för sin del.
+- Be om ursäkt utan att kräva förlåtelse.
+- Fundera över hur situationen kan repareras.
+
+Övning 5 – Kollegial omsorg
+
+Deltagarna får öva på att uppmärksamma när en kollega verkar behöva stöd.
+
+De får pröva olika sätt att erbjuda hjälp utan att tränga sig på.
+
+Exempel:
+
+”Du, jag håller ryggen på dig idag.”
+
+”Vill du att jag tar över en stund?”
+
+”Vill du gå hem? Jag ordnar överlämningen.”
+
+Övningen ska också belysa att omtanke ibland innebär att låta en kollega vara ifred.
+
+---
+
+7.16. Sammanfattning – människan bakom vittnesfunktionen
+
+Vittnesuppdraget kräver närvaro, omdöme och ansvar. Men det kräver inte att människor upphör att vara människor.
+
+Vittnen får bli trötta, berörda, arga, osäkra och ledsna. De får behöva stöd. De får göra misstag och lära sig av dem. De får byta uppgifter, ta pauser och lämna vittnesuppdraget.
+
+Vittnesgemenskapen ska vara öppen för kritik och beröm, för allvar och humor, för närhet och behov av avstånd.
+
+Ingen ska behöva vara perfekt för att få tillhöra gemenskapen.
+
+Ingen ska behöva offra sin egen Baslinje för att upprätthålla någon annans.
+
+Och ingen ska behöva dölja sin mänsklighet för att få vara vittne.
+
+Vi ska inte vara rädda för varandras mänsklighet. Vi ska ta ansvar för hur vi möter den.
+
+Avslutande grundprincip
+
+Vittnesuppdraget finns för människan. Människan finns inte för vittnesuppdraget.
+
+LIVET → BASLINJEN → MÄNSKLIG SUVERÄNITET.
+
+
+
+
+
+
 
 
 
