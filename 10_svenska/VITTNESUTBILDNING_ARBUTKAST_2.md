@@ -1,4 +1,4 @@
-kapitel/lektion 5. Kroppsliga och personliga verktyg
+5. Kroppsliga och personliga verktyg
 
 Människor kan ha olika erfarenheter av verktyg som hjälper dem att finna stadga, kontakt med kroppen eller en känsla av skydd. Några av dessa kan användas i Refugium som frivilliga erbjudanden.
 
