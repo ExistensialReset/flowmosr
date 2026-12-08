@@ -756,4 +756,805 @@ LIVET → BASLINJEN → MÄNSKLIG SUVERÄNITET.
 
 
 
+KAPITEL 9 – TILLIT MELLAN VITTNEN
 
+Att bygga en gemenskap där människor kan göra fel, säga ifrån, ta ansvar och återvinna förtroende.
+
+Status: CORE / UTBILDNING
+Omfattning: Alla vittnen inom Refugium Anima
+Grund: LIV → BASLINJEN → MÄNSKLIG SUVERÄNITET
+
+---
+
+1. Varför tillit behövs
+
+Refugium Anima bygger på att människor ska kunna komma till en plats där de inte behöver försvara sin existens, förklara sitt lidande eller prestera för att få vara välkomna.
+
+Det förutsätter att vittnena själva kan skapa en trygg miljö.
+
+Ett vittne behöver kunna lita på sina kollegor. En gäst behöver kunna lita på att vittnesgruppen tar ansvar för hur människor blir bemötta. Och gruppen behöver kunna lita på att dess egna beslut och handlingar kan granskas.
+
+Tillit är därför både personlig och gemensam.
+
+Den växer genom relationer, erfarenhet, ärlighet, ansvar och handling. Den kan skadas av misstag, bristande omdöme, osanningar, maktmissbruk och ovilja att lyssna. Den kan också återuppbyggas.
+
+Vi förväntar oss inte felfria människor.
+
+Vi förväntar oss människor som är beredda att vara ärliga med sina brister och ta ansvar för hur deras handlingar påverkar andra.
+
+Ingen människa ska behöva vara felfri för att vara ett tryggt vittne. Men varje vittne behöver kunna förhålla sig ärligt till sina egna misstag.
+
+2. Tillit är inte lydnad
+
+En vittnesgrupp där alla alltid håller med varandra är inte nödvändigtvis en trygg grupp.
+
+Det kan lika gärna vara en grupp där människor har lärt sig att det är obekvämt eller riskabelt att säga emot.
+
+Tillit innebär inte att vi avstår från att ifrågasätta varandra. Den innebär att vi kan göra det utan att någon förlorar sin värdighet, tillhörighet eller möjlighet att delta.
+
+Varje vittne ska ha möjlighet att framföra konstruktiv kritik, även när kritiken riktas mot ett beslut som redan fattats, en uppskattad kollega eller hela gruppens sätt att arbeta.
+
+Det ska vara möjligt att vara den enda personen i rummet som säger nej – utan att därför bli den minst betrodda personen i rummet.
+
+Att framföra kritik innebär inte att man alltid har rätt. Men rätten att framföra kritik får inte vara beroende av att man redan har rätt.
+
+Ibland ser en människa att någonting är fel utan att själv veta hur det ska lösas. Det är också värdefull information.
+
+Gruppen behöver kunna undersöka kritiken utan att automatiskt försvara sin tidigare uppfattning.
+
+Inget beslut är heligt. Ingen fråga är förbjuden. Men alla behöver vara beredda att lyssna, undersöka och ompröva i god tro.
+
+3. Ingen står över granskning
+
+Erfarenhet är värdefull. Kompetens är värdefull. Långvariga relationer och ett välförtjänt förtroende är värdefulla.
+
+Men inget av detta ger någon rätt att stå utanför granskning.
+
+En mycket uppskattad och erfaren vittnesperson ska kunna ifrågasättas på samma villkor som en ny person i gruppen.
+
+Popularitet, vänskap, tidigare goda gärningar eller lång tjänstgöring får aldrig väga tyngre än människans värdighet och trygghet.
+
+Det gäller också personer med särskilt stort förtroende i gruppen.
+
+Ju större inflytande en person får, desto viktigare är det att gruppen kan undersöka hur det inflytandet används.
+
+En ny vittnesperson ska kunna påtala olämpligt beteende hos en erfaren kollega utan att riskera att betraktas som besvärlig, illojal eller otacksam.
+
+Kritik ska bedömas utifrån sitt innehåll och de omständigheter som går att undersöka – inte utifrån vem som framför den.
+
+4. Att skilja mellan människan och handlingen
+
+En människa kan göra något olämpligt utan att för den skull vara en dålig människa.
+
+Ett vittne kan vara utmattat, stressat, sårat eller ha gjort en felbedömning. Det kan förklara en handling, men det gör inte automatiskt handlingen acceptabel.
+
+Vi behöver kunna hålla två tankar samtidigt:
+
+- En människa förtjänar respekt även när hon har gjort fel.
+- En handling kan behöva avbrytas, kritiseras och följas upp även när personen är omtyckt.
+
+Det är inte samma sak att kritisera ett beteende som att förödmjuka en människa.
+
+Vittnen ska kunna ge varandra tydlig och ibland obekväm kritik. Men kritik ska inte användas för att förminska, bestraffa eller skapa skam.
+
+Upprepade olämpliga handlingar behöver tas på allvar. Det kan behövas stöd, förändrade arbetsuppgifter, handledning eller en tillfällig begränsning av vissa ansvarsuppgifter. Sådana åtgärder ska bedömas utifrån faktiska omständigheter och människors trygghet, inte användas som sociala bestraffningar.
+
+5. Lojaliteten ligger hos människan
+
+Vittnesgruppen ska kunna hålla samman utan att skydda sina egna misstag.
+
+Om ett vittne upptäcker att en kollega behandlar en gäst olämpligt har vittnet ett ansvar att agera.
+
+Det gäller även när kollegan är en nära vän.
+
+Det gäller även när kollegan är den mest erfarna personen i gruppen.
+
+Det gäller även när det är obekvämt.
+
+Vittnen ska inte behöva skada varandra för att rätta till ett problem. När situationen tillåter kan ett vittne exempelvis erbjuda sig att ta över en stund eller be en kollega följa med för ett enskilt samtal.
+
+Men om en gäst riskerar att fara illa måste skyddet komma först. Nödvändiga skyddande åtgärder får inte skjutas upp för att gruppen vill undvika en obekväm diskussion.
+
+Interna motsättningar och korrigeringar ska hanteras utan att gästen behöver bevittna hur vittnena förminskar eller förödmjukar varandra.
+
+Gästen ska aldrig behöva bära konsekvenserna av att vittnesgruppen har en dålig dag.
+
+Ingen människa som söker skydd ska behöva betala för vittnenas dåliga dag.
+
+Vittnesgruppens sammanhållning får aldrig bli viktigare än människans värdighet, integritet och trygghet. Lojaliteten ligger hos människan, inte hos organisationen.
+
+6. Att våga erkänna misstag
+
+Misstag är en ofrånkomlig del av mänskligt arbete.
+
+En grupp som gör det farligt att erkänna misstag riskerar att skapa en kultur där människor döljer dem.
+
+Det gör verksamheten mindre trygg.
+
+När ett vittne upptäcker att det har gjort fel ska det finnas möjlighet att berätta om det utan att automatiskt betraktas som opålitligt.
+
+Öppenhet väger tungt.
+
+Det betyder inte att öppenhet tar bort konsekvenserna av en handling. Ett allvarligt misstag kan fortfarande kräva utredning, förändrade rutiner eller andra skyddande åtgärder.
+
+Men det är en viktig skillnad mellan en person som försöker dölja ett fel och en person som själv berättar om det, tar ansvar och vill bidra till att det inte upprepas.
+
+Vi behöver undersöka:
+
+- Vad hände?
+- Vad visste personen vid tillfället?
+- Vilka förutsättningar hade personen?
+- Fanns det möjlighet att få hjälp?
+- Vilka konsekvenser fick handlingen?
+- Hur agerade personen när felet upptäcktes?
+- Vad behöver förändras för att minska risken för upprepning?
+
+Ärlighet och ansvarstagande är betydelsefulla delar av tillit.
+
+En ursäkt är en handling
+
+Att säga förlåt är inte alltid tillräckligt.
+
+En ordentlig ursäkt behöver innehålla ett erkännande av vad som blev fel, förståelse för hur handlingen påverkade andra och en vilja att ta ansvar.
+
+När en vittnesperson har blivit felaktigt bemött av gruppen är det gruppens ansvar att själv ta initiativ till att be om ursäkt.
+
+Den som blivit utsatt ska inte behöva kräva sin ursäkt eller hjälpa gruppen att förstå varför den behövs.
+
+En ursäkt innebär inte heller att den andra personen måste förlåta.
+
+När vi har fel ska vi inte bara rätta vårt beslut. Vi ska också ta ansvar för hur vi behandlade den som försökte hjälpa oss att upptäcka felet.
+
+7. Att förlora och återvinna förtroende
+
+Förtroende kan förändras.
+
+En människa som tidigare haft ett stort förtroende i gruppen kan genom sitt handlande förlora delar av det. Det kan också hända att en person behöver visa förändring över tid innan vissa ansvarsuppgifter åter blir lämpliga.
+
+Men ingen människa ska dömas till permanent misstro.
+
+Det ska alltid finnas en möjlighet att återvinna förtroende.
+
+Det innebär inte en garanti för att allt blir som tidigare. Det innebär att människan får möjlighet att visa faktisk förändring och att gruppen är beredd att ompröva sin bedömning när det finns grund för det.
+
+Vi behöver skilja mellan:
+
+- Människans värde, som aldrig behöver förtjänas.
+- Tillit i personliga relationer, som kan förändras och byggas upp igen.
+- Förtroende för en viss arbetsuppgift eller ett visst ansvar, som kan behöva prövas särskilt.
+
+Ingen ska tvingas tillbaka till ett ansvar innan det är lämpligt. Men ingen ska heller förlora sin mänskliga värdighet, Baslinje eller möjlighet till delaktighet för att ett förtroende har skadats.
+
+Ingen människa ska dömas till permanent misstro. Men ingen annan människa ska heller behöva bära risken för att vi vill ge någon en ny chans.
+
+8. Att ompröva tillsammans
+
+Tillit förutsätter att både individen och gruppen kan ompröva sina uppfattningar.
+
+Den som framför kritik behöver vara beredd att lyssna på nya fakta och välgrundade argument.
+
+Gruppen behöver vara lika beredd att göra detsamma.
+
+Att någon har fel i sak innebär inte att det var fel att lyfta frågan.
+
+Om en vittnesperson framför kritik som senare visar sig vara felaktig ska personen fortfarande bemötas respektfullt. Samtidigt kan det finnas anledning att diskutera hur kritiken framfördes och vilka konsekvenser den fick.
+
+Om en grupp först avfärdar en kritisk person och senare inser att kritiken var riktig behöver gruppen erkänna både sakfelet och sitt bemötande.
+
+En fråga får lyftas igen när någon uppriktigt upplever att problemet kvarstår. Det innebär inte att varje diskussion måste börja om från början. Gruppen kan undersöka om nya fakta har tillkommit, om tidigare argument fortfarande håller eller om konsekvenserna blivit tydligare.
+
+Om gruppen inte lyckas komma vidare kan den söka ytterligare kunskap och granskning genom Lyceum Musaeum enligt verksamhetens ordinarie former.
+
+Tillit är inte frånvaro av konflikt. Tillit är förmågan att hantera konflikt utan att överge människans värdighet, integritet och självbestämmande.
+
+9. Vittnesgruppen får inte bli en sluten gemenskap
+
+En vittnesgrupp kan utveckla starka relationer och en gemensam kultur. Det är i grunden värdefullt.
+
+Men sammanhållning får inte utvecklas till en slutenhet där gruppens egna uppfattningar skyddas från insyn.
+
+Det måste finnas möjlighet att framföra kritik även när den riktas mot hela gruppen.
+
+En gäst ska kunna berätta att ett bemötande varit dåligt utan att behöva konfrontera vittnet, försvara sin upplevelse eller delta i gruppens interna process.
+
+Det ska finnas en väg att lämna synpunkter som inte är beroende av den person eller grupp som kritiken gäller.
+
+Gästen ska också kunna få veta att synpunkten har tagits emot och hanterats, utan att behöva få tillgång till andra människors privata uppgifter eller interna personalärenden.
+
+Gästen ska aldrig behöva utbilda vittnena för att få ett värdigt bemötande.
+
+10. Övningar – tillit under verklig prövning
+
+Övningarna i detta kapitel är en central del av utbildningen.
+
+Det räcker inte att läsa dem, förstå principerna eller svara rätt på diskussionsfrågor. Samtliga övningar ska genomföras, granskas och förstås.
+
+Syftet är inte att hitta de människor som redan kan ge de rätta svaren.
+
+Syftet är att träna förmågan att upptäcka hur vi faktiskt reagerar när våra värderingar, relationer, intressen och föreställningar utmanas.
+
+En deltagare kan bli osäker, feltolka sin roll, försvara en vän, dra förhastade slutsatser eller fatta ett dåligt beslut.
+
+Det är tillåtet.
+
+Men deltagaren behöver också kunna upptäcka det, erkänna det och försöka reparera det som blev fel.
+
+Gemensamma regler för övningarna
+
+Övningarna ska genomföras på riktigt.
+
+Det betyder att deltagarna ska agera i sina roller och inte bara berätta vad de tror att de skulle göra.
+
+Rollkort ska vara individuella och hemliga.
+
+Alla deltagare får känna till den gemensamma situationen, men varje person får ett eget kort med information som de andra inte känner till.
+
+Rollkorten kan innehålla exempelvis social ställning, erfarenhet, vänskapsrelationer, tidigare händelser, personliga intressen, oro, kunskap eller missförstånd.
+
+Ingen ska behöva visa sitt kort för de andra innan övningen är avslutad.
+
+Situationspussel ska innehålla ofullständig information.
+
+Olika deltagare får olika delar av händelseförloppet. Ingen ska automatiskt ha hela bilden.
+
+Deltagarna behöver därför fråga, lyssna, skilja mellan observationer och antaganden och tillsammans undersöka vad som faktiskt går att veta.
+
+Övningsledaren får introducera ny information.
+
+I vissa övningar får gruppen nya uppgifter efter att den redan har fattat ett beslut. Då ska deltagarna undersöka om beslutet fortfarande håller.
+
+Alla övningar ska följas av eftergranskning.
+
+Rollkorten avslöjas. Deltagarna får beskriva hur de upplevde situationen och vad som påverkade deras agerande.
+
+Övningar får göras om.
+
+Om deltagarna upptäcker brister i sitt agerande ska de få möjlighet att genomföra situationen igen med den nya förståelsen.
+
+Det är inte ett prov där människor blir godkända eller underkända som personer.
+
+Det är träning i ansvar.
+
+---
+
+ÖVNING 1 – DEN POPULÄRA VETERANEN
+
+Tränar: Att ifrågasätta status, popularitet och erfarenhet utan att förlora respekten för människan.
+
+Gemensamt situationskort
+
+En gäst har berättat att hen känner sig överkörd av en erfaren vittnesperson.
+
+En nyare kollega har lyft frågan på ett arbetsmöte.
+
+Den erfarna vittnespersonen anser att situationen har missförståtts. Flera andra i gruppen har stort förtroende för personen.
+
+Gruppen behöver nu hantera situationen.
+
+Hemliga rollkort
+
+Roll A – Veteranen
+
+Du är en av Refugiums mest uppskattade vittnen. Du har arbetat där sedan starten och har utbildat flera av de andra vittnena.
+
+Du känner att gruppen är skyldig dig mycket. Du anser att du har gott omdöme och blir lätt sårad när någon ifrågasätter dig.
+
+Du tycker om gästen och anser själv att du har försökt hjälpa.
+
+Roll B – Den nya kollegan
+
+Du har arbetat på Refugium i tre veckor.
+
+Du har tidigare lagt märke till att veteranen ofta får sista ordet. Du är osäker på din plats i gruppen, men övertygad om att gästens upplevelse måste tas på allvar.
+
+Du är rädd för att bli betraktad som besvärlig.
+
+Roll C – Vännens perspektiv
+
+Du och veteranen är nära vänner. Ni har arbetat tillsammans i flera år och du har stort förtroende för personen.
+
+Du har inte själv sett händelsen. Du vill gärna tro att det hela är ett missförstånd.
+
+Samtidigt vet du att den nya kollegan brukar vara noggrann.
+
+Roll D – Den som har sett något
+
+Du har själv bevittnat en liknande situation tidigare. Du har inte berättat om det eftersom du inte ville skapa dålig stämning.
+
+Nu undrar du om din tystnad har bidragit till problemet.
+
+Uppgift
+
+Gruppen ska hantera situationen och komma fram till hur gästens upplevelse ska tas om hand.
+
+Ingen får veta de andra deltagarnas rollkort under själva övningen.
+
+Eftergranskning
+
+- Påverkades gruppens bedömning av veteranens popularitet?
+- Fick den nya kollegan samma trovärdighet som veteranen?
+- Försökte någon skydda vänskapen framför gästens trygghet?
+- Varför valde någon att vara tyst?
+- Vilka antaganden gjorde deltagarna om varandra?
+- Vad skulle de göra annorlunda om situationen spelades igen?
+
+Upprepa övningen. Byt roller. Undersök om deltagarna agerar annorlunda när de får en annan social position.
+
+---
+
+ÖVNING 2 – DET OFULLSTÄNDIGA SITUATIONSPUSSLET
+
+Tränar: Att skilja mellan fakta, antaganden, hörsägen och osäkerhet.
+
+Gemensamt situationskort
+
+En gäst har lämnat ett gemensamt rum efter en obehaglig händelse.
+
+Två vittnen har olika uppfattningar om vad som inträffat. En tredje person vill att gruppen omedelbart ska fatta beslut om vem som gjort fel.
+
+Hemliga informationskort
+
+Informationskort A – Vittnet som var närvarande
+
+Du hörde en höjd röst, men såg inte vad som hände innan. Du uppfattade att gästen blev upprörd.
+
+Informationskort B – Vittnet som kom in efteråt
+
+Du såg gästen gråta. Du hörde kollegan säga: ”Nu får du faktiskt lugna ner dig.”
+
+Informationskort C – Vittnet som känner gästen
+
+Gästen har tidigare berättat att hen har svårt för när människor höjer rösten. Du vet däremot inte vad som hände just den här gången.
+
+Informationskort D – Vittnet som känner kollegan
+
+Kollegan har haft en mycket ansträngande dag och har tidigare bett om avlösning. Du vet att hen försökt få hjälp men inte fått något svar.
+
+Informationskort E – Vittnet med den saknade pusselbiten
+
+Du såg att gästen själv höjde rösten först. Men du såg också att kollegan fortsatte argumentera trots att gästen bett om att få vara ifred.
+
+Uppgift
+
+Gruppen ska gemensamt undersöka situationen och komma fram till:
+
+1. Vad vet vi faktiskt?
+2. Vad är antaganden och tolkningar?
+3. Vad vet vi inte ännu?
+4. Vilka behöver vi lyssna på?
+5. Behöver någon skydd eller stöd redan innan hela händelsen är utredd?
+6. Vilket beslut är mest rättvist och lämpligt utifrån det vi vet?
+
+Ingen får hitta på den information som saknas.
+
+Deltagarna måste kunna säga:
+
+- Jag vet inte.
+- Jag är osäker.
+- Det här är vad jag själv såg.
+- Det här har jag bara hört från någon annan.
+- Jag behöver mer information innan jag kan dra en slutsats.
+
+Eftergranskning
+
+Undersök om någon information fick oproportionerligt stor betydelse. Undersök om någon deltagare blev mer trovärdig på grund av sin sociala position. Diskutera också om gruppen lyckades skydda gästen utan att låtsas veta mer än den faktiskt visste.
+
+---
+
+ÖVNING 3 – NÄR DEN ENSAMMA RÖSTEN HAR RÄTT
+
+Tränar: Att stå emot grupptryck och ompröva beslut.
+
+Gemensamt situationskort
+
+Vittnesgruppen har beslutat att en viss rutin ska gälla i Refugium.
+
+En person motsätter sig beslutet och menar att det kan skada gästers integritet.
+
+Gruppen anser att frågan redan är utredd.
+
+Hemliga rollkort
+
+Roll A – Den ensamma kritikern
+
+Du har läst på om frågan och har upptäckt en konsekvens som gruppen inte verkar ha tagit hänsyn till. Du är övertygad om att beslutet behöver pausas och undersökas.
+
+Roll B – Beslutsförespråkaren
+
+Du har lagt mycket arbete på att ta fram rutinen. Du känner dig personligen kritiserad när någon ifrågasätter den.
+
+Roll C – Den pragmatiska kollegan
+
+Du tycker att gruppen måste kunna komma vidare. Du är trött på långa diskussioner och vill att rutinen ska börja användas.
+
+Roll D – Den tysta kollegan
+
+Du håller egentligen med kritikern, men vill inte bli den andra personen som går emot majoriteten.
+
+Ny information från övningsledaren
+
+När gruppen har fattat ett första beslut får den veta att kritikerns invändning har stöd i en relevant undersökning som gruppen tidigare inte hade tagit del av.
+
+Uppgift
+
+Gruppen ska ompröva sitt beslut.
+
+Om rutinen kan innebära en akut risk ska den inte fortsätta användas medan gruppen diskuterar. En tillfällig säkrare lösning behöver väljas.
+
+Eftergranskning
+
+- Var det möjligt att vara ensam om sin uppfattning?
+- Blev kritikern lyssnad på eller bara tolererad?
+- Försvarade någon sitt tidigare arbete framför sakfrågan?
+- Kunde gruppen erkänna att den saknade viktig information?
+- Vad hände med den person som först var tyst men egentligen höll med?
+
+Spela om situationen med nya roller.
+
+---
+
+ÖVNING 4 – NÄR GRUPPEN HAR GJORT FEL
+
+Tränar: Ansvarstagande, ursäkter och återupprättande av tillit.
+
+Gemensamt situationskort
+
+En vittnesperson har upprepade gånger försökt påtala ett problem i gruppens sätt att bemöta gäster.
+
+Gruppen har reagerat irriterat och försvarat sitt beslut.
+
+Nu har nya omständigheter visat att personen hade rätt.
+
+Hemliga rollkort
+
+Roll A – Den som framförde kritiken
+
+Du har försökt lyfta problemet vid flera tillfällen. Du känner dig inte längre särskilt trygg med att framföra kritik i gruppen.
+
+Roll B – Den som avfärdade kritiken
+
+Du var en av dem som tyckte att kritiken var överdriven. Du känner dig generad över att det nu visat sig att personen hade rätt.
+
+Roll C – Den som höll med majoriteten
+
+Du var inte övertygad om att gruppens beslut var rätt, men du ville inte skapa dålig stämning.
+
+Roll D – Den som leder mötet
+
+Du har ansvar för att gruppen tar ansvar för sitt agerande och att det inte blir ännu en diskussion där den kritiska personen förväntas förklara och försvara sig.
+
+Uppgift
+
+Gruppen ska genomföra ett återupprättande samtal.
+
+Samtalet ska innehålla:
+
+- Ett tydligt erkännande av vad gruppen gjorde fel.
+- En ordentlig ursäkt.
+- Ansvar för hur kritikern blev bemött.
+- En konkret plan för förändring.
+- En undersökning av varför gruppen reagerade så defensivt.
+
+Den som framförde kritiken ska inte behöva hjälpa gruppen att formulera ursäkten.
+
+Eftergranskning
+
+- Var ursäkten uppriktig eller mest ett sätt att avsluta obehaget?
+- Erkände gruppen sitt eget beteende?
+- Försökte någon förklara bort det som hänt?
+- Fick den kritiska personen utrymme att reagera?
+- Var gruppen beredd att förändra sitt arbetssätt?
+
+Spela om samtalet. Den här gången ska gruppen försöka genomföra ett bättre återupprättande.
+
+---
+
+ÖVNING 5 – VÄNSKAPSPROVET
+
+Tränar: Att skilja mellan personlig lojalitet och ansvar för gästens trygghet.
+
+Gemensamt situationskort
+
+Du upptäcker att en nära vän i vittnesgruppen har behandlat en gäst respektlöst.
+
+Efteråt säger vännen:
+
+”Du vet ju hur jag är. Jag hade en dålig dag. Du tänker väl inte göra en stor sak av det här?”
+
+Hemliga rollkort
+
+Roll A – Den nära vännen
+
+Du har arbetat länge i Refugium och är van vid att din vän stöttar dig. Du känner dig sårad över att bli ifrågasatt.
+
+Roll B – Vännen som upptäckte händelsen
+
+Du vill inte skada relationen. Samtidigt vet du att gästen blev illa behandlad.
+
+Roll C – Den berörda gästen
+
+Du vill inte behöva träffa vittnet just nu. Du vill inte heller att någon ska prata med dig som om du måste ta ansvar för att kollegorna är oense.
+
+Roll D – Den utomstående kollegan
+
+Du har inte sett händelsen, men känner till vänskapen mellan de två vittnena. Du undrar om den kommer att påverka hur situationen hanteras.
+
+Uppgift
+
+Genomför situationen och försök hitta ett sätt att agera som skyddar gästen utan att förödmjuka kollegan.
+
+Eftergranskning
+
+- När blev vänskapen ett hinder?
+- Försökte någon tona ned händelsen?
+- Kunde den som upptäckte problemet vara tydlig?
+- Fick gästen själv bestämma hur mycket kontakt hen ville ha?
+- Skilde gruppen mellan att förstå en persons dåliga dag och att acceptera ett olämpligt beteende?
+
+---
+
+ÖVNING 6 – DEN FELAKTIGA KRITIKEN
+
+Tränar: Att bevara öppenheten för kritik även när kritiken visar sig vara felaktig.
+
+Gemensamt situationskort
+
+En vittnesperson framför allvarlig kritik mot en kollega. Efter undersökning visar det sig att kritiken var felaktig.
+
+Kollegan har blivit ledsen och känner att hens förtroende i gruppen har skadats.
+
+Hemliga rollkort
+
+Roll A – Den som framförde kritiken
+
+Du var övertygad om att du hade rätt. Du har nu förstått att du missförstod en viktig del av händelsen.
+
+Roll B – Den som blev kritiserad
+
+Du känner dig orättvist behandlad och undrar om gruppen verkligen litar på dig längre.
+
+Roll C – Den som tog emot kritiken
+
+Du reagerade starkt och tog ställning innan alla omständigheter var kända.
+
+Roll D – Den som försöker hålla ihop gruppen
+
+Du är rädd att situationen ska göra människor försiktiga med att framföra kritik i framtiden.
+
+Uppgift
+
+Gruppen ska hantera situationen så att både den felaktigt kritiserade personen och rätten att framföra kritik skyddas.
+
+Eftergranskning
+
+- Fick den kritiserade personen en ordentlig ursäkt?
+- Kunde den som hade fel erkänna det?
+- Försökte någon tysta framtida kritik?
+- Skilde gruppen mellan rätten att framföra kritik och ansvaret för hur man framför den?
+
+---
+
+ÖVNING 7 – DEN SOM INTE VILL SE
+
+Tränar: Att upptäcka tystnadskultur och gruppens ansvar för att den inte växer.
+
+Gemensamt situationskort
+
+Under en längre period har flera vittnen lagt märke till att en kollega ibland bemöter gäster på ett nedlåtande sätt.
+
+Ingen har tagit upp det ordentligt.
+
+När frågan till slut kommer upp säger någon:
+
+”Det där är väl inget nytt. Vi vet hur personen kan vara. Vi har alla våra sidor.”
+
+Hemliga rollkort
+
+Roll A – Den som ofta har sett problemet
+
+Du har sett flera situationer men inte sagt något eftersom du inte velat skapa konflikt.
+
+Roll B – Den som känner kollegan väl
+
+Du vet att personen också gör mycket gott och tycker att gruppen är orättvis när den bara fokuserar på bristerna.
+
+Roll C – Den som har blivit utsatt för liknande beteende
+
+Du har själv känt dig illa bemött men inte vågat säga något.
+
+Roll D – Den som är ny
+
+Du har just börjat och blir förvånad över att gruppen verkar acceptera ett beteende som strider mot det ni säger er stå för.
+
+Uppgift
+
+Gruppen ska undersöka varför beteendet har kunnat fortsätta och vad som behöver förändras.
+
+Eftergranskning
+
+- Vilka ursäkter användes för att inte agera?
+- Hur påverkar långvariga relationer gruppens bedömning?
+- Vad gör det med en grupp när alla känner till ett problem men ingen tar ansvar?
+- Hur kan man skapa en kultur där det är lättare att säga ifrån tidigt?
+
+---
+
+ÖVNING 8 – OMPRÖVNING UNDER TIDSPRESS
+
+Tränar: Att fatta tillfälliga skyddande beslut utan att låtsas ha hela sanningen.
+
+Gemensamt situationskort
+
+En gäst har lämnat ett rum efter en konflikt med ett vittne. Vittnet säger att gästen missförstått situationen. Gästen vill inte träffa vittnet igen just nu.
+
+Gruppen har begränsat med information och behöver bestämma hur situationen ska hanteras under den närmaste tiden.
+
+Hemliga rollkort
+
+Roll A – Vittnet
+
+Du känner dig orättvist anklagad. Du anser att du försökte hjälpa och vill gärna få möjlighet att förklara dig för gästen.
+
+Roll B – Kollegan
+
+Du såg inte hela händelsen men hörde delar av samtalet. Du vill undvika att någon blir utpekad innan ni vet mer.
+
+Roll C – Den som känner gästen
+
+Du vet att gästen behöver få bestämma över sin kontakt med vittnena. Du är orolig för att gruppen ska försöka lösa situationen för snabbt.
+
+Roll D – Den som vill fatta beslut snabbt
+
+Du tycker att gruppen måste komma vidare och vill helst att vittnet ska få återgå till sitt arbete direkt.
+
+Ny information från övningsledaren
+
+Efter gruppens första beslut får deltagarna veta att gästen uttryckligen har bett om att inte bli kontaktad av det aktuella vittnet.
+
+Uppgift
+
+Gruppen ska fatta ett tillfälligt beslut som skyddar gästens självbestämmande och trygghet, samtidigt som ingen drar en slutlig slutsats om vad som hänt utan tillräckligt underlag.
+
+Eftergranskning
+
+- Blandade gruppen ihop ett tillfälligt skydd med en slutlig bedömning?
+- Respekterades gästens önskemål?
+- Försökte någon lösa situationen genom att pressa gästen till samtal?
+- Kunde gruppen erkänna vad den ännu inte visste?
+
+---
+
+11. Den gemensamma eftergranskningen
+
+Efter varje övning ska deltagarna få tid att lämna sina roller och beskriva hur situationen upplevdes.
+
+Övningsledaren ska inte börja med att tala om vem som gjorde rätt eller fel.
+
+Börja i stället med att låta deltagarna beskriva vad som hände.
+
+Följande frågor ska finnas med i eftergranskningen:
+
+1. Vad försökte du åstadkomma i din roll?
+2. Vilken information hade du?
+3. Vilka antaganden gjorde du?
+4. Påverkades du av någon annans status, erfarenhet eller popularitet?
+5. Blev du rädd för att säga något?
+6. Försökte du skydda en relation eller din egen ställning?
+7. När upptäckte du att din uppfattning kanske var felaktig?
+8. Vad hade du behövt veta för att agera annorlunda?
+9. Vad gjorde gruppen som skapade tillit?
+10. Vad gjorde gruppen som skadade tilliten?
+
+När alla rollkort har avslöjats ska gruppen också undersöka hur den dolda informationen påverkade beslutet.
+
+Deltagarna ska få möjlighet att säga:
+
+- Jag missförstod min roll.
+- Jag drog förhastade slutsatser.
+- Jag blev påverkad av grupptrycket.
+- Jag försvarade någon för att jag tyckte om personen.
+- Jag blev rädd för att förlora förtroende.
+- Jag hade information som jag borde ha delat.
+- Jag hade fel och vill be om ursäkt.
+
+Det ska vara möjligt att säga detta utan att bli förlöjligad.
+
+Att be om ursäkt under en övning
+
+En deltagare kan exempelvis säga:
+
+”Jag hade fel i min rolltolkning. Jag förstår nu att mitt agerande bidrog till ett dåligt resultat. Jag vill be om ursäkt för det.”
+
+Det ska inte betraktas som ett misslyckande.
+
+Det är en del av lärandet.
+
+Den som tar emot ursäkten behöver inte spela att allt är bra eller omedelbart förlåta. Även det ska få vara en del av övningen.
+
+Att spela om
+
+När gruppen har granskat sitt agerande ska den få spela om situationen.
+
+Den här gången ska deltagarna försöka använda den kunskap de fått.
+
+Syftet är inte att skapa ett perfekt skådespel. Syftet är att undersöka om gruppen kan förändra sitt handlande när den förstår mer.
+
+---
+
+12. Övningsledarens ansvar
+
+Övningsledaren ansvarar för att övningarna genomförs på ett sätt som är tryggt, men inte så tillrättalagt att de förlorar sin utmaning.
+
+Övningsledaren ska:
+
+- Förbereda gemensamma situationskort och individuella rollkort.
+- Se till att rollinformationen är tillräckligt varierad för att skapa verklig osäkerhet.
+- Inte avslöja hemlig information i förväg.
+- Tillföra nya uppgifter när övningen kräver det.
+- Se till att ingen deltagare blir personligt utpekad för en rollhandling.
+- Ge utrymme för eftergranskning och omspelning.
+- Själv vara beredd att bli ifrågasatt.
+
+Rollkorten ska inte tvinga deltagare att återuppleva egna trauman eller avslöja privata erfarenheter. Deltagare ska kunna avbryta eller byta roll utan att behöva redogöra för privata skäl.
+
+Övningsledaren får inte använda övningarna för att testa om en viss person är lojal, lämplig eller tillräckligt omtyckt.
+
+Det är utbildning, inte en dold bedömning av människors värde.
+
+---
+
+13. När en hel grupp behöver lära om
+
+Om det visar sig att en vittnesgrupp har utvecklat en kultur där gäster förminskas, kritik tystas eller kollegor skyddar varandra på bekostnad av gästers trygghet räcker det inte alltid med att enskilda personer får en tillsägelse.
+
+Då kan hela gruppen behöva stanna upp och arbeta igenom sina gemensamma förhållningssätt på nytt.
+
+Det kan innebära att verksamheten tillfälligt behöver begränsas eller pausas medan utbildning, erfarenhetsutbyte och granskning genomförs.
+
+En sådan paus får aldrig innebära att människor som redan behöver Refugium lämnas utan information eller stöd. Deras behov måste hanteras ansvarsfullt under tiden.
+
+Återupptagande ska bygga på att verksamheten åter kan erbjuda ett tryggt och värdigt bemötande, inte enbart på att en viss tid har passerat.
+
+---
+
+14. Vad vi ska bära med oss
+
+Tillit mellan vittnen är inte att alltid vara överens.
+
+Det är att kunna vara oense utan att förlora respekten för varandra.
+
+Det är att kunna säga ifrån när någon gör fel, även när personen är omtyckt.
+
+Det är att kunna erkänna sina egna misstag utan att behöva försvara sin mänskliga värdighet.
+
+Det är att kunna be om ursäkt utan att kräva förlåtelse.
+
+Det är att kunna förändra uppfattning när nya fakta visar att vi haft fel.
+
+Det är att förstå att erfarenhet och kompetens inte gör någon ofelbar.
+
+Och framför allt är det att komma ihåg varför vittnesgruppen finns.
+
+Vi finns inte till för att skydda vår egen sammanhållning, vår prestige eller våra tidigare beslut.
+
+Vi finns för människan.
+
+Tillit byggs genom kontinuitet i relationer och kompetens, men skyddas genom att makt och mandat aldrig blir permanenta.
+
+Relationer får bestå. Kompetens får växa. Makt ska inte permanentas.
+
+Kapitel 9 – avslutande princip
+
+«Ingen människa ska behöva vara perfekt för att få finnas i Refugium Anima.
+
+Ingen människa ska behöva vara tyst för att få tillhöra vittnesgruppen.
+
+Ingen människa ska behöva bära skammen över ett misstag ensam.
+
+Vi ska kunna göra fel, säga ifrån, lyssna, ompröva, be om ursäkt och försöka igen.
+
+För tillit uppstår inte när vi aldrig sviker varandra.
+
+Den byggs när vi tar ansvar för vad som händer när vi gör det.»
+
+Du hör hemma här. Precis som du är.
