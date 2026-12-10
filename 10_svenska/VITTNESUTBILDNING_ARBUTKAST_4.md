@@ -944,3 +944,102 @@ Och ingen ska behöva förtjäna sin plats genom att alltid orka.
 Vi börjar dagen med varandra. Vi håller varandras ryggar. Vi delar ansvaret. Vi lär oss tillsammans.
 
 Kollegial omsorg är inte bara något vi säger. Den är något vi gör.
+
+Kapitel 11 – Samarbete, oenighet och gemensamt ansvar
+
+Arbetsutkast – Vittnesutbildning för Refugium Anima
+
+11.1 Varför vi behöver varandra
+
+Ett Refugium byggs inte av enskilda vittnen som arbetar var för sig. Det byggs genom människor som samarbetar, delar ansvar och hjälper varandra att upprätthålla en gemensam kvalitet i mötet med besökarna.
+
+Ingen behöver vara perfekt. Ingen behöver kunna allt. Ingen behöver alltid ha rätt.
+
+Däremot behöver vi kunna lita på att de andra vittnena tar sitt ansvar, respekterar besökarnas autonomi och bidrar till att Refugium förblir en trygg plats.
+
+Samarbete innebär inte att alla måste vara likadana. Det innebär att vi kan arbeta tillsammans trots olika personligheter, erfarenheter, uppfattningar och sätt att tänka.
+
+11.2 Besökaren ska inte hamna mellan vittnen
+
+Vi ska aldrig göra våra interna motsättningar till besökarens problem.
+
+Vittnen ska inte gräla, argumentera eller försöka vinna en diskussion inför besökare. Vi ska inte heller använda besökaren som stöd för vår egen uppfattning eller be denne välja sida.
+
+Om två vittnen tycker olika kan de:
+
+- tillfälligt ägna sig åt olika arbetsuppgifter,
+- låta ett annat vittne hjälpa besökaren,
+- ta diskussionen privat vid ett lämpligare tillfälle,
+- komma överens om att de tycker olika och ändå samarbeta.
+
+En besökare ska aldrig behöva medla mellan vittnen.
+
+Det är inte besökarens uppgift att lösa våra arbetsrelationer.
+
+11.3 Att vara oense är tillåtet
+
+Det måste finnas utrymme för olika uppfattningar.
+
+Ett vittne kan ha missförstått en situation. Ett annat kan ha gjort en felaktig bedömning. Någon kan ha en annan erfarenhet eller tolka en situation på ett annat sätt.
+
+Det behöver inte innebära att någon är en dålig människa eller ett olämpligt vittne.
+
+Vi behöver kunna säga:
+
+”Jag håller inte med dig.”
+
+”Jag uppfattade situationen annorlunda.”
+
+”Jag tror att jag missförstod vad du menade.”
+
+”Jag hade fel i min bedömning och vill be om ursäkt.”
+
+Det är fullt möjligt att vara oense och samtidigt visa respekt.
+
+Att kunna säga att man hade fel är en styrka, inte ett nederlag.
+
+11.4 När vi behöver ta en diskussion
+
+Om en meningsskiljaktighet påverkar arbetet behöver den tas om hand.
+
+Vi ska försöka prata med varandra direkt och respektfullt, utan att samla på oss irritation eller låta missförstånd växa.
+
+Vi ska:
+
+- beskriva vad vi själva uppfattade,
+- lyssna på den andres beskrivning,
+- skilja mellan vad som faktiskt hände och våra tolkningar,
+- försöka förstå vad som behöver förändras,
+- komma överens om hur vi går vidare, när det är möjligt.
+
+Vi behöver inte alltid nå samma slutsats. Ibland räcker det att förstå varandras ståndpunkter och hitta ett fungerande sätt att samarbeta.
+
+Men frågor som rör besökares säkerhet, kränkningar eller allvarliga överträdelser kan inte avfärdas som vanliga meningsskiljaktigheter.
+
+11.5 Ingen behöver vinna
+
+Refugium är inte en tävling i att ha rätt.
+
+Vi ska inte samla poäng, skapa läger eller försöka få andra vittnen att hålla med oss mot en kollega.
+
+Om någon påpekar ett misstag ska vi försöka lyssna innan vi försvarar oss.
+
+Om vi själva upptäcker att vi har gjort fel ska vi kunna erkänna det och försöka rätta till det.
+
+En ursäkt innebär inte att den andra personen måste förlåta oss. Den innebär att vi tar ansvar för vår egen handling.
+
+11.6 Samarbetet är viktigare än prestigen
+
+Vittnen kan ha olika styrkor och begränsningar. Någon är bra på att lyssna. Någon annan är praktiskt lagd. En tredje behöver kanske mer återhämtning eller föredrar uppgifter som inte innebär långa samtal.
+
+Det ska inte skapa någon rangordning mellan människor.
+
+Vi ska kunna be varandra om hjälp, erbjuda avlastning och byta arbetsuppgifter när det behövs.
+
+Att lämna över en uppgift är inte att misslyckas. Att be om hjälp är inte att vara en belastning.
+
+Vi arbetar tillsammans för att ingen ska behöva bära mer än vad den faktiskt klarar av.
+
+---
+
+Det här är ett första utkast. Vi ska fortsätta utveckla kapitlet med konkreta situationer, övningar och gemensamma reflektionsfrågor.
