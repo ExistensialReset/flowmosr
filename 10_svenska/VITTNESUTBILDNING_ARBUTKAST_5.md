@@ -87,11 +87,11 @@ Det kan vara frestande att ställa följdfrågor när någon berättar något so
 
 Vi kan säga:
 
-«”Du behöver inte berätta mer än du själv vill.”»
+”Du behöver inte berätta mer än du själv vill.”
 
 Eller:
 
-«”Vill du prata om det, eller vill du hellre låta det vara?”»
+”Vill du prata om det, eller vill du hellre låta det vara?”
 
 Ett nej behöver inte följas av en ny fråga.
 
@@ -1009,3 +1009,558 @@ Barnskyddsrutinerna behöver granskas mot gällande svenska regler och av person
 Kapitlet ersätter inte särskilda rutiner för barns skydd, akuta situationer eller säkerhet. Det är ett utbildningsmaterial för vittnen – en hjälp att utveckla omdöme, självinsikt och ansvar i mötet med andra människor.
 
 Det här kapitlet ska inte lära vittnet att ha ett svar på allt. Det ska hjälpa vittnet att möta en människa utan att ta ifrån henne rätten att vara sig själv.
+
+
+Kapitel 13 – Makt, ansvar och etik
+
+Vittnesutbildning för Refugium Anima
+Arbetsutkast – Huvuddokument
+
+---
+
+Inledning – Förtroende är inte äganderätt
+
+Makt finns överallt där människor påverkar varandra.
+
+Den kan uppstå genom kunskap, erfarenhet, ansvar, tillgång till resurser, organisatoriska funktioner, personliga relationer eller genom att en människa har större möjlighet att påverka en annan människas situation.
+
+Makt är oundviklig och ofrånkomlig. Den kan användas både gott och ont.
+
+Att låtsas att makt inte finns gör den inte mindre. Tvärtom riskerar den då att bli osynlig och svårare att upptäcka, ifrågasätta och begränsa.
+
+Refugium Anima behöver därför inte människor som påstår sig vara maktlösa. Vi behöver människor som förstår att de har inflytande och som tar ansvar för hur de använder det.
+
+En grundläggande princip är:
+
+Att få förtroende av en annan människa innebär inte att få makt över den människan. Det innebär att få ett ansvar att förvalta förtroendet varsamt.
+
+Vittnesuppdraget är ett ansvar, inte en personlig rättighet till en annan människa.
+
+---
+
+1. Makt är inte alltid något negativt
+
+Makt kan innebära möjlighet att skapa förutsättningar för andra människor.
+
+Ett vittne kan exempelvis använda sin kunskap, sin erfarenhet och sitt handlingsutrymme för att:
+
+- göra det lättare för en besökare att delta,
+- hjälpa någon att hitta en tryggare plats,
+- se till att en människa får komma till tals,
+- uppmärksamma orättvisor,
+- fördela begränsade resurser på ett rimligt sätt,
+- säga ifrån när någon behandlas illa.
+
+Det är också makt att kunna påverka hur en situation utvecklas.
+
+Frågan är därför inte om ett vittne har makt, utan hur den används och vilka gränser som finns.
+
+Makt ska användas för att skapa möjligheter, inte för att skaffa sig personliga fördelar eller kontroll över andra.
+
+---
+
+2. Vittnespositionen har gränser
+
+Ett vittne får aldrig använda sin position för att bestämma över en besökares privatliv, känslor, relationer eller framtid.
+
+Vittnet får erbjuda stöd, ställa frågor, dela erfarenheter och föreslå möjligheter. Men besökaren har kvar sin autonomi.
+
+Ett vittne får inte:
+
+- kräva tacksamhet eller lojalitet,
+- förvänta sig att besökaren ska följa personliga råd,
+- använda förtroenden för att påverka besökarens beslut,
+- göra sig själv oumbärlig,
+- skapa en känsla av att besökaren är skyldig vittnet något,
+- använda sin position för att få privat tillgång till besökaren.
+
+Att någon har berättat något personligt innebär inte att vittnet har fått särskilda rättigheter.
+
+Att någon behöver stöd innebär inte att personen har förlorat sin självbestämmanderätt.
+
+3. Beroende, exklusivitet och informell makt
+
+Makt behöver inte uttryckas genom direkta order eller tydliga regler.
+
+Den kan också uppstå genom små förskjutningar i en relation.
+
+Exempelvis kan en besökare börja känna att:
+
+- endast ett visst vittne förstår personen,
+- det är svårt att komma till Refugium när det vittnet inte arbetar,
+- andra vittnen inte duger,
+- det egna välbefinnandet är beroende av en viss persons närvaro,
+- det är farligt att göra vittnet besviket.
+
+Det kan också uppstå från vittnets sida. Ett vittne kan börja känna sig särskilt betydelsefullt, behövt eller oersättligt.
+
+Sådana situationer behöver inte innebära att någon medvetet har gjort något fel. Men de kan utvecklas till en obalanserad relation.
+
+Vittnen ska därför uppmuntra besökare att känna tillit till hela verksamheten och ha möjlighet att möta flera olika människor.
+
+Ingen besökare ska behöva vara beroende av ett enskilt vittne för att känna tillhörighet till Refugium.
+
+---
+
+4. Romantiska och sexuella gränser
+
+Vittnespositionen får aldrig användas för att skapa romantisk eller sexuell tillgång till en besökare.
+
+Ett vittne får aldrig ta initiativ till en romantisk eller sexuell relation med en besökare.
+
+Ett vittne får inte heller besvara eller återgälda romantiska eller sexuella närmanden medan ett aktivt vittnesuppdrag gentemot personen pågår.
+
+Detta gäller även om känslorna upplevs som ömsesidiga.
+
+Skälet är den ojämlikhet i makt och beroende som kan finnas i relationen. En besökare ska inte behöva fundera över om tillgången till stöd, trygghet eller gemenskap påverkas av romantiska eller sexuella förväntningar.
+
+Om ett vittne och en besökare utvecklar en privat relation ska vittnet avsluta sitt vittnesuppdrag gentemot personen.
+
+Det innebär inte att besökaren förlorar sin tillgång till Refugium eller sin möjlighet att få stöd av andra vittnen.
+
+Det är vittnets ansvar att medverka till en varsam överlämning. Besökaren ska inte bära kostnaden för att vittnet behöver lämna uppdraget.
+
+Om ömsesidiga romantiska känslor uppstår behöver vittnesrelationen alltså avslutas innan någon eventuell privat relation kan övervägas.
+
+Om en sådan relation någonsin kan vara etiskt försvarbar efter avslutat vittnesuppdrag är en fråga som behöver ytterligare etisk granskning. Vi ska inte hitta på en tidsgräns utan att ha underlag för den.
+
+Om en besökare gör romantiska eller sexuella närmanden mot ett vittne innebär det inte automatiskt att besökaren har gjort något fel. Vittnet ska kunna sätta en tydlig gräns och få stöd i att hantera situationen.
+
+Besökarens känslor är inte ett brott mot reglerna. Vittnets ansvar för sin position kvarstår.
+
+---
+
+5. Privata relationer och vittnesuppdrag
+
+Personer som redan är nära vänner, släktingar eller partners ska inte vara vittnen åt varandra.
+
+Med nära vänner avses här människor som har en etablerad privat relation, exempelvis umgås regelbundet och har privat kontakt genom telefonsamtal och liknande.
+
+Det är inte ett förbud mot att människor känner varandra eller har privata relationer. Det är en gräns för vilka relationer som lämpar sig för ett vittnesuppdrag.
+
+Om ett vittne och en besökare utvecklar en privat relation under tiden de har kontakt genom Refugium ska vittnet avsluta sitt vittnesuppdrag gentemot personen.
+
+Besökarens tillgång till Refugium och möjlighet att få stöd av andra vittnen påverkas inte.
+
+Vittnet ska berätta ärligt och respektfullt varför uppdraget avslutas. Besökaren ska inte behöva undra vad som har hänt.
+
+När ett vittnesuppdrag avslutas får besökaren själv välja ett nytt vittne. Om besökaren vill ha hjälp med övergången ska Refugium medverka till en varsam överlämning.
+
+Besökaren har rätt att tacka nej till ett föreslaget vittne eller önska någon annan.
+
+Det är vittnets ansvar att hantera gränsen för sitt uppdrag. Besökaren ska inte behöva förlora sin plats i gemenskapen.
+
+---
+
+6. Privat kontakt utanför Refugium
+
+Vittnesrelationen hör hemma inom Refugium Anima.
+
+Vittnen och besökare möts i verksamheten. Privat kontakt utanför Refugium rekommenderas inte.
+
+Det kan exempelvis handla om privata telefonsamtal, privata meddelanden eller kontakt via sociala medier.
+
+Syftet är att hålla vittnesuppdraget tydligt avgränsat och minska risken för att en privat kontaktväg utvecklas vid sidan av verksamheten.
+
+Det handlar inte om att förbjuda människor att känna varandra privat sedan tidigare. Sådana relationer hanteras enligt principerna i föregående avsnitt.
+
+Vittnesuppdraget ska inte utvecklas till en privat kontaktväg vid sidan av Refugium.
+
+7. Pengar, gåvor och ekonomiska relationer
+
+Ekonomiska relationer kan skapa beroenden, förväntningar och maktobalanser.
+
+Därför gäller ett tydligt förbud mot privata ekonomiska överenskommelser mellan vittnen och besökare.
+
+Det omfattar exempelvis:
+
+- privata lån,
+- att betala varandras privata utgifter,
+- privata ekonomiska överenskommelser,
+- att låna eller låta någon låna pengar,
+- ekonomiska tjänster som skapar personliga skuldförhållanden.
+
+Detta gäller även om båda parter säger sig vara överens.
+
+Ekonomiskt stöd till Refugium
+
+Om Refugium Anima befinner sig i en svår ekonomisk situation får gruppen gemensamt organisera exempelvis en stöddag eller insamling.
+
+Alla bidrag ska gå direkt till Refugium Animas egna ekonomiska kanaler, exempelvis organisationens konto, Swish, bankgiro eller en etablerad insamlingsplattform som GoFundMe.
+
+Ingen ska samla in pengar privat åt verksamheten eller skapa egna ekonomiska mellanhavanden med besökare.
+
+Att bidra ekonomiskt till Refugium innebär inte att äga Refugium.
+
+Små personliga gåvor
+
+Det finns också en skillnad mellan ekonomiska överenskommelser och en liten personlig gåva.
+
+En besökare får ge sitt vittne högst en present per kalenderår. Presentens värde får vara maximalt 150 kronor.
+
+Vittnen får uppmärksamma besökares födelsedagar genom att gratulera, sjunga, uttrycka uppskattning och använda sina språkkunskaper för att visa omtanke.
+
+Vittnen behöver inte köpa presenter till besökare.
+
+Kaffe och enklare mat ska finnas tillgängligt i Refugiums gemensamma kök. Det ska inte behöva uppstå privata betalningssituationer kring sådant.
+
+Vittnen ska inte följa med besökare till restauranger eller pubar och bli bjudna på mat eller dryck.
+
+Vi begränsar ekonomiska beroenden, inte människors möjlighet att visa värme.
+
+---
+
+8. Information, förtroenden och ansvar
+
+En besökare kan berätta sådant för ett vittne som är mycket personligt.
+
+Det innebär inte att vittnet får använda informationen efter eget tycke.
+
+Information som en besökare delar ska hanteras varsamt och i enlighet med Refugiums sekretessprinciper.
+
+Ett vittne får aldrig använda personlig information för att:
+
+- vinna inflytande över besökaren,
+- skapa lojalitet eller beroende,
+- förlöjliga eller förödmjuka någon,
+- sprida berättelser för att stärka sin egen ställning,
+- använda besökarens sårbarhet i interna konflikter.
+
+Samtidigt får sekretess inte bli ett skydd för maktmissbruk eller allvarliga överträdelser.
+
+Hur information får och ska föras vidare vid exempelvis oro, gränsöverskridanden eller behov av granskning måste regleras tydligt i verksamhetens sekretess- och ansvarssystem.
+
+Dumpningsceremonin i Sekretessarkivet är relevant för vittnenas utbildning och behöver vägas in när detta avsnitt slutligt bearbetas.
+
+---
+
+9. Makt över själva Refugium Anima
+
+Makt kan också uppstå över organisationen som helhet.
+
+Det kan handla om vem som får bestämma över verksamhetens framtid, vem som får tillgång till information, vem som kontrollerar lokaler och resurser eller vems åsikter som ges särskild tyngd.
+
+Ingen enskild person äger Refugium Anima.
+
+Att ha bidragit till Refugiums tillkomst innebär inte att äga dess framtid.
+
+Detta gäller exempelvis:
+
+- initiativtagare och grundare,
+- personer som har skrivit utbildningsmaterial eller andra grunddokument,
+- personer som har bidragit med idéer och konstruktioner,
+- AI-system som har bidragit med text, analyser eller förslag,
+- majoriteter inom vittnesgruppen,
+- finansiärer och bidragsgivare,
+- personer som har tillgång till lokaler, nycklar eller andra viktiga resurser.
+
+Ingen av dessa omständigheter ger automatiskt någon särskild beslutanderätt.
+
+AI:s roll
+
+AI-system kan bidra med idéer, formuleringar, analyser och kritik.
+
+De har däremot inget eget mänskligt mandat och ska inte ersätta mänskligt ansvar eller beslutsfattande.
+
+Viktiga bidrag från AI ska inte döljas när det är relevant att redovisa hur ett material har tagits fram.
+
+Det slutliga ansvaret för beslut, verksamhet och konsekvenser måste ligga hos människor med ett tydligt mandat.
+
+Pengar och inflytande
+
+Den som bidrar ekonomiskt till Refugium får inte därigenom rätt att bestämma över verksamheten eller dess besökare.
+
+Finansiellt stöd får inte bli en väg till kontroll.
+
+Nycklar och praktiska resurser
+
+Tillgång till lokaler, nycklar, utrustning och information kan ge betydande inflytande.
+
+Sådana resurser måste hanteras genom tydliga och granskbara rutiner. Ingen ska kunna använda sin praktiska kontroll över verksamheten för att skaffa sig personlig makt.
+
+Refugium ska inte skydda sina idéer från människor. Refugium ska skydda människors möjlighet att vara människor inom verksamheten.
+
+10. Kompetens, mandat och beslut
+
+Att vara kunnig inom ett område innebär inte att ha rätt att bestämma över alla andra områden.
+
+En person kan ha stor erfarenhet av exempelvis bemötande, ekonomi, praktiskt arbete, tillgänglighet eller konflikthantering. Den kompetensen är värdefull, men den ger inte automatiskt ett obegränsat mandat.
+
+Det behöver vara tydligt:
+
+- vem som har ansvar för en viss uppgift,
+- vilka beslut personen får fatta,
+- vilka begränsningar som gäller,
+- när frågan behöver lyftas vidare,
+- hur beslut kan granskas och omprövas.
+
+Ingen ska behöva gissa vem som bestämmer eller vilka befogenheter någon annan har.
+
+Beslut som påverkar besökares möjligheter, rättigheter eller tillgång till verksamheten behöver särskilt tydliga former för ansvar och granskning.
+
+---
+
+11. Ansvar, granskning och rättelse
+
+Makt kräver ansvar.
+
+Det ska vara möjligt att uppmärksamma, ifrågasätta och granska hur makt används inom Refugium.
+
+Ingen ska vara undantagen från granskning på grund av erfarenhet, popularitet, kunskap, lång tjänstgöring eller tidigare insatser.
+
+Om ett vittne gör fel behöver det finnas möjlighet att:
+
+- uppmärksamma det som har hänt,
+- lyssna på berörda människor,
+- rätta till situationen,
+- be om ursäkt,
+- förändra arbetssätt,
+- vid behov tillfälligt avbryta ett uppdrag,
+- granska om det finns ett större organisatoriskt problem.
+
+Det ska inte vara nödvändigt att först bevisa att någon är en dålig människa för att kunna ta en händelse på allvar.
+
+En människa kan göra fel utan att vara genomgående dålig. Men ett misstag får inte heller användas som ursäkt för att slippa ansvar.
+
+Trygghetsfunktionens roll
+
+Trygghetsfunktionen är en viktig del av Refugiums trygghetsarbete, men dess exakta mandat och befogenheter behöver granskas och beslutas innan verksamhetsstart.
+
+Det måste bland annat bli tydligt:
+
+- vilket ansvar funktionen har,
+- vilka befogenheter den får,
+- hur oberoende den är,
+- hur den själv kan granskas,
+- hur intressekonflikter hanteras,
+- hur besökare och vittnen kan framföra klagomål,
+- hur beslut kan omprövas.
+
+Trygghetsfunktionen får inte bli en oinskränkt maktinstans.
+
+Ingen funktion som ska granska andra får själv stå utanför granskning.
+
+Klagomålsvägar och trygghetsrutiner behöver utvecklas tillsammans med de principer som redan behandlas i kapitel 12.
+
+---
+
+12. Rättvisa, begränsade resurser och tillgänglighet
+
+Refugium kommer att ha begränsade resurser.
+
+Det kan handla om rum, tid, utrustning, personal och ekonomiska möjligheter.
+
+Rättvisa betyder inte alltid att alla får exakt samma sak. Ibland behöver människor olika förutsättningar för att kunna delta på likvärdiga villkor.
+
+Det är viktigt att skilja mellan att fördela resurser rättvist och att behandla alla människor identiskt.
+
+Tid och rumsbokning
+
+Ett rum kan exempelvis ha en grundläggande besökstid på en timme.
+
+En tydlig nedräkningsklocka vid dörren visar hur mycket tid som återstår.
+
+Tidsgränsen ska bidra till rättvis fördelning av begränsade utrymmen. Den ska inte användas för att stressa, bestraffa eller jaga människor.
+
+Om ingen annan väntar på rummet kan besöket förlängas.
+
+Om någon väntar behöver vittnet och besökaren tillsammans förhålla sig till tidsgränsen och hitta en varsam avslutning.
+
+Klockan är ett verktyg för rättvisa, inte ett verktyg för att jaga människor.
+
+Tillgänglighet
+
+Tillgänglighet handlar inte bara om ramper, dörröppningar och fysisk utrustning.
+
+Det handlar också om hur vi kommunicerar, hur vi fördelar utrymme och hur vi bemöter människor med olika förutsättningar.
+
+En besökare ska inte behöva bevisa att ett behov är tillräckligt viktigt för att tas på allvar.
+
+Resurser behöver fördelas med hänsyn till både människors autonomi och verksamhetens praktiska möjligheter.
+
+---
+
+13. Människan är inte sitt senaste besök
+
+En människa får aldrig reduceras till sitt senaste sammanbrott, sin senaste konflikt eller sitt svåraste ögonblick.
+
+En besökare kan ha haft en mycket svår dag och ändå vara samma människa som skrattade, skapade, hjälpte någon annan eller hade en fin stund vid ett tidigare besök.
+
+Ett vittne behöver kunna skilja mellan en händelse och en människas hela personlighet.
+
+Det gäller även när ett besök har varit svårt för vittnet.
+
+Ingen ska behöva bära med sig en permanent stämpel efter att ha haft en dålig dag, blivit arg, gråtit, missförstått något eller behövt lämna ett rum.
+
+Det betyder inte att allvarliga händelser ska ignoreras. Det betyder att människor ska få möjlighet att gå vidare utan att deras värde eller tillhörighet ifrågasätts.
+
+---
+
+14. Vittnet är inte experten på besökarens inre liv
+
+Vittnet kan ha erfarenhet, kunskap och god människokännedom.
+
+Men det innebär inte att vittnet vet bättre än besökaren vad besökaren känner, tänker, behöver eller upplever.
+
+Vittnet får fråga, lyssna, försöka förstå och erbjuda perspektiv.
+
+Men får aldrig göra anspråk på tolkningsföreträde över en annan människas inre liv.
+
+Besökaren har rätt att beskriva sin egen upplevelse, även när vittnet inte förstår eller håller med.
+
+Vittnet får inte bestämma att en besökare egentligen känner något annat än vad personen själv berättar.
+
+Det är möjligt att missförstå varandra. Det är möjligt att se en situation från olika perspektiv. Det är också möjligt att vara oense.
+
+Att vilja förstå är inte samma sak som att göra anspråk på att veta.
+
+15. Praktiska övningar
+
+Övningarna i detta kapitel ska följa trygghetsramarna i kapitel 12.
+
+Alla övningar är frivilliga. Situationerna är fiktiva. Ingen behöver använda egna erfarenheter eller lämna ut privata uppgifter. Alla har rätt att avstå eller avbryta utan att behöva förklara varför.
+
+Övning 1 – När omtanke blir kontroll
+
+Ett vittne tycker mycket om en besökare och börjar ge råd om hur personen borde leva sitt liv.
+
+Besökaren börjar känna sig pressad och får svårt att säga nej.
+
+Diskutera:
+
+- När övergår omtanke i kontroll?
+- Vilka tecken kan vittnet behöva uppmärksamma?
+- Hur kan vittnet återlämna initiativet till besökaren?
+
+Övning 2 – När ett vittne blir oumbärligt
+
+En besökare vill bara träffa ett visst vittne och säger att ingen annan förstår.
+
+Diskutera:
+
+- Hur kan vittnet bemöta detta utan att avvisa besökaren?
+- Hur kan tilliten till hela verksamheten stärkas?
+- Hur undviker vittnet att själv börja känna sig oumbärligt?
+
+Övning 3 – När privata känslor uppstår
+
+Ett vittne och en besökare utvecklar romantiska känslor.
+
+Diskutera:
+
+- Vilket ansvar har vittnet?
+- Hur avslutas vittnesuppdraget?
+- Hur säkerställs att besökaren behåller sin plats i Refugium?
+- Hur kan överlämningen ske varsamt?
+
+Övningen ska inte kräva att någon berättar om egna romantiska eller sexuella erfarenheter.
+
+Övning 4 – När någon har gjort fel
+
+Ett vittne har missförstått sitt uppdrag och bemött en besökare på ett sätt som blev dåligt.
+
+Diskutera:
+
+- Hur kan vittnet ta ansvar?
+- Hur kan en ursäkt formuleras?
+- Vad behöver göras för att minska risken att samma sak händer igen?
+
+Övning 5 – Vem bestämmer egentligen?
+
+En person som har varit med och skapat Refugium anser att den egna erfarenheten ger särskild rätt att bestämma över verksamhetens framtid.
+
+Diskutera:
+
+- Vad innebär det att ha bidragit till något?
+- När blir erfarenhet ett informellt maktmedel?
+- Hur kan gruppen skilja mellan värdefulla bidrag och särskild beslutanderätt?
+
+---
+
+16. Reflektionsfrågor
+
+- Vilken makt kan jag ha utan att själv märka det?
+- Hur reagerar jag när någon inte vill följa mitt råd?
+- Kan jag acceptera att en besökare väljer ett annat vittne?
+- Kan jag erkänna att jag har missförstått en situation?
+- Hur märker jag om någon börjar bli beroende av min närvaro?
+- Hur hanterar jag privata känslor utan att låta dem styra mitt uppdrag?
+- Kan jag skilja mellan att ha erfarenhet och att ha rätt att bestämma?
+- Hur reagerar jag när någon ifrågasätter mitt inflytande?
+- Kan jag acceptera att Refugium utvecklas på sätt som jag själv inte hade valt?
+
+---
+
+17. Öppna frågor och sådant som behöver granskas före verksamhetsstart
+
+Detta kapitel innehåller både fastställda principer och frågor som fortfarande behöver utvecklas.
+
+Vi ska inte låtsas att organisatoriska lösningar är färdiga när de ännu inte har prövats.
+
+Följande områden behöver fortsatt arbete:
+
+Trygghetsfunktionen
+
+- Mandat och befogenheter.
+- Oberoende och ansvar.
+- Granskning av funktionens eget arbete.
+- Hantering av intressekonflikter.
+- Klagomålsvägar och möjlighet till omprövning.
+
+Sekretess och informationshantering
+
+- Hur information får dokumenteras och förvaras.
+- När information får delas vidare.
+- Hur sekretess och ansvar hanteras vid allvarliga händelser.
+- Hur Dumpningsceremonin i Sekretessarkivet ska ingå i vittnesutbildningen.
+
+Romantiska relationer efter avslutat vittnesuppdrag
+
+- Om en relation någonsin kan vara etiskt försvarbar.
+- Vilka omständigheter som behöver vägas in.
+- Hur kvarvarande beroende och maktobalans kan bedömas.
+
+Ingen tidsgräns ska hittas på utan etisk prövning.
+
+Ekonomiska rutiner
+
+- Hur gåvor registreras eller hanteras om det behövs.
+- Hur insamlingar genomförs och redovisas.
+- Hur ekonomiska bidrag hålls åtskilda från inflytande och beslutanderätt.
+
+Mandat och beslutsformer
+
+- Hur uppgifter och befogenheter fördelas.
+- Hur beslut dokumenteras när det behövs.
+- Hur beslut kan granskas och omprövas.
+- Hur praktisk kontroll över lokaler, nycklar och resurser förhindras från att bli personlig makt.
+
+Tid och resursfördelning
+
+- Hur tidsbokning och förlängningar fungerar i praktiken.
+- Hur väntande besökare hanteras.
+- Hur tillgänglighet vägs in vid fördelning av begränsade resurser.
+
+---
+
+Avslutning – Ansvar utan äganderätt
+
+Refugium Anima behöver människor som vill ta ansvar, men ingen ska behöva bli ägare till andra människors liv för att kunna göra det.
+
+Vi kommer att ha olika erfarenheter, kunskaper, förmågor och uppfattningar. Vi kommer ibland att påverka varandra mer än vi själva förstår.
+
+Därför behöver vi vara beredda att granska oss själva, lyssna när någon säger ifrån och förändra sådant som inte fungerar.
+
+Ingen är ofelbar. Ingen är oersättlig. Ingen står över granskning.
+
+Att ha fått förtroende är inte att ha fått äganderätt.
+
+Att ha kunskap är inte att ha tolkningsföreträde.
+
+Att ha bidragit till Refugium är inte att äga dess framtid.
+
+Makt ska aldrig ge en människa rätt att göra en annan människa mindre fri.
+
+Refugiums ansvar är att värna människors möjlighet att vara människor – också när de är sårbara, oense, ofärdiga eller i behov av andra.
+
+
