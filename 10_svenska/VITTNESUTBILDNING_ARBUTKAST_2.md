@@ -1095,6 +1095,9 @@ Det kan betyda:
 
 Vi behöver inte alltid fråga vad en människa behöver. Ibland räcker det att visa att vi finns där.
 
+**Vi håller ryggen på varandra när vi behöver stöd.** 
+**Vi skyddar aldrig varandra från ansvar.**
+
 Gemenskap utan tvång
 
 Vittnesgruppen får gärna präglas av värme, humor, vänskap och en känsla av samhörighet.
@@ -1330,7 +1333,7 @@ Vi ger inte för att få. Vi finns där för att en annan människa har rätt at
 
 Detta behöver sägas utan omsvep:
 
-INGENTING ÄR SKAM ELLER SKULD I VITTNESUPPDRAGET!
+Ingen människa förlorar sitt människovärde genom att göra fel. Men människor kan bära ansvar för handlingar som skadat andra!
 
 Att bli berörd är ingen skam.
 
