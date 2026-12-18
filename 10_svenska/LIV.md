@@ -172,7 +172,7 @@ Jag tror ändå att det finns något hoppfullt i att mitt svarta hål just nu ä
 
 Ett helt torrt löv. Prasslar i vinden.
 
-Men sötman på cell nivå var ljuvlig.
+Men sötman på cellnivå var ljuvlig.
 
 Inuti mig Liv som faktum och sprakande gnistrande färger målar om varandra de ropar efter varandra nyans vill ha nyans.
 
@@ -205,7 +205,8 @@ Det är Livs Spjuvers hemliga gång.
 
 Likväl som att Nåden Allena kan läcka till oss och ge plötsliga möjligheter till lösning kan Liv själv träda in och ut ur svarta hål.
 
-*Rymdens ljud* Untraljud, ultrarapida ljudvågor. 
+*Rymdens ljud* 
+Untraljud, ultrarapida ljudvågor. 
 
 Det är så låga ljudfrekvenser att inte mänskliga öron kan uppfatta dem.
 
@@ -261,6 +262,7 @@ Jag tror att det finns något hoppfullt i att mitt svarta hål just nu är vått
 Jag har en önskan om resonans. Världen hade blivit bättre för de flesta då. 
 
 Om vi lyssnar mer på varandras energier.
+
 Det ger resonans. 
 
 Det ger ett flöde i rummets rörelse i den tid som är vår för tillfället.
@@ -537,16 +539,19 @@ Vad händer i ditt processande just nu?
 Berätta allt.
 Kontakt till mig är 
 Elinor Frejd, 
-Rullstol, Balkongen, 
+Rullstol, 
+Balkongen, 
 På hörnet, 
-Ovanför Holi, Pilgatan, 
+Ovanför Holi, 
+Pilgatan, 
 Haga, 
 Göteborg, 
 Sverige, 
 Norden, 
 Europa, 
 Planeten Jorden, 
-Solsystemet, Vintergatan, 
+Solsystemet, 
+Vintergatan, 
 Kosmos
 
 Cyberrymden: elinor.frejd@proton.me
@@ -610,8 +615,6 @@ Och jag skriver inte för att komma därifrån.
 
 Jag skriver för att fortsätta dricka.
 
-Och för att Livs honung och mina ogråtna tårar. 
-
-Får rum i samma källa. 
+Och för att Livs honung och mina ogråtna tårar. Får rum i samma källa. 
 
 °°°Liv, fortsättning följer°°°
