@@ -945,3 +945,629 @@ Kapitlet får inte användas för att skapa parallella mandat, utredningsförfar
 Det behöver särskilt granskas av människor med erfarenhet av Refugiums praktiska verksamhet, besökare med olika förutsättningar, personer med kunskap om tillgänglighet, sekretess, ekonomi och organisationsformer samt människor som kan ifrågasätta textens antaganden.
 
 Ett fungerande ansvarssystem ska skydda människors möjlighet att leva, delta och vara sig själva. Det ska inte kräva att människor anpassar sig till en organisation som har glömt varför den finns.
+
+Kapitel 15 – Tillgänglighet och olika sätt att kommunicera
+
+Vittnesutbildning för Refugium Anima
+Arbetsutkast
+
+---
+
+Inledning – Människan ska inte behöva passa in
+
+Tillgänglighet är inte en särskild anpassning för vissa människor. Det är en del av Refugiums ansvar för miljön, bemötandet och de praktiska förutsättningarna.
+
+Den som inte kommer in, inte kan orientera sig, inte hör vad som sägs, inte orkar förklara sina behov eller inte kan kommunicera på det sätt som förväntas har inte misslyckats.
+
+Det är Refugium som behöver undersöka vad som kan göras annorlunda.
+
+Vi ska inte skapa ett färdigt koncept för människor med funktionsnedsättningar. Vi ska inte dela in besökare i kategorier och sedan bemöta dem utifrån antaganden om vad människor i dessa kategorier behöver.
+
+Vi ska möta människan som faktiskt befinner sig framför oss.
+
+Två människor kan behöva helt olika förutsättningar för att få samma möjlighet till självbestämmande, trygghet och delaktighet. Samma människa kan dessutom behöva olika saker vid olika tillfällen.
+
+Likvärdigt bemötande betyder inte identiskt bemötande.
+
+Vi anpassar inte människan till Refugium. Vi utformar Refugium och vårt bemötande så att människor kan vara där på sina egna villkor.
+
+Ingen ska behöva redovisa diagnoser, sjukdomshistoria eller andra personliga förhållanden för att få tillgång till en stol, en lugn plats, skriftlig kommunikation eller praktisk hjälp.
+
+Frågan är inte:
+
+Vad är det för fel på dig?
+
+Frågan är snarare:
+
+Vad behöver förändras för att det här ska fungera?
+
+Även den frågan ska kunna besvaras med ord, en gest, en pekning eller ett kommunikationshjälpmedel. Och ibland behöver vittnet helt enkelt vänta och vara uppmärksamt.
+
+Tillgänglighet handlar inte om att göra alla människor likadana. Det handlar om att skapa förutsättningar för människor att kunna vara närvarande, eller avstå från närvaro, utan att behöva försvara sina förutsättningar.
+
+1. Kommunikation på människans villkor
+
+Människor kommunicerar på många olika sätt.
+
+Tal är bara ett av dem.
+
+Kommunikation kan ske genom:
+
+- Tal och samtal.
+- Skrift och meddelanden.
+- Bilder och symboler.
+- Pekningar och gester.
+- Teckenspråk.
+- Kommunikationskartor och bokstavstavlor.
+- Digitala kommunikationshjälpmedel.
+- Kroppsliga uttryck och andra individuella kommunikationssätt.
+
+Vittnen ska inte förutsätta att alla besökare vill eller kan kommunicera genom tal.
+
+Besökaren bestämmer så långt möjligt själv vilken kommunikationsform som fungerar.
+
+Vittnet behöver ha tålamod och ge utrymme för att uttrycka sig. Man ska inte avbryta, fylla i meningar eller svara åt någon som behöver längre tid.
+
+Om vittnet inte förstår ska det sägas ärligt och respektfullt. Man kan försöka igen, byta kommunikationssätt eller be om förtydligande.
+
+Att inte förstå är inget misslyckande. Att låtsas förstå kan däremot skapa problem.
+
+Kommunikation är inte intelligens
+
+En människas förmåga att tala, skriva eller uttrycka sig på ett sätt som omgivningen känner igen säger inte i sig något om hennes intelligens, förståelse eller förmåga att fatta beslut.
+
+Vittnen ska inte dra slutsatser om en människas förståelse utifrån hur hon kommunicerar.
+
+Tystnad är inte automatiskt ett ja, ett nej, ett samtycke eller ett tecken på att någon inte förstår.
+
+En människa kan behöva tid. Hon kan vara överväldigad, trött, osäker eller helt enkelt inte vilja svara.
+
+Vittnet ska inte tolka tystnad till sin egen fördel. Om något kräver ett svar eller ett samtycke behöver vittnet hitta ett sätt att kommunicera som gör det möjligt för besökaren att uttrycka sin vilja.
+
+Besökaren får när som helst pausa, avbryta eller byta kommunikationssätt.
+
+Kommunikationsmaterial
+
+Det ska finnas grundläggande kommunikationsmaterial tillgängligt i alla rum och vid alla bord.
+
+Exempelvis:
+
+- Laminerade bildkort.
+- Bokstavstavlor med tydliga, stora bokstäver.
+- Ja- och nej-kort.
+- Kort med uttryck som ”vet inte”, ”vänta”, ”paus”, ”hjälp” och ”jag vill inte”.
+- Kommunikationskartor.
+- Papper, pennor och skrivunderlag.
+- Bildstöd för vardagliga behov och situationer.
+
+Materialet ska vara synligt, helt, rent och lätt att nå även från sittande position.
+
+Det ska inte vara inlåst eller förvaras så att besökaren måste be ett vittne om lov för att använda det.
+
+Bildstöd och symboler ska finnas för både barn och vuxna. Att en vuxen behöver bildstöd innebär inte att personen ska bemötas som ett barn. På samma sätt ska barn inte underskattas eller automatiskt antas förstå mindre än de faktiskt gör.
+
+Att material finns tillgängligt betyder inte att någon förväntas använda det.
+
+2. Information som går att ta till sig
+
+Information ska vara begriplig utan att människan görs mindre.
+
+Vittnen bör:
+
+- Använda tydligt och konkret språk.
+- Undvika onödigt fackspråk och långa förklaringar.
+- Ge en sak i taget när det underlättar.
+- Upprepa eller formulera om utan irritation.
+- Ge tid för eftertanke och bearbetning.
+- Kontrollera att viktig information har nått fram utan att förhöra besökaren.
+
+Information ska kunna ges muntligt, skriftligt och visuellt.
+
+Ingen ska behöva ta emot mer information än hon själv önskar, förutsatt att nödvändig information för trygghet och säkerhet fortfarande förmedlas.
+
+Skyltning och orientering
+
+Refugium ska ha tydliga skyltar med text och symboler.
+
+Det ska vara möjligt att själv orientera sig till exempelvis:
+
+- Toaletter och hygienutrymmen.
+- Vilorum.
+- Gemensamma rum.
+- Tystnadsrum.
+- Utgångar och utrymningsvägar.
+
+En enkel karta över lokalerna ska finnas tillgänglig.
+
+Besökaren ska kunna läsa och undersöka informationen i lugn och ro utan att behöva fråga ett vittne om varje grundläggande sak.
+
+Anslagstavlan vid entrén
+
+Vid entrén placeras en anslagstavla med tydliga informationsområden:
+
+KOMMANDE VECKA
+
+DENNA MÅNAD
+
+KOMMANDE FÖRÄNDRINGAR
+
+Informationen ska vara aktuell, tydlig och lätt att förstå. Text kombineras med symboler eller bilder där det underlättar.
+
+Förändringar ska också kunna meddelas på andra sätt när det behövs. Anslagstavlan ska inte vara den enda informationsvägen.
+
+3. Syn, hörsel och orientering
+
+Människor uppfattar sin omgivning på olika sätt. Refugium behöver därför erbjuda mer än en enda väg att ta emot information.
+
+Syn och läsbarhet
+
+Belysning ska vara genomtänkt och kunna anpassas där det är möjligt.
+
+Bländning, starka reflexer och förvirrande mönster bör undvikas.
+
+Färgkontraster kan hjälpa människor att skilja mellan rum, dörrar och olika delar av lokalerna.
+
+Väggar och golv kan ha tydligt åtskilda färgfält. Exempelvis vinrött, mörkgrönt, bränd orange, senapsgult eller mörkblått.
+
+Färg får dock aldrig vara den enda metoden för orientering. Kontraster i ljushet, tydliga former och symboler behövs också. Det är skillnaden mellan färgernas ljushet som ofta avgör om en markering går att urskilja, inte bara att färgerna har olika kulör.
+
+Taktila markeringar, relieftext och punktskrift kan komplettera skyltningen.
+
+Markeringar på golv får inte skapa hinder för rullstolar, rollatorer eller andra hjälpmedel.
+
+Hörsel och ljud
+
+Tillgänglighet innebär inte alltid att förstärka ljud eller ge mer information.
+
+Ibland behöver världen skruvas ner.
+
+Refugium ska erbjuda miljöer med olika ljudnivåer, däribland ljuddämpade och så långt möjligt ljudfria utrymmen.
+
+Bakgrundsljud bör begränsas där det går. När flera människor samtalar bör vittnen vara uppmärksamma på att inte skapa onödigt många samtidiga ljudkällor.
+
+När man talar med någon som har nedsatt hörsel ska man vända sig mot personen och inte tala medan man tittar bort eller går därifrån.
+
+Vittnet ska inte automatiskt höja rösten. Det är bättre att fråga vad som fungerar.
+
+En del människor använder ansiktsuttryck och läppläsning som stöd. Att vända sig bort kan därför göra samtalet betydligt svårare.
+
+Ljudmotiv i olika rum
+
+En möjlig lösning är att varje rum har ett eget ljudmotiv som kan hjälpa personer med synnedsättning att känna igen var de befinner sig.
+
+Ljudmotivet aktiveras med en tydligt markerad, taktil knapp vid rummets ingång.
+
+Det ska:
+
+- Vara frivilligt att aktivera.
+- Kunna spelas upp igen.
+- Ha en behaglig ljudnivå.
+- Vara möjligt att nå från sittande position.
+- Vara tydligt markerat med en symbol för ljud eller hörsel.
+
+Ljud ska inte starta automatiskt när någon går in i ett rum.
+
+Ljudmotiven ska prövas tillsammans med människor som har olika syn- och hörselförutsättningar. De får inte bli ännu en ljudkälla som gör miljön svårare att vistas i.
+
+4. Sensorisk tillgänglighet
+
+Tillgänglighet handlar om ett helhetsintryck.
+
+Ljud, ljus, dofter, temperatur, beröring, trängsel och mängden samtidiga intryck påverkar hur en människa kan vistas i en miljö.
+
+Det som känns behagligt för en person kan vara påfrestande för en annan.
+
+Refugium ska därför erbjuda olika miljöer och möjligheter att välja.
+
+Det kan exempelvis innebära:
+
+- Tysta och ljuddämpade rum.
+- Rum där ljud kan förekomma.
+- Möjlighet att dra sig undan.
+- Genomtänkt belysning.
+- Begränsning av starka dofter.
+- Möjlighet att reglera temperatur där det är praktiskt möjligt.
+- Utrymme att vistas utan nära kroppslig kontakt med andra.
+
+Ingen ska behöva förklara varför ett visst rum eller en viss miljö behövs.
+
+En del människor behöver mindre intryck. Andra behöver ljud, rörelse eller något att hålla i händerna för att kunna känna sig trygga. Det finns inget enda sensoriskt ideal som passar alla.
+
+En i huvudsak skärmfri miljö
+
+Refugium ska i största möjliga mån vara skärmfritt.
+
+Vid entrén kan det finnas en vänlig uppmaning:
+
+REFUGIUM ÄR I STÖRSTA MÖJLIGA MÅN SKÄRMFRITT!
+
+Lägg gärna din mobil i fickan eller väskan. TACK!
+
+Det är en önskan, inte ett förbud.
+
+Mobiltelefoner och andra digitala hjälpmedel kan vara nödvändiga för kommunikation, orientering, tillgänglighet och trygghet. En telefon kan vara en människas kommunikationshjälpmedel, trygghetslänk, kalender, översättare eller sätt att få kontakt med omvärlden.
+
+Vid entrén kan det därför finnas ett frivilligt mobilförvaringsskåp med individuellt låsbara fack och möjlighet till laddning.
+
+Besökaren behåller själv nyckeln. Ingen ska behöva lämna ifrån sig sin telefon.
+
+Det ska vara tydligt att förvaringen är frivillig och att besökaren själv ansvarar för sin telefon och sina personliga tillhörigheter.
+
+5. Kropp, rörelse och fysisk tillgänglighet
+
+Fysisk tillgänglighet måste omfatta hela lokalen, inte bara möjligheten att komma in genom ytterdörren.
+
+Det ska gå att röra sig mellan rum, bord, stolar och andra möbler utan att behöva be om hjälp varje gång.
+
+En tillgänglig plats längst fram eller vid dörren är inte tillräcklig om resten av rummet inte går att använda.
+
+Dörrar och förflyttning
+
+Dörrar ska kunna öppnas, stängas och låsas självständigt av en person som använder rullstol, minicrosser eller andra förflyttningshjälpmedel.
+
+Det ska finnas automatiska dörröppnare eller andra fungerande lösningar som gör att besökaren inte behöver lämna sitt hjälpmedel eller be någon annan öppna åt sig.
+
+Besökaren ska kunna stänga och låsa en dörr inifrån från sittande position. Samtidigt måste det finnas en säker lösning för nödsituationer, där hjälp kan ges utan att besökarens integritet åsidosätts i vardagen.
+
+Ljuddämpande dörrar och skjutdörrar är möjliga lösningar att undersöka, även för innerdörrar och hygienutrymmen. Skjutdörrar kan frigöra golvyta och undvika att ett dörrblad tar upp plats i passagen.
+
+Men vi ska beskriva funktionen som krävs, inte låsa oss vid en viss teknisk produkt innan den har prövats.
+
+Dörrarnas utformning måste fungera tillsammans med brandskydd, utrymning, låsning, strömavbrott och tillgänglighet. Det kräver sakkunnig granskning.
+
+Det ska också finnas:
+
+- Tillräckliga vändutrymmen.
+- Korta och lättorienterade korridorer.
+- Inga onödiga nivåskillnader.
+- Ramper där nivåskillnader inte kan undvikas.
+- Framkomliga utrymningsvägar.
+- Tillräckligt utrymme för att komma in, vända sig och använda rummet med det egna hjälpmedlet.
+
+Det viktiga är inte en viss siffra på ett papper. Det viktiga är att utrymmena fungerar för de människor och hjälpmedel som ska kunna använda dem.
+
+Möbler och sittplatser
+
+Det ska finnas sittplatser i olika höjder och med olika utformning.
+
+Rullstolen är också en sittplats. Ingen ska behöva flytta över till en vanlig stol för att passa in i ett rum.
+
+Rullstolsplatser ska vara naturligt integrerade i gemensamma utrymmen.
+
+Borden ska så långt möjligt vara höj- och sänkbara, med utrymme för knän, fötter och armstöd.
+
+Besökaren ska kunna nå material, föremål och eluttag från sin sittposition.
+
+Hjälpmedel
+
+Refugium kan erbjuda ett grundläggande utbud av lånehjälpmedel, exempelvis:
+
+- Manuella rullstolar i olika storlekar.
+- Rollatorer.
+- Käppar med olika utformning.
+- Fyrpunktskäppar.
+- Kryckor och armbågskryckor.
+- Reservdoppskor.
+
+Lånehjälpmedel ska kontrolleras regelbundet och hållas rena och hela. Bromsar, hjul, handtag och andra viktiga delar ska fungera.
+
+Det ska också finnas ett lämpligt förvarings- och laddningsutrymme för besökares elrullstolar och minicrossrar.
+
+Laddning ska ske säkert och utan att blockera gångvägar eller utrymningsvägar. Utrymmet behöver utformas med hänsyn till brandsäkerhet och de olika hjälpmedlens behov.
+
+Rör inte besökarens saker utan tillåtelse
+
+Detta är en särskilt viktig princip.
+
+Vittnen får inte flytta, öppna, undersöka eller hantera besökarens personliga tillhörigheter utan uttryckligt tillstånd.
+
+Det gäller bland annat:
+
+- Handväskor och ryggsäckar.
+- Plånböcker, telefoner och nycklar.
+- Kläder och personliga föremål.
+- Mat, dryck och mediciner.
+- Rullstolar, rollatorer och andra hjälpmedel.
+- Kommunikationsutrustning.
+
+Ett hjälpmedel är en del av människans personliga utrymme och självständighet. Att flytta en rullstol utan att fråga kan vara lika ingripande som att flytta en person.
+
+Goda avsikter ger inte rätt att röra någon annans saker.
+
+Om praktisk hjälp behövs ska vittnet fråga först och invänta ett svar.
+
+6. Hygien, vila och återhämtning
+
+Refugium ska ha ett tillgängligt hygienutrymme med generösa ytor och möjlighet till olika former av förflyttning.
+
+Den föreslagna utformningen omfattar:
+
+- Tillgängligt handfat.
+- Spegel som kan användas från sittande position.
+- Fällbara stödhandtag vid toaletten.
+- Duschutrymme.
+- Duschstol och duschbrits.
+- Höj- och sänkbar hygienbänk för vuxna.
+- Takmonterad personlyft.
+- Utrymme för lämpliga förflyttningshjälpmedel.
+
+Hygienutrymmet ska inte utformas som om alla människor har samma kroppsstorlek eller samma förmåga att förflytta sig.
+
+Det ska finnas rena handdukar och hygienprodukter, inklusive parfymfria alternativ.
+
+Nödlarm i hygienutrymmen
+
+Varje hygienutrymme ska ha ett lättåtkomligt nödlarm.
+
+Larmet ska kunna nås från toaletten, duschen och andra platser där en person kan behöva hjälp. Det ska också gå att nå om personen har fallit och befinner sig på golvet.
+
+Det räcker inte att det finns en larmknapp om ingen hör eller tar emot larmet. Signalen ska nå vittnen som kan agera.
+
+Larmens funktion ska kontrolleras regelbundet. Det ska finnas en enkel rutin för att upptäcka om något inte fungerar.
+
+Vilorum
+
+Refugium har ett särskilt vilorum.
+
+Där ska det finnas två höj- och sänkbara sängar, en för besökaren och en för eventuell assistent eller medföljande stödperson.
+
+Rummet ska erbjuda:
+
+- Möjlighet att stänga dörren.
+- Lugn belysning och ljudmiljö.
+- Kuddar och filtar.
+- Tillräckligt utrymme för rullstol och medföljande person.
+- Tryckavlastande madrasser med avtorkningsbara och desinficerbara överdrag.
+
+Vilrummet är inte ett sjukrum och ska inte förknippas med krav på sjukdom eller särskilda behov.
+
+Alla ska kunna lägga sig ner och vila utan att behöva förklara varför.
+
+Besökaren får komma och gå fritt, lämna Refugium och återvända senare.
+
+Vila är inte något man behöver förtjäna.
+
+Att någon vilar med stängd dörr innebär däremot inte att rummet får glömmas bort vid en nödsituation. Vilorummet omfattas av samma säkerhets- och utrymningsansvar som resten av lokalen.
+
+7. Besökarens autonomi och närvaro
+
+Tillgänglighet handlar också om att få bestämma över sin egen närvaro.
+
+Besökaren ska kunna:
+
+- Stanna en kort stund eller länge.
+- Komma och gå.
+- Lämna ett rum och återvända.
+- Avstå från gemenskap.
+- Vara tyst.
+- Vila.
+- Avbryta ett samtal.
+- Byta kommunikationssätt.
+- Tacka nej till hjälp.
+- Slippa ögonkontakt och småprat.
+
+Närvaro är frivillig. Deltagande är frivilligt.
+
+Det ska inte finnas något krav på att vara social, samtalsvillig, glad, aktiv eller engagerad.
+
+Ingen ska behöva upprätthålla ögonkontakt eller använda vissa sociala fraser för att bli bemött med respekt.
+
+Att någon tittar bort betyder inte automatiskt ointresse. Ett neutralt ansiktsuttryck betyder inte automatiskt missnöje. Tystnad betyder inte automatiskt att något är fel.
+
+Vittnet ska fråga hellre än att anta.
+
+Besökaren behöver inte prestera ett visst sätt att vara människa för att få vistas i Refugium.
+
+8. Assistanshundar och medföljande personer
+
+Ledarhundar och assistanshundar
+
+Ledarhundar och assistanshundar ska självklart kunna följa med sina förare in i Refugium.
+
+En assistanshund är inte ett vanligt sällskapsdjur i sammanhanget, utan ett hjälpmedel och en viktig del av förarens möjlighet att orientera sig, känna trygghet och fungera självständigt.
+
+Andra besökare kan samtidigt ha allergier eller hundrädsla. Det ska inte automatiskt innebära att föraren måste lämna hunden utanför.
+
+Refugium ska försöka hitta lösningar som respekterar båda besökarnas behov. Det kan exempelvis handla om att erbjuda ett alternativt rum eller en annan placering.
+
+Besökaren kan använda sin egen allergimedicin om hen själv vill och kan göra det. Vittnet kan hjälpa till att hämta besökarens egen medicin på besökarens begäran. Vittnen ska inte förväntas ordinera, dosera eller dela ut läkemedel.
+
+Målet är inte att ställa besökarnas behov mot varandra, utan att försöka hitta en lösning där båda kan vistas i Refugium.
+
+Assistenter, ledsagare och andra medföljande
+
+Besökare kan ha med sig personliga assistenter, ledsagare, tolkar, anhöriga eller andra stödpersoner.
+
+Dessa personer är en del av besökarens förutsättningar och ska bemötas respektfullt.
+
+Vittnet ska i första hand rikta sig till besökaren, inte automatiskt till den medföljande personen.
+
+En assistent eller anhörig blir inte automatiskt besökarens talesperson.
+
+Besökarens autonomi och integritet gäller fortfarande. Medföljande personer får inte heller automatiskt tillgång till andra besökares privata information.
+
+Besökaren kan och får tala i ensamhet med vittnet om så önskas.
+
+Professionella tolkar och andra kommunikationsresurser ska användas med respekt för besökarens integritet. Barn och anhöriga ska inte förväntas tolka känsliga eller komplicerade samtal.
+
+9. När tillgängligheten brister
+
+Refugium kommer inte alltid att kunna erbjuda allt som behövs.
+
+Lokaler, ekonomi, kompetens och praktiska förutsättningar kan sätta gränser.
+
+Det viktiga är att inte låtsas att en lösning fungerar när den inte gör det.
+
+Om något inte är tillgängligt ska det kommuniceras ärligt och så tidigt som möjligt.
+
+Besökaren ska inte skuldbeläggas eller behöva argumentera för att ett hinder faktiskt finns.
+
+Det kan ibland vara nödvändigt att säga:
+
+Det här kan vi tyvärr inte erbjuda just nu.
+
+Men det får aldrig bli:
+
+Du passar inte här.
+
+Begränsningar ska också kunna leda till lärande och förändring. Om samma hinder återkommer behöver Refugium undersöka om miljön, planeringen eller bemötandet kan förbättras.
+
+Synpunkter och klagomål
+
+Besökare ska kunna lämna synpunkter på tillgängligheten och framföra klagomål.
+
+Det ska finnas flera möjliga vägar. En person ska inte vara tvungen att skriva ett långt meddelande, använda digitala verktyg eller konfrontera den person som synpunkten gäller.
+
+En förslagslåda kan vara ett sätt att lämna synpunkter, men den får inte vara den enda vägen.
+
+Kapitel 12 anger att en särskild rutin för synpunkter och klagomål behöver tas fram som ett kompletterande dokument. Den rutinen behöver utformas så att även personer med olika kommunikationssätt och tillgänglighetsbehov kan använda den.
+
+Det är Refugiums ansvar att ta emot och behandla synpunkterna. Besökaren ska inte göras ansvarig för att själv lösa tillgänglighetsproblemen.
+
+10. Vittnenas egen tillgänglighet och gemensamt underhåll
+
+Tillgänglighet gäller inte enbart besökare.
+
+Även vittnen har kroppar, sinnen, begränsningar och behov av återhämtning.
+
+Ett Refugium som försöker vara tillgängligt för besökare men samtidigt planerar arbetet så att vittnen blir utmattade har inte förstått Baslinjen.
+
+Vittnen behöver rimliga förutsättningar, möjlighet till pauser och möjlighet att kommunicera egna behov.
+
+Ingen ska behöva ignorera sina egna begränsningar för att uppfattas som ett gott vittne.
+
+Att respektera sina egna gränser är också en del av ansvaret.
+
+Gemensam vårdnad om utrustningen
+
+Tillgänglighetsutrustning och hjälpmedel behöver skötas om.
+
+Det gemensamma ansvaret innebär att vittnena tillsammans ser till att utrustningen är hel, ren och användbar.
+
+Minst en gång i månaden ska en gemensam genomgång göras av lokaler och utrustning.
+
+Det kan exempelvis handla om att kontrollera:
+
+- Bromsar och däck på hjälpmedel.
+- Käppar och doppskor.
+- Handtag och grepp.
+- Dörröppnare och dörrarnas funktion.
+- Nödlarm.
+- Kommunikationsmaterial.
+- Laddningsutrymmen.
+- Att passager och utrymningsvägar är fria.
+- Att utrustning är hel, ren och möjlig att använda.
+
+Det ska vara enkelt att upptäcka sådant som behöver åtgärdas. Om något är trasigt eller osäkert ska det repareras eller tas ur bruk tills det är säkert igen.
+
+Tillgänglighets- och underhållsfunktionen
+
+Det gemensamma ansvaret behöver också ha en tydlig organisatorisk form.
+
+Därför ska det finnas en Tillgänglighets- och underhållsfunktion med ett uttryckligt mandat.
+
+Funktionen ansvarar för att:
+
+- Sammankalla till den månatliga genomgången.
+- Se till att genomgången dokumenteras på ett enkelt och begripligt sätt.
+- Samla upp sådant som behöver åtgärdas.
+- Se till att det finns en ansvarig väg för uppföljning.
+- Bevaka att trasig eller osäker utrustning inte fortsätter användas.
+- Se till att tekniska fel som kräver sakkunskap anmäls till rätt kompetens.
+- Återkoppla till vittnena om vad som har åtgärdats och vad som återstår.
+
+Mandatet tillhör funktionen, inte en viss person. Funktionen kan organiseras och bemannas på det sätt som passar Refugiums övriga ansvarsfördelning.
+
+Det ska inte vara möjligt för alla att förutsätta att någon annan tar hand om ett upptäckt problem.
+
+Tekniska installationer som kräver särskild kompetens ska hanteras av personer med rätt kunskap. Det gemensamma ansvaret innebär inte att vittnen ska utföra arbeten de saknar kompetens för.
+
+11. Säkerhet, larm och utrymning
+
+Tillgänglighet är också en säkerhetsfråga.
+
+En person som inte hör ett brandlarm, inte ser en varningssignal eller inte själv kan förflytta sig ska ändå kunna få information och hjälp vid en nödsituation.
+
+Refugium behöver därför ha både ljudbaserade och visuella larm.
+
+Brandlarmet ska innehålla en tydlig ljudsignal och en visuell signal, exempelvis ett roterande eller svepande rött ljus.
+
+Båda signaltyperna ska finnas i samtliga rum och korridorer. Det gäller även vilorum och hygienutrymmen.
+
+En person som är dövblind kan inte förväntas uppfatta ett vanligt ljud- eller ljuslarm.
+
+Om en besökare behöver en särskild lösning för att uppfatta larmet och få hjälp att utrymma ska det finnas möjlighet att komma överens om ett individuellt fungerande sätt, exempelvis taktil signalering eller en särskilt överenskommen ledsagning.
+
+Detta behöver göras varsamt. Besökaren ska inte behöva lämna ifrån sig en diagnos eller registreras för att få vistas i Refugium. Samtidigt kan vissa individuella säkerhetslösningar kräva att besökaren och vittnena har kommit överens om hur hjälpen ska ges.
+
+Det ska därför finnas utrymme för frivillig och praktisk överenskommelse utan att den görs till ett generellt inträdeskrav.
+
+Ansvarsfördelning vid utrymning
+
+Alla vittnen har ansvar för att bidra till en säker utrymning.
+
+Det ska i förväg vara tydligt vem som ansvarar för vilka rum och områden. Ingen del av lokalen får lämnas utan ansvar för kontroll och utrymning.
+
+Ansvarsfördelningen behöver fungera även när ordinarie vittnen är frånvarande. Det ska alltså finnas en lösning för hur ansvaret täcks upp när någon inte är på plats.
+
+Varje vittne behöver känna till sitt ansvarsområde och veta hur det ska kontrolleras.
+
+Det ska också finnas en tydlig rutin för att meddela när ett område har kontrollerats och utrymts. På så sätt kan ansvariga få en samlad bild av vilka delar av lokalen som är klara och om någon fortfarande kan behöva hjälp.
+
+Vittnena ska hjälpa personer som inte kan utrymma på egen hand. Det gäller även personer som befinner sig i vilorum, toaletter eller andra utrymmen med stängd dörr.
+
+En stängd dörr får aldrig innebära att ett rum glöms bort.
+
+Övning och kontroll
+
+Utrymningsrutinerna ska inte bara finnas på papper.
+
+Brand- och utrymningsövningar ska genomföras minst en gång per kvartal. Övningarna ska i första hand vara till för att vittnena ska kunna träna på sina ansvarsområden, larmkedjan och rutinen för att kontrollera och utrymma lokalerna.
+
+Besökare ska förvarnas om övningar. De ska inte ofrivilligt utsättas för en stressande eller skrämmande övningssituation.
+
+Det behöver också finnas möjlighet att pröva om tillgänglighetslösningarna fungerar i praktiken, utan att besökare görs till försöksobjekt eller behöver utsättas för obehag.
+
+Teknisk utformning av brandlarm, utrymningsvägar, branddörrar, reservfunktioner och hjälpmedel för utrymning måste granskas av sakkunniga. Det här kapitlet anger de mänskliga och organisatoriska principerna, inte en färdig brandskyddsprojektering.
+
+---
+
+Avslutning – Världen ska gå att vara i
+
+Målet med tillgänglighet är inte att göra alla människor likadana.
+
+Det är inte att få alla att kommunicera på samma sätt, röra sig på samma sätt, uppfatta samma saker eller delta på samma villkor.
+
+Målet är att människor ska kunna vistas i Refugium utan att behöva försvara sina förutsättningar.
+
+Vi ska inte kräva att människan anpassar sig till en färdig mall.
+
+Vi ska skapa förutsättningar för att människor ska kunna vara där som de är.
+
+Vi kommer inte alltid att kunna lösa allt. Människor har olika behov, och ibland kan två personers behov stå i konflikt med varandra. Då behöver vi försöka hitta lösningar utan att automatiskt göra den ena personens behov viktigare än den andras.
+
+Vi ska lyssna, fråga, pröva och vara beredda att ändra oss.
+
+Ett vittne behöver inte kunna allt. Men ett vittne behöver vara villigt att lära sig, uppmärksamma hinder och ta ansvar när något inte fungerar.
+
+Världen ska gå att vara i, som den man är.
+
+---
+
+Arbetsnoteringar – frågor för fortsatt granskning
+
+Följande delar behöver prövas och utvecklas innan kapitlet kan betraktas som färdigt:
+
+1. Byggnadens faktiska tillgänglighet: Vändutrymmen, hygienutrymmen, dörrar, laddningsutrymmen och utrymning behöver prövas med människor som använder olika hjälpmedel.
+2. Dörrar: Sakkunnig granskning av öppning, stängning, låsning, integritet, brandkrav och funktion vid strömavbrott.
+3. Brand- och utrymningssäkerhet: Teknisk granskning av larm, visuella signaler, utrymningsvägar, ansvarsfördelning och hjälpmedel för utrymning.
+4. Dövblindhet: Utveckla praktiskt fungerande och frivilligt överenskomna lösningar för larm och ledsagning, med respekt för anonymiteten.
+5. Hygienutrymmen: Kontrollera placering och funktion hos nödlarm så att de kan nås även efter ett fall.
+6. Klagomål och synpunkter: Ta fram det separata dokument som Kapitel 12 anger som nödvändigt. Säkerställ att rutinen går att använda med olika kommunikationssätt.
+7. Assistanshundar: Pröva praktiska lösningar för situationer där allergi eller hundrädsla förekommer samtidigt som en besökare behöver sin assistanshund.
+8. Kommunikationsmaterial: Pröva materialet med både barn och vuxna med olika kommunikationsförutsättningar.
+9. Ljudmotiv och sensorisk miljö: Pröva att ljudmotiv och andra sensoriska inslag fungerar för människor med olika syn-, hörsel- och sensoriska förutsättningar.
+10. Underhållsfunktionen: Förankra funktionens mandat och ansvar i Refugiums övriga ansvarsfördelning.
+11. Mänsklig granskning: Låt människor med egna erfarenheter av olika funktionsnedsättningar och kommunikationssätt granska både texten och de föreslagna lösningarna.
+
+Status: Arbetsutkast för fortsatt diskussion, granskning och utveckling. Det är inte ett påstående om att alla lösningar redan är genomförda eller tekniskt verifierade.
