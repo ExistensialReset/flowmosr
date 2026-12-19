@@ -4,61 +4,110 @@ Arbetsutkast!
 
 Huvuddokument – levande arbetsversion 1.0
 
-Omfattning: 20 lektioner
+Omfattning: ca 20 lektioner
 Status: Under utveckling
 Arbetssätt: Erfarenhetsbaserad, kunskapsgrundad och kontinuerligt reviderbar
 Grund: Mänsklig värdighet, autonomi, närvaro, ansvar och gemenskap
 
 ---
 
-DEL I – UTBILDNINGENS GRUND
+# DEL I – UTBILDNINGENS GRUND
 
-1. Utbildningens syfte
+## 1. Utbildningens syfte
 
-Vittnesutbildningen ska ge människor kunskap, förståelse och praktiska verktyg för att kunna vara vittnen i Refugium Anima.
+Vittnesutbildningen ska ge människor den kunskap, förståelse och praktiska kompetens som behövs för att kunna verka som vittnen i Refugium Anima.
 
-Utbildningen ska inte forma människor till identiska vittnen. Den ska ge dem förutsättningar att utveckla sitt eget sätt att vara närvarande, med respekt för andra människors integritet och självbestämmande.
+Alla vittnen ska genomgå samma grundutbildning och uppfylla samma grundläggande kompetenskrav.
 
-Människor har olika personligheter och styrkor.
+Det betyder inte att alla ska vara likadana.
+
+Utbildningen ska inte forma människor till en viss personlighet eller ett bestämt sätt att uttrycka omsorg. Den ska ge varje människa förutsättningar att utveckla sitt eget sätt att vara närvarande, samtidigt som alla vittnen har den kunskap och de färdigheter som uppdraget kräver.
+
+Människor har olika personligheter, erfarenheter och styrkor.
 
 En person kanske är särskilt bra på att lyssna. En annan skapar trygghet genom humor och värme. En tredje är bra på att uppmärksamma praktiska behov. En fjärde är skicklig på att se när någon behöver avlösning eller ytterligare stöd.
 
 Alla dessa egenskaper kan vara värdefulla.
 
-Grundprincip:
+Men personliga styrkor får inte ersätta grundläggande kompetens.
 
-Vi utbildar inte människor till att bli likadana vittnen. Vi ger människor förutsättningar att bli trygga i sitt eget sätt att vara vittnen.
+Den som är bra på att lyssna behöver också kunna agera när säkerheten kräver det. Den som är praktiskt skicklig behöver också förstå integritet och självbestämmande. Den som skapar trygghet genom värme behöver också kunna respektera gränser och hantera ett nej.
 
-2. Fyra pedagogiska grundpelare
+**Grundprincip:**
 
-Personlighet
+Vi utbildar inte människor till att bli likadana vittnen. Vi ger alla vittnen samma grundläggande kompetens och utrymme att använda den med sin egen personlighet.
 
-Vittnet får vara sig självt. Utbildningen ska inte kräva en viss personlighet, social stil eller känslomässig framtoning.
+## 2. Fyra pedagogiska grundpelare
 
-Autonomi
+### Personlighet
 
-Besökaren äger sin berättelse, sin vilja och sitt möte med Refugium. Vittnet ska inte ta över eller definiera vad människan behöver.
+Vittnet får vara sig självt.
 
-Kompetens
+Utbildningen ska inte kräva en viss personlighet, social stil eller känslomässig framtoning.
 
-Vänlighet är grundläggande, men god vilja ersätter inte kunskap, praktisk träning och förmågan att känna igen sina begränsningar.
+Ett vittne behöver inte vara utåtriktat, humoristiskt, stillsamt eller särskilt uttrycksfullt för att kunna utföra uppdraget väl.
 
-Ansvar
+Det avgörande är inte hur vittnet framstår, utan hur vittnet bemöter andra människor och tar ansvar för sitt agerande.
 
-Vittnet ansvarar för sitt eget agerande, sina gränser och att be om hjälp när situationen kräver det.
+### Autonomi
 
-3. Hur varje lektion byggs upp
+Besökaren äger sin berättelse, sin vilja och sitt möte med Refugium.
+
+Vittnet ska inte ta över, styra eller utan grund anta sig veta vad en annan människa behöver.
+
+Att respektera autonomi innebär också att förstå skillnaden mellan att erbjuda hjälp och att påtvinga någon hjälp.
+
+Självbestämmande är en grundläggande princip. Samtidigt behöver vittnet känna till de situationer där fara, skyddsansvar eller andra rättsliga skyldigheter kan kräva ett annat agerande.
+
+Sådana undantag får inte bygga på vittnets personliga uppfattning om vad som är bäst för besökaren. De behöver ha tydliga och granskade grunder.
+
+### Kompetens
+
+Vänlighet är grundläggande, men god vilja ersätter inte kunskap.
+
+Alla vittnen ska få möjlighet att utveckla och visa den kompetens som uppdraget kräver genom kunskapsinhämtning, praktisk träning, reflektion och återkoppling.
+
+Kompetens innebär inte att kunna lösa varje situation själv.
+
+Det innebär också att kunna känna igen sina begränsningar, förstå när en situation kräver särskild sakkunskap och veta hur hjälp ska tillkallas.
+
+Utbildningen ska inte förutsätta att kunskap automatiskt leder till praktisk förmåga.
+
+Det vittnet behöver kunna göra ska också övas och, där det är möjligt och lämpligt, prövas i praktiken.
+
+### Ansvar
+
+Vittnet ansvarar för sitt eget agerande, sina gränser och för att uppmärksamma när en situation kräver hjälp eller vidare åtgärder.
+
+Ansvar innebär också att kunna erkänna misstag, ta emot återkoppling och medverka till att brister rättas till.
+
+Vittnet ska inte förväntas bära hela Refugiums ansvar som individ.
+
+Verksamheten måste ha fungerande rutiner, tydlig ansvarsfördelning och tillgång till den kompetens som uppdraget kräver.
+
+Att be om hjälp är inte ett misslyckande.
+
+Att fortsätta agera utanför sin kompetens när det innebär risk för andra kan däremot vara ett allvarligt problem.
+
+## 3. Hur varje lektion byggs upp
 
 Varje lektion ska innehålla:
 
-1. Syfte och centrala frågor.
-2. Kunskapsunderlag.
-3. Refugiums principer och tillämpning.
-4. Praktiska färdigheter.
-5. Övningar och gemensam träning.
-6. Gränser och situationer där vittnet behöver hjälp.
-7. Reflektion och erfarenhetsutbyte.
-8. Förslag till förbättring av utbildningen.
+1. **Syfte och centrala frågor.** Vad handlar lektionen om, och varför behöver vittnet denna kunskap?
+
+2. **Kunskapsunderlag.** Vilken relevant och tillförlitlig kunskap finns? Vad är belagt, vad är osäkert och vad behöver ytterligare granskning?
+
+3. **Refugiums principer och tillämpning.** Hur förhåller sig kunskapen till Refugiums grundläggande värden, ansvar och arbetssätt?
+
+4. **Praktiska färdigheter.** Vad behöver vittnet faktiskt kunna göra?
+
+5. **Övningar och gemensam träning.** Hur kan färdigheterna utvecklas och prövas under trygga och respektfulla former?
+
+6. **Gränser och situationer där vittnet behöver hjälp.** Vad ska vittnet inte göra? När behövs avlösning, ytterligare kompetens eller andra åtgärder?
+
+7. **Reflektion och erfarenhetsutbyte.** Vad har deltagarna förstått, upptäckt eller behövt ompröva?
+
+8. **Förslag till förbättring av utbildningen.** Vad behöver förtydligas, förändras eller undersökas vidare?
 
 Tre frågor ska återkomma genom hela utbildningen:
 
@@ -66,9 +115,44 @@ Tre frågor ska återkomma genom hela utbildningen:
 - Vad behöver vittnet kunna göra?
 - Vad behöver vittnet veta att det inte ska göra?
 
-Kunskap ska skiljas från erfarenhet, hypoteser och sådant som behöver professionell eller juridisk granskning.
+### Kunskap, övning och kompetens
 
-4. Utbildningens 20 lektioner
+Utbildningen ska skilja mellan att ha hört något, att ha förstått det och att kunna tillämpa det i praktiken.
+
+Deltagarna ska få möjlighet att visa sina kunskaper och färdigheter på olika tillgängliga sätt, utan att kompetenskraven sänks eller förändras beroende på person.
+
+Bedömningen ska utgå från vad uppdraget faktiskt kräver, inte från deltagarens personlighet, sätt att tala eller förmåga att göra ett visst socialt intryck.
+
+Om en deltagare ännu inte behärskar en nödvändig färdighet ska det finnas möjlighet till ytterligare undervisning, träning och ny bedömning.
+
+Ingen ska förväntas utföra uppgifter självständigt innan den kompetens som behövs har säkerställts.
+
+### Utbildningens kunskapsmässiga gränser
+
+Utbildningen ska tydligt skilja mellan:
+
+- Etiska principer och värderingar som Refugium har valt att utgå från.
+- Kunskap som stöds av tillförlitliga källor och relevant forskning.
+- Erfarenheter och praktiska arbetssätt som behöver prövas och utvärderas.
+- Hypoteser, förslag och frågor som ännu saknar tillräckligt underlag.
+- Förhållanden som kräver juridisk, medicinsk, teknisk eller annan sakkunnig granskning.
+
+Utbildningen får inte presentera oprövade lösningar som om de redan vore säkra eller fungerande.
+
+Frågor som är beroende av en framtida lokal, faktisk bemanning eller teknisk utrustning ska beskrivas som krav och frågor att undersöka inför verksamhetens öppnande, inte som redan färdiga rutiner.
+
+**Grundprincip:**
+
+Alla vittnen ska ha samma grundläggande kompetens. Alla behöver inte uttrycka den på samma sätt.
+
+Utbildningen ska vara möjlig att granska, pröva, ifrågasätta och förbättra.
+
+Den ska inte bara lära ut ansvar.
+
+Den ska själv kunna hållas ansvarig för det den lär ut.
+
+ 
+ Utbildningens 20 lektioner
 
 1. Vad är Refugium Anima?
 2. Vittnets uppdrag – närvaro utan anspråk.
@@ -95,11 +179,11 @@ Kunskap ska skiljas från erfarenhet, hypoteser och sådant som behöver profess
 
 DEL II – LEKTIONERNA
 
-Lektion 1 – Vad är Refugium Anima?
+# Lektion 1 – Vad är Refugium Anima?
 
-Status: Första arbetsutkast godkänt, med korrigering av Slagrummet.
+**Status: Reviderat arbetsutkast för fortsatt granskning.**
 
-1. Refugiums grundidé
+## 1. Refugiums grundidé
 
 Refugium Anima är Själens tillflykt.
 
@@ -109,18 +193,22 @@ Människan ska kunna komma med sin oroliga själ och kropp och bara vara hemma i
 
 Hon ska inte behöva:
 
-- förklara varför hon mår dåligt,
-- bevisa sitt lidande,
-- ha en diagnos,
-- visa att hon vill bli bättre,
-- delta i aktiviteter,
-- visa tacksamhet,
-- vara lugn eller samlad,
-- följa en bestämd återhämtningsplan.
+- Förklara varför hon mår dåligt.
+- Bevisa sitt lidande.
+- Ha en diagnos.
+- Visa att hon vill bli bättre.
+- Delta i aktiviteter.
+- Visa tacksamhet.
+- Vara lugn eller samlad.
+- Följa en bestämd återhämtningsplan.
 
 Människan behöver inte lämna sin kollaps för att få tillhöra Refugium.
 
-2. Omsorg utan krav på resultat
+**Att sammanbrott är välkomna betyder att människan inte behöver dölja sitt tillstånd för att vara välkommen. Det betyder inte att Refugium kan ersätta akut sjukvård eller att handlingar som skadar andra måste accepteras.**
+
+Det är människan som är välkommen, också när hennes situation är svår.
+
+## 2. Omsorg utan krav på resultat
 
 Omsorgen är inte villkorad av återhämtning.
 
@@ -130,35 +218,109 @@ Refugium ska inte mäta människans framgång i hur långt hon har kommit från 
 
 Människan behöver inte kämpa för rätten att slippa kämpa.
 
-3. Den mänskliga närvaron
+Det innebär också att vittnet inte ska tolka varje förändring hos besökaren som ett resultat av Refugiums insatser.
+
+Om någon känner lättnad är det välkommet.
+
+Om någon fortfarande mår lika dåligt är det inte ett misslyckande.
+
+**Refugiums omsorg är ett erbjudande, inte en behandling med ett förutbestämt resultat.**
+
+Att inte ställa krav på återhämtning innebär däremot inte att ignorera tecken på fara eller att avstå från att erbjuda professionell hjälp när sådan behövs.
+
+## 3. Den mänskliga närvaron
 
 Ibland kan det räcka med:
 
-- ett rum,
-- en människa som sitter bredvid,
-- ett glas vatten,
-- en filt,
-- en kopp kaffe,
-- någon som lyssnar,
-- eller någon som respekterar tystnaden.
+- Ett rum.
+- En människa som sitter bredvid.
+- Ett glas vatten.
+- En filt.
+- En kopp kaffe.
+- Någon som lyssnar.
+- Eller någon som respekterar tystnaden.
 
 Det lilla och vardagliga får vara betydelsefullt.
 
-4. Refugiums miljöer
+Men vittnet ska inte förutsätta att det som känns omtänksamt för en människa också känns omtänksamt för en annan.
 
-Miljöerna ska erbjuda möjligheter, inte föreskriva hur besökaren ska må eller agera.
+En person kanske vill ha sällskap. En annan vill vara ensam. Någon uppskattar ett erbjudande om en filt, medan någon annan inte vill bli tilltalad.
 
-Exempel på miljöer:
+Vittnet ska vara uppmärksamt på besökarens uttryckta önskemål och gränser.
 
-- Slagrummet – med en boxboll i ställbar höjd som kan anpassas för barn, vuxna och personer som använder rullstol. Besökaren väljer själv om och hur rummet används.
-- Vatten och kroppslig lättnad.
-- Den ofärdiga studion.
-- Den sensoriska trädgården.
-- Tystnadsrummet.
+Omsorg behöver inte alltid innebära att göra något.
 
-Slagrummet handlar inte om prestation eller boxningsteknik. Det handlar om att kunna använda kroppen för fysisk avreagering på ett sätt som är anpassat efter den egna förmågan.
+Ibland innebär omsorg att låta bli.
 
-5. Vem får komma?
+## 4. Refugiums miljöer
+
+Refugiums miljöer ska erbjuda möjligheter, inte föreskriva hur besökaren ska må eller agera.
+
+De ska kunna användas på olika sätt utifrån människors behov, förutsättningar och önskemål.
+
+Föreslagna miljöer är:
+
+### Skrik och slagrummet
+
+Ett rum där besökaren kan uttrycka starka känslor genom röst och kroppslig aktivitet.
+
+En föreslagen del av rummet är en boxboll med justerbar höjd, så att den kan anpassas för barn, vuxna och personer som använder rullstol.
+
+Besökaren väljer själv om rummet ska användas och på vilket sätt, inom de säkerhetsgränser som gäller.
+
+Rummet handlar inte om prestation eller boxningsteknik.
+
+Det ska erbjuda en möjlighet till kroppsligt uttryck utan krav på ett visst känslomässigt resultat.
+
+Rummet får inte framställas som en vetenskapligt säkerställd behandling för ilska, trauma eller psykisk ohälsa.
+
+Innan rummet tas i bruk behöver utrustning, fysisk tillgänglighet, ljudmiljö, skaderisker och förutsättningar för säker användning granskas.
+
+Vittnen ska inte uppmuntra besökare att använda fysisk kraft utöver sin förmåga eller fortsätta en aktivitet som innebär risk för skada.
+
+### Vatten och kroppslig lättnad
+
+En miljö där vatten kan erbjuda vila, sinnesupplevelser eller kroppslig avlastning.
+
+Den närmare utformningen behöver avgöras utifrån lokalens förutsättningar, tillgänglighet, hygien och säkerhet.
+
+Om miljön innebär bad eller andra aktiviteter med särskilda risker måste ansvar, bemanning och fungerande säkerhetsrutiner vara fastställda innan den används.
+
+### Den ofärdiga studion
+
+En plats för kreativt uttryck utan krav på färdiga resultat.
+
+Besökaren ska kunna skapa, experimentera, avbryta eller bara vistas i miljön.
+
+Det kreativa uttrycket ska inte bedömas utifrån prestation eller förväntade terapeutiska effekter.
+
+### Den sensoriska trädgården
+
+En miljö där människor kan uppleva växter, former, dofter, ljud och andra sinnesintryck på sina egna villkor.
+
+Miljön behöver utformas med hänsyn till att människor har olika sensoriska förutsättningar.
+
+Det som upplevs lugnande av en person kan vara påfrestande för en annan.
+
+### Tystnadsrummet
+
+En plats där besökaren kan dra sig undan från samtal och andra intryck.
+
+Tystnad ska inte innebära krav på stillhet, ögonkontakt eller ett särskilt sätt att vara.
+
+Rummets användning behöver förenas med tillgänglighet och säkerhet.
+
+### Gemensamt för miljöerna
+
+Ingen miljö ska vara obligatorisk.
+
+Ingen besökare ska behöva prova en aktivitet för att visa samarbetsvilja, tacksamhet eller vilja till förändring.
+
+Miljöernas faktiska utformning ska prövas med hänsyn till säkerhet, tillgänglighet och de människor som ska använda dem.
+
+**Miljöbeskrivningarna är målsättningar och förslag. De innebär inte att lokalerna redan finns eller att lösningarna är tekniskt och säkerhetsmässigt verifierade.**
+
+## 5. Vem får komma?
 
 Alla människor.
 
@@ -166,36 +328,76 @@ Den som sörjer ett djur, den utmattade föräldern, den missförstådda tonåri
 
 Det finns ingen lidandehierarki.
 
-6. Vad Refugium inte är
+Ingen behöver visa att det egna behovet är större eller mer berättigat än någon annans.
+
+Samtidigt behöver Refugium kunna hantera situationer där olika människors behov och handlingar påverkar varandra.
+
+**Alla människors värde är lika. Det betyder inte att varje handling kan tillåtas eller att varje behov alltid kan tillgodoses samtidigt.**
+
+Gränser ska utgå från konkreta förhållanden, inte från antaganden om människors diagnoser, funktionsförmåga, bakgrund eller personlighet.
+
+Om en situation inte kan hanteras säkert inom Refugiums förutsättningar måste verksamheten vara ärlig med det och agera ansvarsfullt.
+
+Ingen ska göras mindre värd därför att Refugium saknar möjlighet att ge den hjälp som behövs.
+
+## 6. Vad Refugium inte är
 
 Refugium är inte:
 
-- en psykiatrisk avdelning,
-- en behandlingsinstitution,
-- ett rehabiliteringsprogram,
-- en rekryteringsverksamhet,
-- en plats där människor måste uppvisa framsteg.
+- En psykiatrisk avdelning.
+- En behandlingsinstitution.
+- Ett rehabiliteringsprogram.
+- En rekryteringsverksamhet.
+- En plats där människor måste uppvisa framsteg.
 
-Samtidigt innebär autonomi inte att ansvar för konkret och omedelbar fara eller medicinska nödsituationer försvinner.
+Refugium ska inte diagnostisera, ordinera behandling eller utge sig för att kunna ersätta hälso- och sjukvården.
 
-Gränssättning avslutar inte omsorgen.
+Vittnen ska inte ta på sig uppgifter som kräver yrkeskompetens eller befogenheter de saknar.
 
-7. Vittnets första förståelse
+Samtidigt innebär detta inte att vittnen får ignorera en medicinsk nödsituation eller konkret fara för liv och hälsa.
+
+Vid akut fara ska nödvändig hjälp tillkallas. När situationen inte är akut men behovet av vård är oklart ska vittnet kunna hjälpa besökaren att hitta rätt kontaktväg, om besökaren önskar det.
+
+De närmare rutinerna ska behandlas i utbildningens säkerhetsavsnitt och utgå från relevant sakkunskap.
+
+**Gränssättning avslutar inte omsorgen.**
+
+Att Refugium inte kan tillgodose ett visst behov betyder inte att människan har förlorat sin rätt att bli bemött med respekt.
+
+## 7. Vittnets första förståelse
 
 Vittnet ska inte rädda människan från hennes känslor.
 
+Stark sorg, ilska, rädsla, förtvivlan eller tystnad är inte i sig ett misslyckande och innebär inte automatiskt att situationen är farlig.
+
 Vittnet ska kunna:
 
-- erbjuda mänsklig närvaro,
-- respektera autonomi,
-- lyssna utan att ta över,
-- respektera gränser och samtycke,
-- förstå sina egna begränsningar,
-- be om hjälp när det behövs.
+- Erbjuda mänsklig närvaro utan att kräva ett samtal.
+- Respektera besökarens autonomi.
+- Lyssna utan att ta över.
+- Respektera gränser och samtycke.
+- Avstå från att tolka eller diagnostisera.
+- Förstå sina egna begränsningar.
+- Uppmärksamma konkreta tecken på fara.
+- Be om hjälp när det behövs.
 
-8. Övningar
+Vittnet behöver också förstå skillnaden mellan en stark känsla och en handling som innebär risk för skada.
 
-Övning A – Fyra besökare
+Ilska är inte detsamma som våld.
+
+Förtvivlan innebär inte automatiskt att en person saknar förmåga att fatta beslut.
+
+Tystnad innebär inte automatiskt att en person vill vara ensam.
+
+Vittnet ska inte dra slutsatser enbart utifrån hur en människa uttrycker sig.
+
+**Närvaro kräver både respekt och omdöme.**
+
+Vittnet ska inte ingripa i onödan, men inte heller använda respekt för autonomi som skäl att bortse från konkret fara.
+
+## 8. Övningar
+
+### Övning A – Fyra besökare
 
 Gruppen diskuterar fyra situationer:
 
@@ -210,190 +412,594 @@ Frågor:
 - Vilka krav ska vi undvika?
 - Hur kan närvaro erbjudas?
 - När behöver vittnet fråga och när behöver det ge utrymme?
+- Vilka antaganden riskerar vittnet att göra?
+- Vad skulle kunna förändra situationen så att ytterligare hjälp behövs?
 
-Övning B – Att inte försöka laga
+Deltagarna ska öva på att skilja mellan det som faktiskt går att observera och det som är en tolkning.
+
+### Övning B – Att inte försöka laga
 
 Två deltagare övar på att lyssna utan att ge råd, tolka, omformulera till något positivt eller försöka lösa situationen.
 
+Övningen ska ske med påhittade eller frivilligt valda vardagliga exempel.
+
 Ingen behöver lämna ut privata eller traumatiska erfarenheter.
 
-Övning C – Vad betyder ett glas vatten?
+Efter övningen diskuterar deltagarna:
+
+- Hur märks det att någon lyssnar?
+- Kan lyssnande bli påträngande?
+- Hur visar man respekt för någon som inte vill fortsätta samtalet?
+- När behöver lyssnandet övergå i en fråga om säkerhet eller behov av hjälp?
+
+### Övning C – Vad betyder ett glas vatten?
 
 Gruppen undersöker hur små praktiska handlingar kan bidra till mänsklig omsorg och värdighet.
 
-9. Kunskapskontroll och reflektion
+Samtalet ska också beröra hur vittnet kan erbjuda något utan att skapa förväntningar på att besökaren måste tacka ja eller visa uppskattning.
 
-Deltagaren ska kunna förklara:
+### Övning D – Känsla, handling och säkerhet
 
-- varför återhämtning inte är ett villkor för tillhörighet,
-- varför starka känslor inte automatiskt är ett säkerhetsproblem,
-- hur autonomi kan förenas med ansvar,
-- varför miljöerna är erbjudanden och inte behandlingar som måste genomföras.
+Gruppen diskuterar skillnaden mellan:
 
-Lektionens centrala budskap:
+- En besökare som är mycket arg.
+- En besökare som höjer rösten.
+- En besökare som uttrycker ilska mot en annan person.
+- En besökare som hotar eller försöker skada någon.
 
-Du behöver inte hålla ihop dig här. Du får komma med din oroliga själ och kropp.
+Deltagarna ska resonera om varför dessa situationer inte får behandlas som identiska.
+
+Övningen ska inte kräva att deltagarna spelar upp hot, våld eller traumatiska situationer.
+
+Fördjupad träning i riskbedömning, konflikthantering och akuta situationer hör till senare delar av utbildningen.
+
+## 9. Kunskapskontroll och reflektion
+
+Efter lektionen ska deltagaren kunna förklara:
+
+- Varför återhämtning inte är ett villkor för tillhörighet.
+- Varför starka känslor inte automatiskt är ett säkerhetsproblem.
+- Skillnaden mellan en människas känslor och hennes handlingar.
+- Hur autonomi kan förenas med ansvar.
+- Varför Refugiums miljöer är erbjudanden och inte obligatoriska behandlingar.
+- Varför vittnet måste känna till gränserna för sin egen kompetens.
+- Varför en verksamhet kan behöva sätta gränser utan att förneka människans värde.
+
+Deltagaren ska även kunna visa, genom samtal eller en enkel praktisk övning, hur närvaro kan erbjudas utan att bli påtvingad.
+
+Kunskapskontrollen ska bedöma förståelse och tillämpning, inte personlighet eller social framtoning.
+
+### Lektionens centrala budskap
+
+**Du behöver inte hålla ihop dig här. Du får komma med din oroliga själ och kropp.**
+
+Du behöver inte bli bättre för att vara välkommen.
+
+Och när du behöver mer hjälp än Refugium kan ge ska du fortfarande mötas som en människa med samma värde.
 
 ---
 
-Lektion 2 – Vittnets uppdrag: närvaro utan anspråk
+# Lektion 2 – Vittnets uppdrag: närvaro utan anspråk
 
-Status: Pågående arbetsutkast. Grundprinciper utvecklade, fullständig lektion återstår.
+**Status: Reviderat arbetsutkast för fortsatt granskning.**
 
-1. Det första mötet – att bli sedd
+**Omfattning:** Alla vittnen i Refugium Anima.
 
-Varje besökare ska bli personligt välkomnad av en människa.
+**Grund:** LIV → BASLINJEN → MÄNSKLIG SUVERÄNITET
 
-Det är en grundläggande princip för Refugium Anima.
+## 1\. Lektionens syfte
 
-Att bli sedd och bekräftad är inte bara artighet. Det är en del av människans värdighet och en förutsättning för en välkomnande miljö.
+Den här lektionen ska ge vittnet förståelse för sitt grundläggande uppdrag: att möta en annan människa med närvaro, respekt och omsorg, utan att göra anspråk på hennes tid, berättelse, vilja eller känslor.
 
-Vittnet ska:
+Vittnet ska lära sig att:
 
-- hälsa på den som kommer,
-- presentera sig,
-- visa att besökarens ankomst har uppmärksammats,
-- erbjuda en plats att sitta,
-- erbjuda något att dricka,
-- informera om praktiska saker när det behövs.
+- Välkomna människor utan att kräva kontakt.
+- Erbjuda gemenskap utan att förutsätta deltagande.
+- Lyssna utan att ta över.
+- Respektera tystnad, avstånd och självbestämmande.
+- Skilja mellan personlig vänlighet och ansvar i vittnesuppdraget.
+- Lämna över ansvar utan att lämna ut privata berättelser.
+- Uppmärksamma sina egna begränsningar och be om avlösning.
+- Sätta gränser utan att förödmjuka eller överge.
 
-Exempel:
+Alla vittnen ska ha samma grundläggande kompetens, men behöver inte uttrycka den genom samma personlighet eller sociala stil.
 
-"Hej och välkommen! Jag heter Anna. Vill du slå dig ner här? Vi har kaffe, te och vatten om du vill ha något."
+## 2\. Vad innebär det att vara vittne?
 
-Besökaren behöver inte svara, prata eller fortsätta kontakten.
+Att vara vittne är att vara närvarande med en annan människa utan att göra anspråk på att äga, styra eller definiera den människans upplevelse.
 
-Grundprincip:
+Vittnet behöver inte lösa besökarens problem, förklara hennes känslor eller visa vägen till ett bättre mående.
 
-Ingen människa ska behöva göra sig synlig genom sitt lidande för att bli sedd av oss.
+Vittnets uppgift är att möta människan där hon befinner sig.
 
-2. Värdskap som trygghetsskapande arbete
+Det kan innebära att lyssna, samtala, sitta tyst tillsammans, skratta, visa omtanke, erbjuda praktisk hjälp eller helt enkelt dela ett rum med någon.
 
-Trygghet skapas inte enbart genom regler och rutiner.
+Det finns inget krav på att besökaren ska förändras, lugna sig, öppna sig eller må bättre under mötet.
 
-Den skapas också genom hur människor möter varandra i vardagen.
+Vittnandet handlar inte om att åstadkomma ett bestämt resultat hos människan.
 
-Vittnena ska förstå betydelsen av att:
+Men närvaro innebär heller inte passivitet inför konkret fara.
 
-- uppmärksamma nya besökare,
-- ta initiativ till vänlig kontakt,
-- erbjuda gemenskap utan krav,
-- minska social osäkerhet,
-- göra det lätt att be om hjälp.
+Vittnet behöver kunna skilja mellan en människa som uttrycker svåra känslor och en situation där någon riskerar att skadas eller behöver hjälp som Refugium inte kan erbjuda.
 
-Vänlighet kan förebygga utanförskap, missförstånd och konflikter. Den är en del av trygghetsarbetet, även om den inte kan garantera att konflikter eller akuta situationer aldrig uppstår.
+**Grundprincip:**
 
-3. Erfarenhetsexempel – Truckstop
+Vi möter människan utan att försöka ta över hennes liv.
 
-En erfarenhet från 14 års arbete på Truckstop:
+## 3\. Alla vittnen är både värdar och vittnen
 
-Personalen var noga med att uppmärksamma ensamma besökare. De gick fram och hälsade och berättade att besökarna gärna fick komma och umgås med personalen i baren om de hade tröttnat på att sitta ensamma med telefonen.
+I Refugium Anima är värdskap och vittnande två delar av samma gemensamma ansvar.
 
-Detta diskuterades även på ett styrelsemöte. Gruppen var överens om att det var ett bra sätt att hjälpa människor att känna sig trygga i en ny värld.
+Det finns ingen särskild grupp som enbart ansvarar för välkomnandet medan andra vittnen sköter det personliga mötet.
 
-Under de 14 åren förekom ett enda bråk.
+### Värdskapet
 
-Erfarenheten ska användas som underlag för reflektion, inte som bevis för att vänlighet ensam förklarar resultatet.
+Värdskapet handlar om att skapa en välkomnande, begriplig och hemtam miljö.
 
-Lärdom:
+Det innebär exempelvis att:
 
-Gemenskap uppstår inte alltid av sig själv. Ibland behöver någon öppna dörren och bjuda in.
+- Hälsa på människor som kommer.
+- Presentera sig med sitt namn.
+- Visa var kaffe, te och vatten finns.
+- Erbjuda en sittplats.
+- Erbjuda att visa runt.
+- Förklara hur besökaren kan få hjälp.
+- Göra det möjligt att utforska platsen självständigt.
 
-Vi erbjuder kontakt, men låter alltid den andra människan bestämma om hon vill ta emot den.
+Värdskapet är inte en receptionstjänst.
 
-4. Vittnenas inbördes gemenskap
+Det är en del av den mänskliga gemenskapen.
 
-Vittnenas sätt att behandla varandra påverkar hela Refugiums atmosfär.
+### Vittnandet
 
-Det räcker inte att vara vänlig mot besökarna om man samtidigt behandlar sina kollegor illa.
+Vittnandet handlar om det personliga mötet.
 
-Vittnena behöver kunna:
+Ett samtal kan uppstå spontant. Någon kanske söker upp ett vittne. Någon annan kanske uppskattar att ett vittne erbjuder sällskap.
 
-- skratta tillsammans,
-- visa omtanke,
-- vara personliga,
-- hjälpa varandra,
-- vara oense utan att förnedra varandra,
-- be om ursäkt och reparera relationer.
+Ingen besökare ska automatiskt tilldelas en särskild person.
 
-Vittnena behöver inte vara bästa vänner eller tycka om alla. Men respekt och ansvar ska finnas.
+Besökaren får själv söka kontakt, välja sällskap, byta person eller avstå helt.
 
-Grundprincip:
+**Vi erbjuder närvaro. Vi tilldelar inte människor relationer.**
 
-Vi skapar inte en hemtam miljö genom att försöka få besökaren att känna sig hemma. Vi skapar den genom att själva vara hemma i den gemenskap vi delar.
+## 4\. Det första mötet – att bli sedd
 
-5. Besökaren behöver inte bli social
+Varje besökare ska uppmärksammas och erbjudas ett personligt välkomnande.
 
-En människa i kris behöver inte få uppgiften att lära känna andra besökare, delta i aktiviteter eller bygga relationer.
+Ingen ska behöva göra sig synlig genom sitt lidande för att bli sedd.
 
-Det kan komma naturligt över tid när människor återkommer och börjar känna igen varandra.
+Ett välkomnande kan vara enkelt:
 
-Men det får aldrig bli ett krav.
+"Hej och välkommen\! Jag heter Sara. Här finns kaffe, te och vatten. Du får gärna slå dig ner eller titta runt. Jag finns här om du vill ha hjälp med något."
 
-Besökaren ska kunna vara ensam i gemenskapens närhet.
+Det är ett erbjudande, inte en förväntan.
 
-6. Vittnet är också människa
+Besökaren behöver inte svara, berätta varför hon har kommit eller visa uppskattning.
 
-Vittnet är inte en övermänniska.
+En person som inte vill bli tilltalad mer ska få sitt önskemål respekterat.
 
-Det har samma rätt till Baslinjen, vila, omsorg och tillflykt som alla andra.
+### Välkomnandet är gemensamt, men får inte falla mellan stolarna
 
-Vittnet får:
+Alla tillgängliga vittnen delar ansvaret för att nya besökare blir välkomnade.
 
-- vara ledset,
-- vara trött,
-- göra misstag,
-- behöva hjälp,
-- själv komma till Refugium som besökare,
-- bryta ihop och bli omhändertaget.
+Det betyder inte att alla ska gå fram samtidigt.
 
-Vittnet ska kunna säga:
+Men vittnena behöver vara uppmärksamma på om någon ännu inte har blivit mottagen.
+
+Om flera vittnen är upptagna måste det finnas ett fungerande sätt att säkerställa att nya besökare inte förbises.
+
+Den praktiska ansvarsfördelningen behöver ingå i Refugiums bemanningsrutiner.
+
+Även en människa som har besökt Refugium många gånger ska bli hälsad på.
+
+Vana får inte göra någon osynlig.
+
+## 5\. Gemenskap utan krav på socialitet
+
+En människa som sitter ensam behöver inte känna sig ensam.
+
+Någon kan vilja vara för sig själv. Någon annan kanske längtar efter sällskap men har svårt att ta initiativ.
+
+Vittnet ska inte förutsätta vilket som gäller.
+
+Det går att erbjuda kontakt utan att tränga sig på.
+
+Exempelvis:
+
+"Du får gärna sitta här med oss om du vill."
+
+Eller:
+
+"Jag finns här om du skulle vilja ha sällskap senare."
+
+Besökaren får tacka nej utan att behöva förklara varför.
+
+Vittnet ska inte upprepa erbjudandet så många gånger att det blir en påtryckning.
+
+En besökare ska kunna vara ensam i gemenskapens närhet.
+
+Det är också en form av tillhörighet.
+
+### Erfarenhet från Truckstop
+
+Under fjorton års arbete på Truckstop utvecklades ett medvetet sätt att uppmärksamma ensamma besökare.
+
+Personalen kunde gå fram, hälsa och berätta att besökaren gärna fick komma och umgås med dem i baren.
+
+Arbetssättet diskuterades även i styrelsen och uppfattades som ett gott sätt att skapa trygghet och gemenskap.
+
+Under denna fjortonårsperiod förekom, enligt erfarenhetsberättelsen, ett enda bråk.
+
+Det är en personlig erfarenhet, inte ett vetenskapligt belägg för att välkomnandet ensamt orsakade den låga konfliktnivån.
+
+Erfarenheten kan däremot användas för att undersöka vad ett aktivt och frivilligt välkomnande kan betyda.
+
+**Lärdom:**
+
+Gemenskap uppstår inte alltid av sig själv.
+
+Ibland behöver någon öppna dörren och bjuda in.
+
+Men den andra människan bestämmer om hon vill komma.
+
+## 6\. Kommunikation på människans villkor
+
+Alla människor kommunicerar inte genom tal.
+
+En besökare kan använda skrift, teckenspråk, bilder, symboler, gester, kommunikationshjälpmedel eller andra individuella uttryck.
+
+Vittnet ska inte förutsätta att en utebliven muntlig hälsning betyder att besökaren inte vill ha kontakt.
+
+Det ska finnas grundläggande kommunikationsmaterial tillgängligt, bland annat:
+
+- Ja\- och nej\-kort.
+- Bildkort för vardagliga behov.
+- Bokstavstavlor.
+- Papper och pennor.
+- Kort för att uttrycka önskemål om sällskap, ensamhet, hjälp eller paus.
+
+Materialet ska vara tillgängligt utan att besökaren behöver be om lov.
+
+Vittnet ska inte tvinga på någon ett kommunikationssätt.
+
+Om kommunikationen inte fungerar är det bättre att erkänna att man inte förstår än att låtsas förstå.
+
+Vittnet behöver kunna ge tid, pröva ett annat sätt och respektera att besökaren kanske inte vill fortsätta.
+
+Kommunikation handlar inte bara om att få fram information.
+
+Den handlar också om rätten att avstå från att lämna information.
+
+## 7\. När ett möte uppstår
+
+Ett möte kan vara fem minuter eller flera timmar.
+
+Det kan vara ett djupt samtal, ett vardagligt samtal eller gemensam tystnad.
+
+Vittnet ska inte försöka pressa in varje möte i en förutbestämd samtalsmodell.
+
+Samtidigt har även vittnet behov av vila, mat, återhämtning och avlösning.
+
+Därför behöver vi skilja mellan två saker:
+
+**Mötet ska inte styras av ett krav på känslomässigt resultat.**
+
+**Verksamhetens ansvar och bemanning måste däremot vara organiserade.**
+
+Ett vittne kan alltså behöva avsluta eller lämna över ett möte även om besökaren gärna hade fortsatt.
+
+Det får göras varsamt och ärligt.
+
+Vittnet ska inte lova obegränsad tillgänglighet eller stanna kvar av rädsla för att göra besökaren besviken.
+
+Vi schemalägger förutsättningarna för närvaro, inte människans känslor eller behov.
+
+## 8\. Överlämning mellan vittnen
+
+Överlämning är en naturlig del av uppdraget.
+
+Om ett vittne behöver ta paus, äta eller avsluta sitt pass ska det kunna ske utan dramatik.
+
+Exempelvis:
+
+"Mahmoud, jag behöver gå och äta nu. Sara finns här om du vill fortsätta ha sällskap. Vill du att jag ska fråga henne?"
+
+Besökaren kan tacka ja eller nej.
+
+Ingen ska behöva acceptera ett nytt vittne.
+
+### Vi lämnar över närvaro, inte privata berättelser
+
+En människas berättelse tillhör henne själv.
+
+Vittnen ska inte föra vidare privata uppgifter bara för att de har fått ta del av dem under ett samtal.
+
+Vid en vanlig överlämning kan det räcka att förmedla att besökaren önskar sällskap eller vill sitta ostört.
+
+Om besökaren vill att nästa vittne ska känna till något personligt ska hon så långt möjligt själv få bestämma vad som berättas.
+
+Vittnen ska inte återge känsliga uppgifter inför andra besökare.
+
+I situationer där en konkret säkerhetsrisk behöver hanteras kan nödvändig information behöva lämnas vidare även utan samtycke. Sådana situationer måste omfattas av tydliga och rättsligt granskade rutiner.
+
+**Besökaren ska inte behöva återberätta sin historia för att ha rätt till fortsatt närvaro.**
+
+Det betyder däremot inte att vittnen får sprida berättelsen för att besökaren ska slippa upprepa den.
+
+## 9\. Vittnet är också människa
+
+Ett vittne är inte en övermänniska.
+
+Vittnen kan vara ledsna, trötta, arga, rädda eller själva befinna sig i en svår livssituation.
+
+De har samma människovärde och samma rätt till Baslinjen som alla andra.
+
+Ett vittne ska kunna säga:
 
 "Jag orkar inte vara vittne just nu."
 
-Det ska finnas organisatoriska förutsättningar för att lämna över ansvaret.
+Det ska inte krävas att personen först bevisar hur dåligt hon mår.
 
-Om Refugium bara fungerar när vittnena offrar sig själva har vi byggt fel.
+Samtidigt behöver ett aktivt vittne kunna utföra uppdraget på ett säkert och ansvarsfullt sätt.
 
-Grundprincip:
+Att för tillfället sakna tillräcklig ork eller förmåga är inte ett moraliskt misslyckande.
 
-Omsorgen får inte bygga på att några människor förnekas rätten att själva behöva omsorg.
+### Att lämna vittnesrollen
 
-7. Personlighet och mänsklighet
+När ett vittne inte längre kan eller vill fortsätta sitt pass behöver ansvaret tas över på ett fungerande sätt.
 
-Vittnen behöver inte vara stela, kliniska eller överdrivet professionella i sitt mänskliga bemötande.
+Det ska finnas organisatoriska förutsättningar för detta.
 
-De får vara:
+Ett vittne som själv behöver omsorg ska kunna komma till Refugium som besökare.
 
-- pratglada eller tystlåtna,
-- skämtsamma,
-- spontana,
-- varma,
-- olika varandra.
+Personen ska då inte automatiskt förväntas hjälpa till, besvara frågor eller ingripa i verksamhetens vardagliga arbete.
 
-De får dela med sig av sig själva, så länge de inte gör besökaren ansvarig för vittnets egna känslor eller behov.
+Tidigare ansvar ska inte göra människan mindre berättigad till vila och omsorg.
 
-Vittnet behöver kunna skilja mellan mänsklig kontakt och att ta över mötet.
+**Om Refugium bara fungerar när vittnen offrar sig själva, är verksamheten fel organiserad.**
 
-8. Övningar som ska utvecklas
+## 10\. Gemenskapen mellan vittnen
 
-- Att välkomna en ny besökare.
-- Att erbjuda gemenskap utan att kräva deltagande.
-- Att möta någon som inte svarar på hälsningen.
-- Att vara vänlig utan att tränga sig på.
-- Att samarbeta med ett vittne man inte känner sig särskilt nära.
-- Att säga att man behöver avlösning.
-- Att reparera en relation efter en konflikt.
+Vittnen ska kunna vara sig själva tillsammans.
 
-9. Fortsatt utveckling
+De får skratta, skämta, prata om vardagliga saker, visa omtanke och utveckla vänskap.
 
-Följande frågor behöver utvecklas i den fullständiga lektionen:
+Det är inte meningen att Refugium ska präglas av en konstlad, steril eller överdrivet "professionell" stämning.
 
-- Hur fördelas ansvaret för välkomnandet?
-- Hur ser ett gott värdskap ut när besökaren har svårt att kommunicera?
-- Hur hanterar vittnen interna konflikter utan att besökare dras in?
-- Hur kan vittnen använda Refugium som besökare utan att deras tidigare uppdrag påverkar deras rätt till omsorg?
-- Hur skiljer vi på personlig vänlighet, professionellt ansvar och gränsöverskridande beteende?
+Människor behöver inte spela en roll för att skapa en hemtam miljö.
+
+Samtidigt behöver gemenskapen vara öppen för olikheter.
+
+Alla vittnen behöver inte vara nära vänner.
+
+Ingen ska behöva vara utåtriktad, skämtsam eller social på ett visst sätt för att höra till.
+
+### När vittnen blir oense
+
+Meningsskiljaktigheter ska kunna uppstå utan att människor förnedrar eller hotar varandra.
+
+Vittnen ska inte göra besökare till åskådare, medlare eller förtrogna i interna konflikter.
+
+Vanliga samarbetssvårigheter ska hanteras i lämpliga interna sammanhang.
+
+Allvarliga problem som trakasserier, hot, diskriminering eller övergrepp får däremot inte behandlas som vanliga personliga meningsskiljaktigheter.
+
+De behöver kunna rapporteras och hanteras genom tydliga, rättssäkra rutiner.
+
+Att reparera en relation kan vara värdefullt.
+
+Men ingen ska tvingas till försoning eller fortsatt personlig närhet.
+
+## 11\. Personlighet och mänskliga gränser
+
+Vittnen får vara:
+
+- Pratglada eller tystlåtna.
+- Humoristiska eller allvarliga.
+- Spontana eller eftertänksamma.
+- Personliga och varma.
+- Olika varandra.
+
+Men personligheten får inte användas som ursäkt för att överskrida någon annans gränser.
+
+Humor behöver vara lyhörd.
+
+Närhet måste vara frivillig.
+
+Personliga berättelser ska inte göra besökaren ansvarig för vittnets känslor.
+
+Ett vittne får dela något ur sitt eget liv, men behöver vara uppmärksamt på varför det görs och om besökaren faktiskt vill ta del av det.
+
+Det är skillnad mellan att vara personlig och att göra mötet till sitt eget.
+
+## 12\. Förtroende utan ägande
+
+Det är naturligt att en besökare kan känna särskilt förtroende för ett visst vittne.
+
+Det är inte något som automatiskt behöver motarbetas.
+
+Samtidigt ska ingen besökare behöva vara beroende av en enskild persons närvaro för att känna sig välkommen.
+
+Vittnen ska inte konkurrera om besökares förtroende eller uppfatta en relation som sin personliga tillhörighet.
+
+Om en besökare föredrar ett annat vittne ska det respekteras.
+
+Om ett uppskattat vittne inte är tillgängligt ska besökaren få ett ärligt besked.
+
+Ingen ska lova kontakt som inte kan hållas.
+
+**Ingen äger relationen till en besökare.**
+
+## 13\. Gränser utan övergivande
+
+Vittnen ska kunna sätta gränser.
+
+Närvaro innebär inte att behöva acceptera hot, våld, trakasserier eller handlingar som utsätter andra för fara.
+
+Samtidigt ska starka känslor inte automatiskt behandlas som farliga handlingar.
+
+Vittnet behöver kunna skilja mellan:
+
+- Att någon är arg.
+- Att någon uttrycker ilska.
+- Att någon kränker eller hotar en annan människa.
+- Att någon innebär en konkret risk för skada.
+
+Situationerna kräver olika bemötanden.
+
+Gränser ska vara begripliga, respektfulla och proportionerliga i förhållande till situationen.
+
+Vittnet ska inte använda gränssättning för att bestraffa, förödmjuka eller demonstrera makt.
+
+Vid allvarlig fara behöver vittnet följa verksamhetens säkerhetsrutiner och tillkalla nödvändig hjälp.
+
+**Gränssättning avslutar inte omsorgen.**
+
+Men omsorg innebär inte att alla situationer måste kunna hanteras inom Refugium.
+
+## 14\. Praktiska övningar
+
+### Övning A – Den nyanlända
+
+En person kommer in, hälsar inte och sätter sig ensam vid ett bord.
+
+Deltagarna övar på att erbjuda ett välkomnande utan att kräva ett svar.
+
+Diskutera:
+
+- Vad vet vi faktiskt om personen?
+- Vad riskerar vi att anta?
+- Hur respekterar vi ett uteblivet svar?
+
+### Övning B – Att erbjuda gemenskap
+
+En besökare sitter ensam och tittar på de andra.
+
+Deltagarna tränar på att erbjuda sällskap på olika sätt.
+
+Diskutera hur ett erbjudande kan kännas välkomnande respektive påträngande.
+
+### Övning C – Kommunikation utan tal
+
+En besökare använder inte tal i mötet.
+
+Deltagarna tränar på att erbjuda olika kommunikationsmöjligheter utan att förutsätta vilken som fungerar.
+
+Övningen ska inte gå ut på att imitera en funktionsnedsättning.
+
+### Övning D – Överlämningen
+
+Ett vittne har suttit länge med en besökare och behöver gå och äta.
+
+Deltagarna tränar på att:
+
+- Förklara behovet av paus.
+- Erbjuda fortsatt sällskap.
+- Respektera ett nej.
+- Skydda besökarens privata information.
+
+### Övning E – Vittnet behöver vila
+
+Ett vittne känner att den egna orken inte räcker.
+
+Gruppen diskuterar hur ansvaret kan lämnas över utan skuldbeläggning och utan att besökarnas trygghet försummas.
+
+### Övning F – Den återkommande besökaren
+
+En besökare söker alltid samma vittne och blir besviken när personen inte finns där.
+
+Diskutera hur förtroendet kan respekteras utan att orealistiska löften ges.
+
+### Övning G – Intern konflikt
+
+Två vittnen blir oense i ett gemensamt rum.
+
+Deltagarna diskuterar hur situationen kan hanteras utan att besökare dras in.
+
+Skilj mellan vanliga meningsskiljaktigheter och allvarliga kränkningar.
+
+### Övning H – Att reparera utan att kräva försoning
+
+Ett vittne har uttryckt sig klumpigt och gjort en annan person ledsen.
+
+Deltagarna övar på att erkänna ett misstag, be om ursäkt och lyssna på den andra personens reaktion.
+
+Den som blivit sårad ska inte behöva acceptera ursäkten.
+
+Ingen behöver använda egna traumatiska eller privata erfarenheter i övningarna.
+
+## 15\. Kunskapskontroll och reflektion
+
+Efter lektionen ska deltagaren kunna förklara:
+
+1. Vad det innebär att erbjuda närvaro utan anspråk.
+2. Varför alla vittnen har ansvar för välkomnandet.
+3. Skillnaden mellan ensamhet och självvald avskildhet.
+4. Hur gemenskap kan erbjudas utan krav.
+5. Hur kommunikation kan ske på olika sätt.
+6. Hur en överlämning kan göras utan att privata uppgifter sprids.
+7. Varför vittnen behöver möjlighet till avlösning och egen omsorg.
+8. Skillnaden mellan personlig vänlighet och gränsöverskridande beteende.
+9. Hur förtroende kan respekteras utan att skapa personligt ägande eller orealistiska förväntningar.
+10. Varför gränssättning inte behöver innebära att omsorgen upphör.
+
+Deltagaren ska också kunna visa genom praktiska övningar hur man:
+
+- Välkomnar en människa.
+- Respekterar ett nej.
+- Erbjuder närvaro utan påtryckning.
+- Lämnar över ett möte.
+- Ber om avlösning.
+- Sätter en enkel och respektfull gräns.
+
+Bedömningen ska utgå från deltagarens förståelse och praktiska förmåga, inte från personlighet eller social framtoning.
+
+Deltagaren ska kunna få återkoppling, träna vidare och visa sin kompetens på nytt.
+
+## 16\. Frågor för fortsatt utveckling
+
+Följande frågor behöver samordnas med utbildningens övriga delar:
+
+1. Hur säkerställs att varje ny besökare blir uppmärksammad även när alla vittnen är upptagna?
+2. Hur organiseras avlösning utan att vare sig besökare eller vittnen lämnas i en osäker situation?
+3. Hur hanteras nödvändig informationsöverföring vid säkerhetsrisker?
+4. Hur kan ett vittne växla mellan rollen som aktivt vittne och rollen som besökare?
+5. Hur hanteras interna konflikter genom verksamhetens gemensamma ansvarsfördelning?
+6. Hur följs vittnenas praktiska kompetens upp över tid?
+
+De konkreta rutinerna ska utvecklas i samverkan med Refugiums övriga organisatoriska och säkerhetsmässiga dokument.
+
+De ska inte presenteras som färdiga innan de är prövade.
+
+---
+
+## Avslutning – Närvaro utan anspråk
+
+Att vara vittne är inte att vara starkare än andra människor.
+
+Det är inte att alltid veta vad man ska säga, alltid orka lyssna eller alltid kunna hjälpa.
+
+Det är att vara en människa bland andra människor och ta ansvar för den närvaro man erbjuder.
+
+Ibland är det ett långt samtal.
+
+Ibland är det en kopp kaffe.
+
+Ibland är det gemensam tystnad.
+
+Ibland är det att säga att man själv behöver gå och vila och låta någon annan ta vid.
+
+Vi bygger inte Refugium genom att skapa perfekta vittnen.
+
+Vi bygger Refugium genom att skapa en gemenskap där människor får vara mänskliga, där omsorg delas och där ingen behöver bära allt ensam.
+
+**Vi ser människan. Vi välkomnar henne. Vi erbjuder vår närvaro utan att göra anspråk på hennes tid, berättelse, vilja eller känslor.**
+
+Vi är inte här för att göra anspråk på någon annans liv.
+
+Vi är här för att dela en stund av det.
+
+
 
 Lektionens preliminära huvudbudskap:
 
@@ -537,379 +1143,6 @@ Vittnet är en människa bland människor. Vittnet har kunskaper och ansvar, men
 
 REFUGIUM ANIMA
 
-Vittnesträning – Lektion 2
-
-Vittnets uppdrag: närvaro utan anspråk
-
-Status: Arbetsmaterial
-Omfattning: Alla vittnen i Refugium Anima
-Grund: LIV → BASLINJEN → MÄNSKLIG SUVERÄNITET
-
----
-
-1. Vad innebär det att vara vittne?
-
-Att vara vittne är att vara närvarande med en annan människa utan att göra anspråk på att äga, styra eller definiera den människans upplevelse.
-
-Vittnet behöver inte lösa besökarens problem, förklara personens känslor eller visa vägen till ett bättre mående.
-
-Vittnets uppgift är att möta människan där hon befinner sig.
-
-Det kan innebära att lyssna, samtala, sitta tyst tillsammans, visa omtanke, erbjuda praktisk hjälp eller helt enkelt dela ett rum med någon.
-
-Ibland behövs ett samtal. Ibland behövs en kopp kaffe. Ibland behövs bara en annan människa i närheten.
-
-Det finns inget krav på att besökaren ska förändras, lugna sig, öppna sig eller må bättre under mötet.
-
-Vittnandet handlar inte om att åstadkomma något med människan. Det handlar om att finnas där tillsammans med henne.
-
-2. Alla är både vittnen och värdar
-
-I Refugium Anima är värdskap och vittnande två sidor av samma gemensamma ansvar.
-
-Alla vittnen är både värdar och vittnen. Det finns ingen särskild grupp som ska sköta välkomnandet medan andra ansvarar för det personliga mötet.
-
-Värdskapet
-
-Värdskapet handlar om att skapa en välkomnande och hemtam miljö.
-
-Det innebär bland annat att:
-
-- Hälsa på människor som kommer in.
-- Presentera sig med sitt namn.
-- Visa var kaffe, te, tekokare, glas och muggar finns.
-- Visa var vattenkranen finns.
-- Erbjuda en plats att sitta på.
-- Erbjuda att visa runt.
-- Vara tillgänglig om någon behöver hjälp.
-
-Värdskapet är inte en receptionstjänst. Det är en gemensam mänsklig handling.
-
-Vittnandet
-
-Vittnandet handlar om det personliga mötet.
-
-Det kan utvecklas spontant när en besökare vänder sig till ett vittne, när ett samtal uppstår eller när någon uttrycker behov av sällskap.
-
-Det ska inte finnas något krav på att varje besökare tilldelas ett särskilt vittne.
-
-En besökare får själv söka kontakt, välja sällskap, byta person eller avstå från kontakt helt.
-
-3. Välkomnandet är allas ansvar
-
-Alla vittnen som är tillgängliga i foajén eller det rum där besökaren kommer in delar ansvaret för att hälsa välkommen.
-
-Det behöver inte innebära att alla går fram samtidigt. Det ska få uppstå naturligt vem som tar det första steget.
-
-Den som hälsar presenterar sig med sitt namn och visar gärna var de gemensamma sakerna finns.
-
-Ett välkomnande kan exempelvis låta så här:
-
-”Hej! Jag heter Sara. Här finns kaffe och te, och tekokaren står där borta. Glas och muggar finns här, och vattenkranen är där. Jag finns här om du vill prata lite, eller om du vill att jag ska visa dig runt. Du får gärna sitta här vid bordet med mig om du vill, men du får också ta en titt omkring själv. Säg bara till om jag kan hjälpa dig med något.”
-
-Det är ett erbjudande, inte en förväntan.
-
-Besökaren behöver inte svara, förklara varför den har kommit eller visa att den uppskattar välkomnandet.
-
-En människa som kommer tillbaka efter många besök ska fortfarande bli sedd och hälsad på. Vana får aldrig göra någon osynlig.
-
-Ensamhet och självvald avskildhet
-
-Vi ska inte automatiskt tolka en människa som sitter ensam som någon som är ensam i känslomässig mening.
-
-En del människor uppskattar att vara för sig själva. Andra vill gärna ha sällskap men har svårt att ta initiativ.
-
-Vittnet kan erbjuda kontakt utan att tränga sig på.
-
-Det är skillnad mellan att visa att man finns och att kräva att någon tar emot ens närvaro.
-
-4. Kommunikation på olika sätt
-
-Alla människor kommunicerar inte genom tal.
-
-En besökare kan ha svårt att uttrycka sig muntligt, kan vara utmattad, ha en funktionsnedsättning eller helt enkelt inte vilja prata.
-
-Därför ska Refugium ha laminerade bildkort som kan användas som stöd.
-
-Bildkorten kan exempelvis innehålla:
-
-- Ensam
-- Sällskap
-- Kaffe
-- Te
-- Vattenglas
-- Visa mig runt
-- Jag behöver hjälp
-- Tystnadsrummet
-- Vattenrummet
-- Slagrummet
-- Sensoriska trädgården
-
-Korten ska vara tydliga och lätta att förstå, med både symboler och läsbar text.
-
-De ska erbjudas när de kan vara till hjälp, aldrig tvingas på någon.
-
-Det är också viktigt att komma ihåg att en människa kan kommunicera genom blickar, gester, kroppsrörelser, hjälpmedel, skrift eller andra individuella uttryck.
-
-Vittnet behöver inte förstå allt direkt. Det är tillåtet att vara osäker och varsamt försöka hitta ett fungerande sätt att kommunicera tillsammans.
-
-5. När ett möte uppstår
-
-Ett möte mellan ett vittne och en besökare kan se ut på många olika sätt.
-
-Det kan vara fem minuter eller fem timmar.
-
-Det kan vara ett djupt samtal, ett vardagligt samtal om vädret eller en lång stund av gemensam tystnad.
-
-Det finns ingen förutbestämd tidsram för hur länge ett vittne ska stanna hos en besökare.
-
-Vittnandet följer människans behov, inte klockan.
-
-Samtidigt behöver vittnena ha överenskomna tider då de finns tillgängliga i Refugium. Det är en fråga om att organisera verksamheten så att tillräckligt många människor finns på plats.
-
-Vi schemalägger förutsättningarna för närvaro, inte själva närvaron.
-
-Ett vittne ska kunna vara engagerat i ett möte utan att behöva tänka på att det finns en bestämd tidsgräns. Men vittnet ska också kunna ta paus, äta, vila eller avsluta sitt pass.
-
-Det ska finnas andra vittnen som kan hjälpa till när behov uppstår.
-
-6. Överlämning mellan vittnen
-
-Överlämning är en naturlig del av vittnandet.
-
-Ett vittne behöver inte stanna längre än vad den egna orken tillåter. Om ett annat vittne tar vid ska det kunna ske enkelt och odramatiskt.
-
-Det behöver inte vara en formell procedur.
-
-Exempelvis:
-
-”Mahmoud, det här är Sara. Jag behöver gå och ta en paus nu. Är det okej om Sara sitter med dig en stund?”
-
-Eller:
-
-”Det här är Mahmoud. Vi har suttit tillsammans en stund. Han vill gärna ha sällskap. Jag går och äter nu.”
-
-Överlämningen ska ske med besökarens medverkan och respekt för personens integritet.
-
-Besökaren ska inte behöva börja om från början, återberätta sin historia eller förklara sina känslor för varje nytt vittne.
-
-Det ska också vara helt accepterat att tacka nej till fortsatt sällskap.
-
-”Tack, men jag vill hellre vara ensam nu.”
-
-Det är ett fullständigt godtagbart svar.
-
-Vi lämnar över närvaro, inte människors privata berättelser
-
-En besökares personliga berättelse tillhör besökaren.
-
-Vittnen ska inte sprida privata uppgifter, diagnoser, känslor eller livshändelser mellan sig utan personens medgivande.
-
-Vid överlämning förmedlas endast den information som behövs för att skapa en varsam kontinuitet i närvaron, och så långt möjligt med besökarens vetskap och samtycke.
-
-Det kan räcka att säga att någon önskar sällskap, vill ha lugn eller gärna vill sitta kvar på samma plats.
-
-Besökaren ska aldrig behöva känna sig utlämnad, beskriven eller diskuterad bakom sin rygg.
-
-Om en konkret och allvarlig säkerhetsrisk uppstår kan information behöva föras vidare för att skydda någon. Då ska det begränsas till vad situationen kräver och hanteras ansvarsfullt.
-
-7. Vittnen är också människor
-
-Ett vittne är inte en övermänniska.
-
-Vittnen kan vara ledsna, arga, trötta, förvirrade, rädda eller själva befinna sig i en svår livssituation.
-
-De har samma människovärde och samma rätt till Baslinjen som alla andra.
-
-Ingen ska behöva dölja sitt eget mående för att få vara vittne.
-
-Ett vittne ska kunna säga:
-
-”Jag orkar inte vara vittne just nu.”
-
-Det ska inte krävas att personen först bevisar hur dåligt den mår.
-
-Vittnen ska också kunna komma till Refugium som besökare och själva få ta emot omsorg.
-
-När ett vittne behöver kliva ur sin aktiva roll ska det finnas möjlighet för någon annan att ta vid.
-
-Att ett vittne själv behöver stöd innebär inte att personen har misslyckats.
-
-Det är viktigt att skilja mellan att vara människa och att för tillfället ha förmåga att bära ett aktivt vittnesuppdrag.
-
-Man behöver inte vara helt opåverkad för att vara ett gott vittne. Men om den egna situationen gör det svårt att vara uppmärksam, respektfull eller pålitlig behöver man kunna lämna över.
-
-Om Refugium bara fungerar när vittnen offrar sig själva är verksamheten fel organiserad.
-
-8. Gemenskapen mellan vittnen
-
-Vittnen behöver kunna vara sig själva tillsammans.
-
-De ska kunna skratta, skämta, prata om vardagliga saker och utveckla vänskap.
-
-Det är inte meningen att Refugium ska präglas av en konstlad, steril eller överdrivet professionell stämning.
-
-En hemtam miljö uppstår inte genom att människor försöker spela en roll. Den uppstår när människor trivs tillsammans och behandlar varandra väl.
-
-Besökaren ska kunna befinna sig nära den gemenskapen utan att behöva delta i den.
-
-Vänlighet mellan vittnen är också en del av trygghetsarbetet.
-
-Det betyder inte att alla alltid kommer att vara överens. Men interna konflikter ska inte göras till besökarnas problem.
-
-Interna konflikter
-
-Vanliga meningsskiljaktigheter, irritationer, missförstånd och skillnader i arbetssätt ska hanteras i lämpliga interna sammanhang, inte inför besökarna.
-
-Vittnen behöver kunna lägga sådant åt sidan när de är aktiva i sin roll.
-
-Hur dessa frågor ska hanteras organisatoriskt behöver utvecklas gemensamt. Cirkelmöten, återkommande vittnesmöten eller andra former för gemensam reflektion kan vara aktuella.
-
-Allvarliga situationer är däremot något annat.
-
-Trakasserier, hot, diskriminering, övergrepp eller konflikter som påverkar besökarnas säkerhet kan inte bara skjutas upp till nästa möte. De behöver hanteras skyndsamt och ansvarsfullt.
-
-Besökarna ska aldrig behöva bli publik, medlare eller förtrogna i vittnenas interna konflikter.
-
-9. Förtroende utan beroende
-
-Det är naturligt att en besökare efter hand kan känna särskilt förtroende för ett visst vittne.
-
-Någon kanske återkommer och helst söker samma person.
-
-Det ska få vara så.
-
-Förtroendefulla relationer är inte något som ska motarbetas eller göras misstänkligt.
-
-Samtidigt ska Refugium inte bygga upp ett beroende där en besökare bara kan känna sig välkommen eller få stöd av en enda person.
-
-Ingen besökare ska behöva känna att den förlorar sin trygghet om ett visst vittne är ledigt, sjukt eller har slutat.
-
-Vittnena behöver därför hjälpa varandra att skapa kontinuitet och gemensamt bära omsorgen.
-
-Ingen äger relationen till en besökare.
-
-10. Gränser utan övergivande
-
-Vittnen ska kunna sätta gränser.
-
-Att vara närvarande innebär inte att behöva acceptera hot, kränkningar, våld eller beteenden som gör andra människor otrygga.
-
-En gräns kan behöva sättas lugnt och tydligt.
-
-Om situationen kräver det kan ett annat vittne behöva hjälpa till, eller så kan ytterligare stöd behöva hämtas.
-
-Men gränssättning ska inte användas som bestraffning eller för att visa makt.
-
-En människa som får en gräns satt för sig har fortfarande rätt till respekt och omsorg.
-
-Gränssättning avslutar inte omsorgen.
-
-Vittnet ansvarar inte för att ensamt lösa varje situation. Att be om hjälp är en del av uppdraget.
-
-11. Vittnets grundhållning
-
-Ett vittne i Refugium Anima ska sträva efter att:
-
-- Möta människor utan att döma deras livssituation.
-- Respektera människors självbestämmande och integritet.
-- Erbjuda närvaro utan att kräva kontakt.
-- Lyssna utan att ta över berättelsen.
-- Inte göra anspråk på att veta vad någon annan behöver.
-- Inte sprida privata uppgifter.
-- Kunna be om hjälp och lämna över.
-- Sätta gränser utan att förödmjuka eller överge.
-- Behandla andra vittnen med samma respekt som besökarna.
-- Komma ihåg att också vittnet har rätt till omsorg.
-
-Vittnet behöver inte vara perfekt.
-
-Det behöver kunna vara mänskligt, ta ansvar och vara villigt att lära sig.
-
----
-
-12. Reflektionsövningar
-
-Dessa situationer kan diskuteras gemensamt under utbildningen. Det finns inte alltid ett enda rätt svar. Syftet är att träna omdöme och förståelse.
-
-Situation A – Den nyanlända
-
-En person kommer in, hälsar inte och sätter sig ensam vid ett bord.
-
-- Hur kan du visa att personen är välkommen utan att tränga dig på?
-- Hur vet du om personen vill vara ensam eller inte vågar ta kontakt?
-
-Situation B – Överlämningen
-
-Du har suttit med Mahmoud länge och behöver gå och äta. Ett annat vittne är tillgängligt.
-
-- Hur frågar du Mahmoud om han vill ha fortsatt sällskap?
-- Vad behöver nästa vittne veta?
-- Vad behöver nästa vittne inte veta?
-
-Situation C – Vittnet som själv behöver stöd
-
-Du kommer till Refugium och känner att du inte orkar vara vittne den dagen.
-
-- Hur kan du kliva ur rollen?
-- Hur kan gemenskapen hjälpa dig utan att du behöver försvara ditt behov av vila?
-
-Situation D – Den återkommande besökaren
-
-En besökare vill alltid sitta med samma vittne och blir besviken när personen inte är där.
-
-- Hur kan vi respektera det förtroende som har vuxit fram?
-- Hur kan vi samtidigt undvika att bygga ett beroende av en enda människa?
-
-Situation E – Intern konflikt
-
-Två vittnen är oense och börjar diskutera konflikten i ett gemensamt rum där besökare sitter.
-
-- Vad behöver hända i stunden?
-- Vilket sammanhang är lämpligt för att hantera konflikten senare?
-- Finns det situationer där man inte kan vänta till nästa möte?
-
----
-
-13. Lektionens viktigaste principer
-
-Välkomnandet är allas ansvar.
-
-Alla vittnen är både värdar och vittnen.
-
-Vittnandet följer människans behov, inte klockan.
-
-Vi schemalägger förutsättningarna för närvaro, inte själva närvaron.
-
-Vi lämnar över närvaro, inte människors privata berättelser.
-
-Ingen ska behöva börja om från början när ett vittne byts ut.
-
-Vittnen får också vara människor som behöver omsorg.
-
-Ingen äger relationen till en besökare.
-
-Gränssättning avslutar inte omsorgen.
-
-Om Refugium kräver självuppoffring av sina vittnen är verksamheten fel organiserad.
-
----
-
-Avslutning
-
-Att vara vittne är inte att vara starkare än andra människor.
-
-Det är inte att alltid veta vad man ska säga, alltid orka lyssna eller alltid kunna hjälpa.
-
-Det är att vara en människa bland andra människor och ta ansvar för den närvaro man erbjuder.
-
-Ibland är det ett långt samtal. Ibland är det en kopp kaffe. Ibland är det att sitta tyst bredvid någon. Ibland är det att säga att man själv behöver gå och vila och låta någon annan ta vid.
-
-Vi bygger inte Refugium genom att skapa perfekta vittnen.
-
-Vi bygger Refugium genom att skapa en gemenskap där människor kan vara mänskliga, där omsorg delas och där ingen behöver bära allt ensam.
-
-Vi är inte här för att göra anspråk på någon annans liv. Vi är här för att dela en stund av det.
 
 
 KAPITEL 3
