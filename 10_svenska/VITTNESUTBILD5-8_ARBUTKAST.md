@@ -46,7 +46,7 @@ Ord påverkar förståelse och beskrivning. Begränsat känsloordförråd försv
 
 Definitionerna är arbetsdefinitioner från vanlig svenska, inte diagnoser eller absoluta beskrivningar. Ord används olika i sammanhang. Hatkänsla är inte hatisk handling; begär är inte agerande.
 
-Ordlistan nedan är ett språkligt stöd, inte ett klassificeringssystem. Vittnet ska inte använda den för att sätta etikett på besökaren. Om besökaren inte känner igen sig i ett ord ska ordet släppas. Kärnorden är få; resten är referensmaterial. Vittnet behöver inte kunna alla ord men det är bra att faktiskt förstå och inse skillnaden. Vittnen ska kunna fråga och lyssna.
+Ordlistan nedan är ett språkligt stöd, inte ett klassificeringssystem. Vittnet ska inte använda den för att sätta etikett på besökaren. Om besökaren inte känner igen sig i ett ord ska ordet släppas. Kärnorden är få; resten är referensmaterial. Vittnet behöver inte kunna alla ord, men det är bra att faktiskt förstå och inse skillnaden. Vittnen ska kunna fråga och lyssna.
 
 Känslor, tillstånd, drifter, inställningar, beteendemönster och personlighetsdrag skiljs åt. Känsla är subjektiv upplevelse; känslotillstånd sammansatt eller utdraget; drift eller begär inre impuls; inställning förhållningssätt; beteendemönster återkommande handling; personlighetsdrag varaktig tendens. Snålhet är till exempel inte automatiskt känsla, utan kan vara mönster eller inställning med bakgrund i bristrädsla, kontrollbehov, tidigare fattigdom, misstro eller vana. Människa diagnostiseras inte från ord eller enskild handling.
 
@@ -124,7 +124,6 @@ Ordlistan används för att erbjuda möjliga ord. Besökaren avvisar, rättar el
 - **Uppgivenhet:** hopp eller kamp upphör efter motgångar; utmattning, inte viljebrist.
 - **Tomhet:** inre frånvaro, innehållslöshet eller saknad känslokontakt; betyder inte likgiltighet.
 - **Ensamhet:** saknad kontakt, närhet eller gemenskap, även bland människor.
-- **Övergivenhet:** ensamhet utan behövt stöd eller närhet, särskilt smärtsam efter tillit.
 
 **Glädje, lättnad och positiva känslor**
 
@@ -159,7 +158,7 @@ Observation är faktiskt sett eller hört. Hypotes är möjlig betydelse. Fråga
 
 Känslor följer ingen logisk ordning. Ilska blir gråt, skratt uppstår i fruktansvärd berättelse, förlustlättnad följs av skam och rädsla samexisterar med längtan efter skrämmande. Ordning och slutsats krävs inte.
 
-**Människan får tid att känna.** Vittnet vet inte när känsla är färdig och skyndar, avbryter eller rättar inte svårnärvarad upplevelse.
+**Människan får tid att känna färdigt.** Vittnet vet inte när känsla är färdig och skyndar, avbryter eller rättar inte svårnärvarad upplevelse.
 
 ## 4. Verktyg som erbjudanden
 
@@ -167,7 +166,7 @@ Verktyg är möjligheter, inte recept för alla. Hjälpsamt i en stund är fel i
 
 ### Välkomnande och grundomsorg
 
-> Hej, jag heter ... Välkommen hit. Vill du sitta en stund?
+> Hej, jag heter Elinor. Välkommen hit. Vill du sitta en stund?
 
 > Fryser du? Vi har en filt om du vill ha.
 
@@ -223,13 +222,9 @@ Humor skapar kontakt och lättnad men är lyhörd. Varmt befriande för en är f
 
 Skämtsamt, grovt eller retfullt tilltal är aldrig standardreplik och kopieras inte från exempel. Det används bara när etablerad ömsesidig jargong tydligt välkomnas av personen och vittnet säkert känner av situationen; vid minsta osäkerhet avstås.
 
+Skratt kan förekomma även när en människa berättar om något smärtsamt eller svårt. Vittnet vet inte automatiskt vad skrattet betyder och frågar inte efter en förklaring om det inte behövs. Det bemöter berättelsen med respekt och låter besökaren själv avgöra om skrattet behöver kommenteras.
+
 Skratt åt hemsk berättelse härmas inte automatiskt. Lugnt bemötande är ”Jag hör dig”, ”Det låter väldigt jobbigt”, ”Vad jobbigt för dig” eller ”Hur känns det för dig att det här har hänt?” **”Jag förstår” sägs inte utan kunskap om upplevelsen.**
-
-Skratt kan förekomma även när en människa berättar om något smärtsamt eller svårt. 
-
-Vittnet vet inte automatiskt vad skrattet betyder och frågar inte efter en förklaring om det inte behövs. 
-
-Det bemöter berättelsen med respekt och låter besökaren själv avgöra om skrattet behöver kommenteras.
 
 ### Annan miljö, trädgård och paus
 
@@ -289,7 +284,7 @@ De är frivilliga erbjudanden, inga universella lösningar, känslokorrigeringar
 
 ### Skratt åt smärtsam berättelse
 
-Skratt vid hemsk berättelse är nervositet, distansskapande. Vittnet skrattar inte automatiskt med och visar ingen avsky. Lugnt ansikte, respektfull blick och enkla bekräftelser räcker:
+Skratt vid hemsk berättelse kan vara nervositet eller ett sätt att skapa distans. Vittnet skrattar inte automatiskt med och visar ingen avsky. Lugnt ansikte, respektfull blick och enkla bekräftelser räcker:
 
 > Jag hör dig.
 
@@ -307,9 +302,9 @@ Lyssnande på upplevelse håller inte med om skuld. Vålds- eller övergreppsut�
 
 Egen utredning bedrivs inte. Vuxen erbjuds praktisk hjälp att kontakta polis eller socialtjänst vid önskemål. Barns vålds- eller övergreppsberättelser följer särskilda skydds- och rapporteringsrutiner i kapitel 12 och rutinbilagan.
 
-Vittnet bestämmer inte åt den vuxna vad hon ska göra med sin berättelse. 
+Vittnet bestämmer inte åt den vuxna vad hon ska göra med sin berättelse.
 
-Vid konkret och omedelbar fara följs däremot Refugiums säkerhetsrutiner. 
+Vid konkret och omedelbar fara följs däremot Refugiums säkerhetsrutiner.
 
 Vittnet lovar inte åtgärder eller sekretess som det saknar mandat att garantera.
 
@@ -490,9 +485,7 @@ Vittnet kan ägna sig åt något stillsamt i närheten: måla i ett eget block, 
 
 Vittnet är tillgängligt, men inte påträngande. Besökaren kan bli nyfiken, titta, fråga, delta eller fortsätta med sitt eget. Kontakten får uppstå naturligt.
 
-Vittnets egen sysselsättning får aldrig innebära att besökaren lämnas utan uppsikt eller ansvar. 
-
-Vittnet är fortfarande ansvarig för säkerhet, tillgänglighet och att uppmärksamma nya besökare.
+Vittnets egen sysselsättning får aldrig innebära att besökaren lämnas utan uppmärksamhet eller att ansvaret för säkerhet, tillgänglighet och att uppmärksamma nya besökare försvinner.
 
 **Ibland är det viktigaste vittnet gör att låta samtalet få dö ut i fred.**
 
@@ -628,7 +621,7 @@ Miljön kan erbjuda kontakt utan att kräva samtal. I den ofärdiga ateljén kan
 
 Sinnesträdgården kan erbjuda vatten, växter, stenar, vindspel, färgat glas och fågelbord, ensam eller tillsammans med ett vittne. Det behöver inte finnas något mål med vistelsen där.
 
-Rummen beskrivs utförligt i kapitlet om Refugiums miljöer. Här är poängen att gemenskap kan uppstå genom att göra, titta, sitta bredvid eller dela en plats, inte bara genom att prata.
+Miljöerna beskrivs i kapitel 1 och tillgängligheten i kapitel 15. Här är poängen att gemenskap kan uppstå genom att göra, titta, sitta bredvid eller dela en plats, inte bara genom att prata.
 
 ## 11. Överlämning
 
@@ -771,9 +764,7 @@ Obekväma känslor måste få erkännas. Ett vittne kan känna motvilja mot en b
 
 Det är inte meningsfullt att förbjuda känslan. Vittnet måste däremot ta ansvar för hur känslan påverkar beteendet.
 
-Vittnet får inte bli demonstrativt kort eller kyligt, visa irritation genom blickar och suckar, undvika besökaren så att hon känner sig ovälkommen eller söka bekräftelse hos kollegor genom blickar och kommentarer.
-
-Om känslan påverkar bemötandet ska vittnet be om hjälp eller lämna över mötet.
+Besökaren får aldrig behöva märka att vittnet personligen ogillar henne. Vittnet får inte bli demonstrativt kort eller kyligt, visa irritation genom blickar och suckar, undvika besökaren så att hon känner sig ovälkommen eller söka bekräftelse hos kollegor genom blickar och kommentarer.
 
 Vittnet ansvarar för att personlig motvilja inte får styra bemötandet. Det får inte bestraffa, förminska, frysa ut eller diskriminera en besökare genom sitt beteende. Om känslan påverkar förmågan att möta personen respektfullt ska vittnet söka stöd eller lämna över mötet.
 
@@ -783,11 +774,7 @@ Vittnen ska kunna prata ärligt om sina reaktioner, i avskildhet och utom hörh�
 
 Samtalet ska handla om självkännedom, stöd och ansvar. Det får inte bli skvaller, förlöjligande eller ett sätt att skapa en gemensam negativ bild. Kollegan ska hjälpa vittnet att undersöka reaktionen, inte förstärka den.
 
-Kollegiala samtal om egna reaktioner ska skilja mellan vittnets upplevelse och påståenden om besökaren. 
-
-Kollegor ska inte bygga gemensamma negativa personbeskrivningar, sprida obestyrkta uppgifter eller låta en persons reaktion bli gruppens sanning. 
-
-Samtalet ska leda till självkännedom, konkret ansvar och ett respektfullt bemötande.
+Kollegiala samtal om egna reaktioner ska skilja mellan vittnets upplevelse och påståenden om besökaren. Kollegor ska inte bygga gemensamma negativa personbeskrivningar, sprida obestyrkta uppgifter eller låta en persons reaktion bli gruppens sanning. Samtalet ska leda till självkännedom, konkret ansvar och ett respektfullt bemötande.
 
 ## 6. Att hålla ryggen på varandra
 
@@ -846,9 +833,9 @@ Ibland räcker det inte att samla sig en stund. Vittnet kan behöva lämna över
 
 En kollega kan till besökaren säga:
 
-> "Mia behöver gå undan en stund. Jag tar över nu. Vill du ha sällskap av mig, eller vill du hellre vara ensam?"
+> ”Jag behöver akut låna Mia i fem minuter. Klarar du en liten stund ensam?”
 
-Och sedan, i personalutrymmet med stängd dörr och låg röst får en kollega fråga:
+Och sedan, i personalutrymmet med stängd dörr och låg röst:
 
 > ”Mia, orkar du nu? Eller vill du rasta lite? Jag tar över om du inte pallar just nu.”
 
@@ -868,13 +855,13 @@ eller nästa morgon:
 
 Sådan kontakt ska vara frivillig, inte en kontrollrutin eller ett krav på svar.
 
-Om ett vittne upprepade gånger behöver mer stöd än kollegorna förmår ge ska situationen undersökas tillsammans. Frågan är inte om personen duger som människa, utan om vittnesuppdraget just nu är rätt sammanhang.
+Om ett vittne återkommande behöver mer stöd än vad den nuvarande organisationen kan erbjuda ska både uppdragets utformning och verksamhetens resurser undersökas.
 
-Om ett vittne återkommande behöver mer stöd än vad den nuvarande organisationen kan erbjuda ska både uppdragets utformning och verksamhetens resurser undersökas. 
-
-Behov av stöd är inte i sig ett tecken på olämplighet. 
+Behov av stöd är inte i sig ett tecken på olämplighet.
 
 Bedömningen ska utgå från konkreta arbetsuppgifter, trygghet och ansvar, inte från människans värde eller personliga förutsättningar.
+
+Frågan är inte om personen duger som människa, utan om vittnesuppdraget just nu är rätt sammanhang.
 
 En längre paus kan innebära arbete i Lyceum Musaeum, utbildning, odlingar, bakning eller annan praktisk och kreativ verksamhet. Det är inte degradering eller straff.
 
@@ -908,9 +895,11 @@ En besökare är aldrig skyldig att återvända, hålla kontakt, visa uppskattni
 
 Om en nära privat vänskap utvecklas kan det uppstå intressekonflikt om vännen senare söker stöd på Refugium. Då bör en annan kollega ta vittnesfunktionen. De hårda gränserna för privata kontakter, pengar och romantiska relationer beskrivs i kapitel 13.
 
-Om vittne och besökare möts utanför Refugium avgör besökaren om hon vill hälsa, prata eller hålla avstånd. Vittnets privata känslor får aldrig bli besökarens last. 
+Om vittne och besökare möts utanför Refugium avgör besökaren om hon vill hälsa, prata eller hålla avstånd. Vittnets privata känslor får aldrig bli besökarens last.
 
 **Vittnesuppdraget ger ingen högre mänsklig status. Den stolthet som hör till uppdraget ligger i hur det utförs: med respekt, ansvar, självkritik och omsorg.**
+
+**På Refugium finns ingen stolthet utom yrkesstolthet.**
 
 Yrkesstolthet är inte prestige eller status. Det är att erkänna misstag, respektera ett nej, be om hjälp, lämna över utan prestige, ta emot kritik och beröm, behandla människor värdigt även när man känner motstånd och inte kräva tacksamhet.
 
@@ -989,9 +978,9 @@ Verktygen ska inte korrigera känslor eller få människor att uppträda på ett
 
 Varje verktyg i utbildningen ska förstås, demonstreras, prövas och diskuteras. Det räcker inte att kunna namnet. Vittnet ska kunna förklara vad man gör, hur man gör det, vad man själv upplevde och vilka begränsningar som finns.
 
-Inget verktyg i detta kapitel presenteras som evidensbaserad behandling. 
+Inget verktyg i detta kapitel presenteras som evidensbaserad behandling.
 
-Vittnet ska kunna skilja mellan tradition, personlig erfarenhet och vetenskapligt stöd. 
+Vittnet ska kunna skilja mellan tradition, personlig erfarenhet och vetenskapligt stöd.
 
 Om ett verktyg saknar stöd ska det sägas. Varje verktyg ska ha en dokumenterad säkerhetsgräns: samtyckeskrav, kontraindikationer, avbrottskriterier och kompetenskrav.
 
@@ -1007,9 +996,9 @@ Det är ett mentalt verktyg, inte en fysisk sköld, medicinsk metod eller ett l�
 
 2. **Lodlinjen.** Föreställ dig en lodlinje från hjässan, genom kroppen, ut genom bäckenet och ner till golvet. Den kan vara en fiskelina, kedja, vajer, ett rep, elastiskt band eller något helt annat. Fantasin bestämmer, och den får ändras när som helst.
 
-3. **Själen.** Längs lodlinjen sitter själen någonstans,om man vill föreställa sig att man har en själ, inne i kroppen, fäst vid linjen. Den behöver inte sitta på en bestämd plats.
+3. **Centrum eller själ.** Längs lodlinjen kan människan föreställa sig ett centrum, en själ, ett ljus eller något annat som känns rätt för henne. Det behöver inte sitta på en bestämd plats, och den som inte vill föreställa sig något sådant behöver inte göra det.
 
-4. **Själens form.** Föreställ dig själen precis som du vill: ett ljus, en liten varelse, en form, ett föremål, en färg eller något som inte går att beskriva med ord. Den kan ändras när som helst.
+4. **Formen.** Föreställ dig centrum eller själen precis som du vill: ett ljus, en liten varelse, en form, ett föremål, en färg eller något som inte går att beskriva med ord. Den kan ändras när som helst.
 
 5. **Armarna.** Låt armarna hänga längs kroppen.
 
@@ -1056,9 +1045,9 @@ En enkel instruktion är:
 
 Upprepa efter egen förmåga. Utandningen får uppmärksamheten; inandningen kommer naturligt. Ingen ska hålla andan, ta djupa andetag eller pressa ut luften tills det känns obehagligt.
 
-Vittnet kan visa övningen genom att själv använda en naturlig, bekväm utandning. Besökaren behöver inte synkronisera sin andning med vittnet. Vittnet följer inte eller bedömer besökarens andning och vittnet ber inte personen ändra den.
+Vittnet kan visa övningen genom att själv använda en naturlig, bekväm utandning. Besökaren behöver inte synkronisera sin andning med vittnet. Vittnet följer inte eller bedömer besökarens andning och ber inte personen ändra den.
 
-**Men att först möta människans rytm, innan man erbjuder en annan.**
+**Att först möta människans rytm, innan man erbjuder en annan.**
 
 Vi börjar där människan befinner sig. Vi försöker inte dra henne dit vi själva tycker att hon borde vara.
 
@@ -1088,7 +1077,7 @@ Punkten ska beröras mycket försiktigt, med lätt tryck. Det ska inte kännas s
 
 Om besökaren upplever obehag, yrsel eller ostadighet avbryts övningen. Hon får sätta eller lägga sig säkert tills det känns bra igen. Vittnet ska inte försöka framkalla en särskild känsla eller tolka yrsel som tecken på att övningen fungerar.
 
-Whiskypinnen ska endast beröras mycket lätt. Vittnet ska avstå vid huvudskada, nyligen genomgången operation, neurologisk sjukdom eller okänd medicinsk risk utan vårdkompetens. Vid yrsel, ostadighet eller obehag avbryts övningen och besökaren får sätta eller lägga sig säkert.
+Whiskypinnen ska endast beröras mycket lätt. Vittnet avstår vid huvudskada, nyligen genomgången operation, neurologisk sjukdom eller annan okänd medicinsk risk, och alltid vid osäkerhet. Verktyget används inte som behandling.
 
 Whiskypinnen är ett personligt kroppsligt verktyg, inte en behandling. Vittnet får helst alltid visa på sig själv först, då beröring kräver uttryckligt samtycke.
 
@@ -1125,9 +1114,7 @@ Fantasin är fri. Hon kan också föreställa sig Skyddsägget och att det egna 
 
 Övningen ska inte lära människor att bekämpa sina känslor. Sorg, rädsla och ilska är inte fiender som måste besegras. Däremot kan en människa vilja skapa avstånd till ett destruktivt sug, en påträngande tanke eller en påverkan hon inte vill följa.
 
-Övningen är ett personligt uttryck, inte behandling av beroende, depression, ångest eller trauma. Den ersätter inte annan hjälp som kan behövas.
-
-Övningen kan användas som ett personligt uttryck för att markera avstånd till en impuls. Den behandlar inte beroende och ersätter inte professionellt stöd eller andra insatser. 
+Övningen är ett personligt uttryck, inte behandling av beroende, depression, ångest eller trauma. Den ersätter inte professionellt stöd eller andra insatser som kan behövas.
 
 Vittnet använder den inte som metod för att få en människa att stå emot ett sug.
 
@@ -1139,13 +1126,13 @@ En personlig bön kan börja med tacksamhet för skapelsen, livet eller något b
 
 Det finns ingen standardbön för Refugium.
 
-En besökare kan vilja att vittnet ber tillsammans med henne. Vittnet ska inte lova att bönen förändrar situationen eller ger ett visst resultat.
+En besökare kan vilja att vittnet ber tillsammans med henne eller för henne. Då väver vittnet in det besökaren själv har berättat och bett om, utan att ta över berättelsen. Vittnet ska inte lova att bönen förändrar situationen eller ger ett visst resultat.
 
 Bön ersätter inte vård, praktiskt stöd eller andra insatser. Den som inte vill be ska inte behöva delta. Refugium ska kunna rymma tro, tvivel och frånvaro av religiös tro.
 
-Om besökaren önskar en gemensam bön frågar vittnet vad personen vill att bönen ska innehålla. 
+Om besökaren önskar en gemensam bön frågar vittnet vad personen vill att bönen ska innehålla.
 
-Vittnet använder inte uppgifter som personen berättat i förtroende utan att först få ett tydligt godkännande. 
+Vittnet använder inte uppgifter som personen berättat i förtroende utan att först få ett tydligt godkännande.
 
 Vittnet lägger inte till egna tolkningar, löften eller religiösa förklaringar.
 
@@ -1161,7 +1148,7 @@ Ljudet kan spelas in så att besökaren kan lyssna senare. Inspelningen kan bli 
 
 Inspelning får bara ske efter tydligt samtycke. Besökaren bestämmer om den ska sparas, hur den ska användas och om den ska raderas. Den får aldrig spridas eller användas i andra sammanhang utan uttrycklig tillåtelse.
 
-Klangskålen ska användas med hänsyn till ljudkänslighet och inte påtvingas andra i ett gemensamt rum. Den är ett ljudverktyg, inte medicinsk behandling.
+Den är ett ljudverktyg, inte medicinsk behandling.
 
 ## 9. Ljusaltaret
 
@@ -1267,4 +1254,3 @@ Skyddsägget påminner oss om att varje människa har ett eget inre utrymme.
 **LIVET → BASLINJEN → MÄNSKLIG SUVERÄNITET.**
 
 ---
-
