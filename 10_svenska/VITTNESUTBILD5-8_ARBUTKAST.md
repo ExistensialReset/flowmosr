@@ -44,7 +44,9 @@ Känslor mäts inte mot varandra. Ingen tävlar om störst lidandeanledning. Ske
 
 Ord påverkar förståelse och beskrivning. Begränsat känsloordförråd försvårar förklaring. Vittnet känner fler ord än de vanligaste.
 
-Definitionerna är arbetsdefinitioner från vanlig svenska, inte diagnoser eller absoluta beskrivningar. Ord används olika i sammanhang. Hatskänsla är inte hatisk handling; begär är inte agerande.
+Definitionerna är arbetsdefinitioner från vanlig svenska, inte diagnoser eller absoluta beskrivningar. Ord används olika i sammanhang. Hatkänsla är inte hatisk handling; begär är inte agerande.
+
+Ordlistan nedan är ett språkligt stöd, inte ett klassificeringssystem. Vittnet ska inte använda den för att sätta etikett på besökaren. Om besökaren inte känner igen sig i ett ord ska ordet släppas. Kärnorden är få; resten är referensmaterial. Vittnet behöver inte kunna alla ord men det är bra att faktiskt förstå och inse skillnaden. Vittnen ska kunna fråga och lyssna.
 
 Känslor, tillstånd, drifter, inställningar, beteendemönster och personlighetsdrag skiljs åt. Känsla är subjektiv upplevelse; känslotillstånd sammansatt eller utdraget; drift eller begär inre impuls; inställning förhållningssätt; beteendemönster återkommande handling; personlighetsdrag varaktig tendens. Snålhet är till exempel inte automatiskt känsla, utan kan vara mönster eller inställning med bakgrund i bristrädsla, kontrollbehov, tidigare fattigdom, misstro eller vana. Människa diagnostiseras inte från ord eller enskild handling.
 
@@ -487,6 +489,10 @@ Det kan vara gott att sitta tillsammans utan att samtalet behöver bära relatio
 Vittnet kan ägna sig åt något stillsamt i närheten: måla i ett eget block, sticka, brodera, läsa eller lösa korsord. Det är inte en aktivitet besökaren förväntas delta i.
 
 Vittnet är tillgängligt, men inte påträngande. Besökaren kan bli nyfiken, titta, fråga, delta eller fortsätta med sitt eget. Kontakten får uppstå naturligt.
+
+Vittnets egen sysselsättning får aldrig innebära att besökaren lämnas utan uppsikt eller ansvar. 
+
+Vittnet är fortfarande ansvarig för säkerhet, tillgänglighet och att uppmärksamma nya besökare.
 
 **Ibland är det viktigaste vittnet gör att låta samtalet få dö ut i fred.**
 
@@ -983,6 +989,12 @@ Verktygen ska inte korrigera känslor eller få människor att uppträda på ett
 
 Varje verktyg i utbildningen ska förstås, demonstreras, prövas och diskuteras. Det räcker inte att kunna namnet. Vittnet ska kunna förklara vad man gör, hur man gör det, vad man själv upplevde och vilka begränsningar som finns.
 
+Inget verktyg i detta kapitel presenteras som evidensbaserad behandling. 
+
+Vittnet ska kunna skilja mellan tradition, personlig erfarenhet och vetenskapligt stöd. 
+
+Om ett verktyg saknar stöd ska det sägas. Varje verktyg ska ha en dokumenterad säkerhetsgräns: samtyckeskrav, kontraindikationer, avbrottskriterier och kompetenskrav.
+
 ## 1. Skyddsägget
 
 Skyddsägget är en visualiseringsövning för att skapa en upplevelse av ett eget, skyddat inre utrymme.
@@ -1076,6 +1088,8 @@ Punkten ska beröras mycket försiktigt, med lätt tryck. Det ska inte kännas s
 
 Om besökaren upplever obehag, yrsel eller ostadighet avbryts övningen. Hon får sätta eller lägga sig säkert tills det känns bra igen. Vittnet ska inte försöka framkalla en särskild känsla eller tolka yrsel som tecken på att övningen fungerar.
 
+Whiskypinnen ska endast beröras mycket lätt. Vittnet ska avstå vid huvudskada, nyligen genomgången operation, neurologisk sjukdom eller okänd medicinsk risk utan vårdkompetens. Vid yrsel, ostadighet eller obehag avbryts övningen och besökaren får sätta eller lägga sig säkert.
+
 Whiskypinnen är ett personligt kroppsligt verktyg, inte en behandling. Vittnet får helst alltid visa på sig själv först, då beröring kräver uttryckligt samtycke.
 
 ## 5. Kraftövningarna
@@ -1138,6 +1152,8 @@ Vittnet lägger inte till egna tolkningar, löften eller religiösa förklaringa
 ## 8. Klangskålen
 
 En klangskål kan skapa ett ljud att lyssna till, återvända till eller använda som personlig markering av ett möte.
+
+Klangskålen får inte användas i gemensamt rum utan att alla närvarande har getts möjlighet att avstå. Vittnet ska fråga om ljudkänslighet och avbryta vid obehag.
 
 Besökaren väljer själv hur många gånger skålen ska slås an. Det kan vara tretton gånger om just det talet har särskild betydelse för henne. Vittnet låter varje ljud klinga ut innan nästa slag. Det finns ingen föreskriven mängd eller betydelse som alla måste följa.
 
