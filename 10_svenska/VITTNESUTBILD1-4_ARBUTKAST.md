@@ -115,7 +115,9 @@ Behov och handlingar påverkar samtidigt varandra.
 
 **Alla människors värde är lika. Varje handling tillåts inte och varje behov tillgodoses inte alltid samtidigt.**
 
-Gränser utgår från konkreta förhållanden, inte antaganden om diagnoser, funktionsförmåga, bakgrund eller personlighet. Kan situation inte hanteras säkert inom förutsättningarna är verksamheten ärlig och agerar ansvarsfullt. Ingen görs mindre värd för att Refugium saknar möjlighet att ge behövd hjälp.
+Gränser utgår från konkreta förhållanden, inte antaganden om diagnoser, funktionsförmåga, bakgrund eller personlighet. 
+
+Kan situation inte hanteras säkert inom förutsättningarna är verksamheten ärlig och agerar ansvarsfullt. Ingen görs mindre värd för att Refugium saknar möjlighet att ge behövd hjälp.
 
 ## 6. Vad Refugium inte är
 
@@ -259,7 +261,9 @@ Nej kräver ingen förklaring. Erbjudande upprepas inte till påtryckning.
 
 ### Erfarenhet från Truckstop
 
-Under fjorton års arbete på Truckstop Alaska utvecklades medvetet uppmärksammande av ensamma besökare. Personal hälsade och berättade att besökaren gärna fick umgås med dem i baren. Arbetssättet diskuterades i styrelsen och uppfattades skapa trygghet och gemenskap. Under fjortonårsperioden förekom,trots upp till 350 besökare varje öppetkväll, enligt erfarenhetsberättelsen berättad av mig, Elinor, ett enda bråk under mina 14 år på Truckstop. Det var ett knytnävsslagsmål på parkeringen utanför. 
+Under fjorton års arbete på Truckstop Alaska utvecklades medvetet uppmärksammande av ensamma besökare. Personal hälsade och berättade att besökaren gärna fick umgås med dem i baren. Arbetssättet diskuterades i styrelsen och uppfattades skapa trygghet och gemenskap. Under fjortonårsperioden förekom,trots upp till 350 besökare varje öppetkväll, enligt erfarenhetsberättelsen berättad av mig, Elinor, ett enda bråk under mina 14 år på Truckstop. Det var ett knytnävsslagsmål på parkeringen utanför.
+
+Detta förklarar sannolikt inte ensamt konfliktnivån, utan det var sannolikt andra faktorer som spelade in. 
 
 Det är min personliga erfarenhet, inte vetenskapligt belägg att välkomnandet ensamt orsakade låg konfliktnivå. Erfarenheten undersöker vad aktivt frivilligt välkomnande kan betyda.
 
@@ -320,6 +324,10 @@ Vittne är ingen övermänniska. Ledsenhet, trötthet, ilska, rädsla och svår 
 > Jag orkar inte vara vittne just nu.
 
 Ingen bevisar först hur dåligt hon mår. Aktivt vittne utför ändå uppdraget säkert och ansvarsfullt. Tillfällig brist på ork eller förmåga är inget moraliskt misslyckande.
+
+Ingen behöver bevisa hur dåligt hon mår. Ett vittne som inte kan utföra uppdraget säkert ska avstå eller begära avlösning. 
+
+Verksamheten ansvarar för bemanning och för att besökaren inte lämnas utan uppmärksamhet.
 
 När pass inte fortsätts tas ansvar över organisatoriskt. Vittne med omsorgsbehov kommer som besökare utan automatisk förväntan att hjälpa, svara eller ingripa vardagligt. Tidigare ansvar minskar inte rätt till vila och omsorg.
 
@@ -824,7 +832,11 @@ Man behöver inte prata för att ett möte ska betyda något.
 
 Tystnad kan vara vila. Den kan vara trygghet, eftertanke, sorg eller trötthet. Den kan vara ett sätt att kommunicera, eller helt enkelt en önskan att slippa samtal en stund.
 
-Du behöver inte fylla varje paus med ord. Det går bra att sitta tillsammans och dricka kaffe utan att säga särskilt mycket. Besökaren behöver inte förklara sin tystnad.
+Tystnad kan vara vald eller påtvingad. Vittnet ska inte tolka tystnad som samtycke eller välmående. 
+
+Om tystnaden verkar präglad av rädsla eller dissociation erbjuds alternativa sätt att kommunicera.
+
+Du behöver dock inte fylla varje paus med ord. Det går bra att sitta tillsammans och dricka kaffe utan att säga särskilt mycket. Besökaren behöver inte förklara sin tystnad.
 
 **Man kan vara i sällskap utan att vara socialt aktiv.**
 
