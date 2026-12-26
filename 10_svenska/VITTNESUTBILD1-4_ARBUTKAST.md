@@ -41,9 +41,7 @@ Efter kapitlet ska vittnet kunna förklara:
 
 ## 1. Själens tillflykt
 
-Refugium Anima är Själens tillflykt. Vilken människa som helst får komma. Refugium Anima är alltså tillflykt för människor i svår kris. Människor i sammanbrott är välkomna. 
-
-Refugium framkallar inte sammanbrott, diagnostiserar inte och ersätter inte akut hälso- och sjukvård. Vid akut fara kontaktas 112 eller enligt fastställd rutin.
+Refugium Anima är Själens tillflykt. 
 
 **Det är människan som är välkommen i sitt tillstånd, inte sammanbrottet som är ett mål eller något verksamheten ska försöka framkalla.**
 
@@ -118,10 +116,6 @@ Ingen miljö är obligatorisk. Ingen provar aktivitet för samarbetsvilja, tacks
 Alla människor: den som sörjer djur, utmattade föräldern, missförstådda tonåringen, barnet med sensoriskt anpassningsbehov, människan i svår psykisk situation och den som bara vill dricka kaffe i trädgården.
 
 **Det finns ingen lidandehierarki.** Ingen visar större eller mer berättigat behov än annan.
-
-Ingen rangordning av lidande. Vid begränsad kapacitet används transparenta och likabehandlande principer. 
-
-Ingen avvisas för att någon annan bedöms ha större behov. 
 
 Det finns ingen rangordning av lidande. När plats, rum eller vittnen inte räcker till ska fördelningen följa i förväg beslutade och begripliga principer, inte vittnets personliga bedömning av vem som förtjänar hjälp mest. 
 
@@ -357,12 +351,6 @@ När pass inte fortsätts tas ansvar över organisatoriskt. Vittne med omsorgsbe
 
 **Om Refugium bara fungerar när vittnen offrar sig själva är verksamheten fel organiserad.**
 
-Ett exempel på dåligt beteende: Ett vittne berättar för en besökare att en annan vittnesperson är svår att samarbeta med och antyder att besökaren bör vara försiktig med henne. 
-
-Besökaren ska inte göras till mottagare av interna konflikter, få ansvar för att bedöma vittnen eller behöva välja sida. 
-
-Sådana frågor hanteras inom verksamhetens ansvariga strukturer.
-
 ## 9. Gemenskap mellan vittnen
 
 Vittnen är sig själva tillsammans: skratt, skämt, vardagssamtal, omtanke och vänskap. Ingen konstlad, steril eller överdrivet ”professionell” stämning krävs. Att spela roller skapar ingen hemtam miljö.
@@ -370,6 +358,12 @@ Vittnen är sig själva tillsammans: skratt, skämt, vardagssamtal, omtanke och 
 Gemenskapen är öppen för olikheter. Alla är inte nära vänner. Ingen är alltid utåtriktad, skämtsam eller social på visst sätt för tillhörighet.
 
 Meningsskiljaktigheter förnedrar eller hotar inte. Besökare blir inte åskådare, medlare eller förtrogna i interna konflikter. Vanliga samarbetssvårigheter hanteras internt. 
+
+Ett exempel på dåligt beteende: Ett vittne berättar för en besökare att en annan vittnesperson är svår att samarbeta med och antyder att besökaren bör vara försiktig med henne. 
+
+Besökaren ska inte göras till mottagare av interna konflikter, få ansvar för att bedöma vittnen eller behöva välja sida. 
+
+Sådana frågor hanteras inom verksamhetens ansvariga strukturer.
 
 Trakasserier, hot, diskriminering och övergrepp är inga vanliga personliga meningsskiljaktigheter och rapporteras genom tydliga rättssäkra rutiner.
 
@@ -739,7 +733,7 @@ När du är vittne möter du inte en berättelse som ska analyseras. Du möter i
 
 Hon har sin egen verklighet. Den är formad av allt hon har varit med om, människorna omkring henne, hennes tankar, känslor och sätt att förstå världen. Du kan försöka förstå henne. Du kan fråga och dela ditt perspektiv. Men du kan aldrig helt kliva in i hennes plats och se världen exakt som hon gör.
 
-**Vi går inte in i en annan människas verklighet för att ta över den. Vi går in för att möta henne där hon befinner sig.**
+**Vi går inte in i en annan människas verklighet för att ta över den. Vi går in,så gott vi kan, för att möta henne där hon befinner sig.**
 
 **Att möta en människas verklighet kräver inte att vittnet gör den till sin egen eller förstår den fullständigt.**
 
@@ -927,13 +921,8 @@ Om upplevelsen innebär en konkret risk att någon skadas ska du agera enligt Re
 **Att respektera en människas upplevelse betyder inte att ignorera risker. Man kan vara uppriktig och omtänksam samtidigt.**
 
 Det går att bekräfta att upplevelsen är stark och betydelsefull för personen utan att bekräfta en förklaring som vittnet saknar grund för.
-
-Exempel:
-"Jag märker inte det du beskriver, men jag hör att du upplever det som väldigt verkligt och betydelsefullt."
 "Det låter som att det här påverkar dig mycket. Känns det tryggt eller skrämmande för dig just nu?"
 "Vill du berätta mer, eller skulle du hellre vilja prata om något annat?"
-
-Vittnet förlöjligar inte, provocerar inte, förhör inte och förstärker inte föreställningar som det saknar grund för att bekräfta.
 
 Om upplevelsen orsakar stark rädsla, påverkar människans förmåga att ta hand om sig eller innebär konkret fara ska vittnet uppmärksamma detta och följa verksamhetens rutiner för att erbjuda eller tillkalla rätt hjälp.
 
@@ -952,6 +941,10 @@ Om besökaren säger:
 kan du svara:
 
 > Oj, det var jag som missförstod! Förlåt. Vill du försöka förklara igen, eller vill du hellre lämna det?
+
+> Vill du förklara för ett annat vittne? 
+
+> Kan jag erbjuda dig en kaffe eller te och så kan vi försöka reda ut min förvirring? 
 
 Du behöver inte försvara din tolkning. Gör inte besökaren ansvarig för att du missförstod. Ett enkelt erkännande och en ursäkt kan räcka långt.
 
