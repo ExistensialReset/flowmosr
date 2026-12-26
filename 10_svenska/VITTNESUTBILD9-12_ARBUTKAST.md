@@ -36,7 +36,7 @@ Varje vittne ska kunna framföra konstruktiv kritik, även mot ett beslut som re
 
 **Det ska vara möjligt att vara den enda personen i rummet som säger nej – utan att därför bli den minst betrodda personen i rummet.**
 
-Att framföra kritik innebär inte att man alltid har rätt. **Men rätten att framföra kritik får inte vara beroende av att man redan har rätt.** Ibland ser en människa att något är fel utan att själv veta hur det ska lösas. Det är också värdefull information.
+Att framföra kritik innebär inte att man alltid har rätt. Men rätten att framföra kritik får inte vara beroende av att man redan har rätt. Ibland ser en människa att något är fel utan att själv veta hur det ska lösas. Det är också värdefull information.
 
 Inget beslut är heligt. Ingen fråga är förbjuden. Men alla behöver vara beredda att lyssna, undersöka och ompröva i god tro.
 
@@ -77,6 +77,8 @@ Interna korrigeringar ska hanteras utan att besökaren behöver bevittna hur vit
 
 **Ingen människa som söker skydd ska behöva betala för vittnenas dåliga dag.**
 
+**Ingen människa som söker skydd ska behöva betala för vittnenas dåliga dag.**
+
 Vittnesgruppens sammanhållning får aldrig bli viktigare än människans värdighet, integritet och trygghet. Lojaliteten ligger hos människan, inte hos organisationen.
 
 ## 5. Att erkänna misstag
@@ -111,7 +113,7 @@ En ursäkt innebär inte att den andra måste förlåta.
 
 Förtroende kan förändras. En människa kan förlora delar av det genom sitt handlande och behöva visa förändring över tid innan vissa ansvar åter blir lämpliga.
 
-Men ingen ska dömas till permanent misstro. Det ska alltid finnas möjlighet att återvinna förtroende. Det är ingen garanti för att allt blir som tidigare, utan en möjlighet att visa faktisk förändring och för gruppen att ompröva sin bedömning när det finns grund. Återvunnet organisatoriskt förtroende betyder inte att alla personliga relationer måste återställas.
+Men ingen ska dömas till permanent misstro. Det ska alltid finnas möjlighet att återvinna förtroende. Det är ingen garanti för att allt blir som tidigare, utan en möjlighet att visa faktisk förändring och för gruppen att ompröva sin bedömning när det finns grund.
 
 Vi skiljer mellan:
 
@@ -361,7 +363,7 @@ Det betyder: Jag ser dig. Jag finns här. Du behöver inte bära hela arbetspass
 
 ## 1. Vi börjar dagen med varandra
 
-Innan Refugium öppnar avsätter vittnesgruppen cirka en halvtimme för gemensamt möte. Det är en fast del av varje arbetspass, också när allt verkar fungera.
+Innan Refugium öppnar avsätter vittnesgruppen en halvtimme för gemensamt möte. Det är en fast del av varje arbetspass, också när allt verkar fungera.
 
 Mötet fördelar praktiska uppgifter, raster och ansvarsfunktioner, uppmärksammar stödbehov och kontrollerar att bemanningen räcker.
 
@@ -408,9 +410,7 @@ Det ska gå att prata, gråta, sitta tillsammans, ändra arbetsuppgifter – ell
 
 ### Två vittnen håller ryggen
 
-När en kollega behöver extra stöd kan två andra vittnen, erbjudas att dela stödet. Det betyder inte övervakning eller krav på privatliv. 
-
-En kan erbjuda samtal, den andra ta praktiska uppgifter eller hålla extra uppmärksamhet på passet. *Två vittnen kan också stödja flera kollegor samtidigt.*
+När en kollega behöver extra stöd kan två andra vittnen erbjudas att dela stödet. Det betyder inte övervakning eller krav på privatliv. En kan erbjuda samtal, den andra ta praktiska uppgifter eller hålla extra uppmärksamhet på passet. Två vittnen kan också stödja flera kollegor samtidigt.
 
 Den som får stöd bestämmer vad hon berättar och vem hon pratar med. Även stödgivarna behöver ork och raster.
 
@@ -480,10 +480,10 @@ Om ett vittne och en besökare blir vänner eller förälskade ska de få ha den
 
 En tidigare besökare kan fortsätta komma till Refugium och möta andra vittnen. Gränserna för makt och privata relationer behandlas närmare i kapitel 13.
 
-Dock är det av stor vikt att förhållandet, vänskaps- liksom romantiska relationer är av karaktären:
+Det är av stor vikt att vänskaps- liksom romantiska relationer kännetecknas av:
 - frivillighet utan beroendepress;
-- hantering av tidigare förtroendeinformation;
-- att ingen ska få särskilda fördelar genom relationen;
+- varsam hantering av tidigare förtroendeinformation;
+- att ingen får särskilda fördelar genom relationen;
 - att personen kan fortsätta besöka Refugium utan att behöva upprätthålla den privata relationen.
 
 ## 6. Att byta arbetsuppgift
@@ -510,9 +510,7 @@ Efter allvarligare händelse erbjuds berörda vittnen debriefing: vad som hände
 
 Debriefing är inte förhör, skuldutredning eller krav på att berätta känslor. Ingen tvingas återuppleva händelsen inför gruppen.
 
-Debriefing kan vara organisatorisk och praktisk utan att alla behöver berätta hur de känner.
-
-En person kan vilja gå igenom vad som hände, en annan kan vilja vara tyst och en tredje kan behöva vila.
+Debriefing kan vara organisatorisk och praktisk utan att alla behöver berätta hur de känner. En person kan vilja gå igenom vad som hände, en annan kan vilja vara tyst och en tredje kan behöva vila.
 
 ### Organisatorisk uppföljning
 
@@ -598,9 +596,9 @@ Hot, våld, förnedring och övergrepp accepteras inte. En människa förklaras 
 
 ### Att återfå kontakt
 
-Ibland kan lugnt tal, personens namn och tydlig riktning hjälpa, exemplet är ett förslag och inte en exakt hänvisning:
+Ibland kan lugnt tal, personens namn och tydlig riktning hjälpa:
 
-> ”xxx. Du? xxx, lyssna på mig nu. Jag heter xxx och jag jobbar här. Det här är vårt ställe, vet du, xxx. Ditt och mitt och allas vårt ställe. Du får inte göra så där. Följ med mig nu så ska jag visa dig ett rum.”
+> ”Fabian. Du? Fabian, lyssna på mig nu. Jag heter Elinor och jag jobbar här. Det här är vårt ställe, vet du, Fabian. Ditt och mitt och allas vårt ställe. Du får inte göra så där. Följ med mig nu så ska jag visa dig ett rum.”
 
 Delarna är att återfå uppmärksamhet, presentera sig, påminna om gemensam plats, sätta tydlig gräns och erbjuda alternativ. Det finns ingen garanti. Vittnet bedömer när samtal kan fortsätta och när avstånd, hjälp eller omedelbart ingripande behövs.
 
@@ -608,8 +606,7 @@ Delarna är att återfå uppmärksamhet, presentera sig, påminna om gemensam pl
 
 Rummet är för starka känslor genom ljud, rörelse och fysisk aktivitet. Det är inte förvaringsrum, straffrum eller plats där människor placeras mot sin vilja.
 
-Följande är ett exempel för en situation där detta passar: 
-> ”Här inne får du avreagera dig. Jag lämnar dig nu och kommer tillbaka om en kvart.”
+> ”Här inne får du avreagera dig. Jag lämnar dig nu och kommer tillbaka om en halvtimme.”
 
 Det är ett erbjudande när personen kan ta emot det, inte ett sätt att överge någon som behöver omedelbart stöd eller skydd. Vid återkomst återupptas kontakten; tystnad betyder inte automatiskt att allt är bra. Vittnet lyssnar, observerar och uppmärksammar vad personen uttrycker.
 
@@ -624,6 +621,8 @@ Det är ingen metod för tankeläsning eller diagnos. En enskild signal berätta
 Gruppen skyddar först dem som riskerar skadas: skapa avstånd, kalla hjälp, få undan andra och följ säkerhetsrutiner.
 
 Fysisk separation kan innebära allvarliga risker. Den som utför sådana ingripanden måste ha lämplig utbildning och särskilda instruktioner.
+
+**Vittnesutbildningen ska inte göra otränade personer skyldiga att utsätta sig själva för våld.**
 
 **Vittnesutbildningen ska inte göra otränade personer skyldiga att utsätta sig själva för våld.**
 
@@ -666,7 +665,9 @@ Sedan lyssnar vittnet, utan att överösa barnet med frågor eller utreda själv
 Ett sätt att visa att man hört är att återge barnets egna ord som fråga:
 
 Barnet: ”Mamma slår mig.”  
-Vittnet: ”Mamma slår dig?”    
+Vittnet: ”Mamma slår dig?”  
+Barnet: ”Ja, och det är inte så roligt.”  
+Vittnet: ”Och det är inte så roligt som händer hemma?”  
 Barnet: ”Mamma drog mig i håret igår igen.”  
 Vittnet: ”Drog mamma dig i håret igår igen?”
 
@@ -1035,12 +1036,6 @@ Den begränsade trygghetsfunktionen kan besluta om tillfällig paus på **två v
 
 Pausen gäller vittnesuppdraget, inte människovärde eller tillhörighet. Personen är fortfarande välkommen som besökare och kan delta på besökarvillkor, till exempel baka med andra om hon vill. Pausen kan ge möjlighet att återfå egen tidsresonans och komma i fas.
 
-- Vilket stöd eller vilka begränsningar kan behövas?
-- Finns det en annan uppgift som fungerar?
-- Vilken uppföljning ska göras?
-
-Det handlar inte om att bedöma om människan är god eller dålig, utan om vilka uppgifter som kan utföras ansvarsfullt.
-
 Efter pausen följer gruppen upp och pratar om hur personen vill gå vidare. Hon kan välja att inte återgå till vittnesuppdraget; det respekteras.
 
 **Det är skillnad mellan att tillfälligt inte utföra ett vittnesuppdrag och att inte längre höra till gemenskapen.**
@@ -1075,7 +1070,7 @@ Det är två helt olika beslut.
 2. Paus från vittnesuppdrag: tillfällig begränsning av en funktion.
 3. Tillfällig skyddsåtgärd för besöksmiljön: begränsning av närvaro eller kontakt när det behövs för andras trygghet.
 
-Vid **överenskommen återgång** kan vittnet först, till exempel två veckor, gå bredvid kollega.
+Vid överenskommen återgång kan vittnet först, till exempel två veckor, gå bredvid kollega.
 
 ## 14. Gå vidare
 
@@ -1177,8 +1172,6 @@ Vittnen arbetar utifrån gemensamma beslut så länge de är förenliga med Refu
 
 Dåligt fungerande rutin tas upp på nästa ordinarie arbetsplatsmöte. Varje meningsskiljaktighet leder inte till extrainsatt möte; frågor får mogna och erfarenheter samlas. Akuta risker hanteras direkt. Beslut omprövas vid nya erfarenheter eller konsekvenser som kräver förändring. Beslutsformer behandlas närmare i kapitel 14.
 
-**Inget beslut får överskrida GRÄNSER.md eller BASLINJEN.md**
-
 ### Övning – När majoriteten tycker annorlunda
 
 Diskutera vardaglig fråga med olika uppfattningar och fatta majoritetsbeslut. Minoriteten beskriver hur det känns att inte få igenom förslaget. Majoriteten funderar över respekt för dem som inte håller med.
@@ -1249,15 +1242,17 @@ Detta är ingen kulturell uppslagsbok. Vittnen ska inte sortera människor efter
 
 **Kunskap ska öppna frågor, inte stänga människor inne i färdiga förklaringar.**
 
-Kapitlet är skrivet av en person i Sverige, med de erfarenheter jag har, i samarbete med olika AI. 
+Kapitlet är skrivet av en person i Sverige, med de erfarenheter hon har, i samarbete med AI. Det är en början, inte ett facit. Perspektiv saknas och röster har ännu inte hörts. AI-samarbetet har hjälpt strukturera, formulera, ifrågasätta och granska; texten är därför inte neutral och representerar inte alla erfarenheter. Den behöver möta verkliga människor.
 
-Det är en början, inte ett facit. Perspektiv saknas och röster har ännu inte hörts. 
+Del I–II handlar om första mötet och kan läsas före första vittnespasset. Del III–V handlar om makt, tillhörighet, konflikter och ansvar och kan läsas när vittnet börjat arbeta. Scenarierna är vägledning, inte facit. Reflektionsövningarna är inte prov; ingen lämnar ut privata erfarenheter eller redovisar livsåskådning.
 
-AI-arbetet har hjälpt mig strukturera, formulera, ifrågasätta och granska; texten är därför inte neutral och representerar inte alla erfarenheter. 
+Kapitlet är skrivet av en person i Sverige, med de erfarenheter jag har, i samarbete med olika AI.
+
+Det är en början, inte ett facit. Perspektiv saknas och röster har ännu inte hörts.
+
+AI-arbetet har hjälpt mig strukturera, formulera, ifrågasätta och granska; texten är därför inte neutral och representerar inte alla erfarenheter.
 
 Den behöver möta verkliga människor som kan problematisera.
-
-Scenarierna är vägledning, inte facit. Reflektionsövningarna är inte prov; ingen lämnar ut privata erfarenheter eller redovisar livsåskådning.
 
 Det viktiga är inte rätt svar på alla situationer, utan förmågan att stanna upp, lyssna, fråga, tänka om och agera med respekt.
 
@@ -1349,7 +1344,7 @@ Sedan respekteras svaret.
 
 Människor har olika förhållande till närhet, beröring och kroppsligt utrymme. Vi tar inte på någon, flyttar inte hjälpmedel och hanterar inte personliga tillhörigheter utan att fråga.
 
-Rullstol, rollator, käpp eller hörapparat är inte allmän egendom, utan del av vardag, kropp och självständighet. Att flytta hjälpmedel utan lov kan ta ifrån någon möjligheten att förflytta sig.
+Rullstol, rollator, käpp eller hörapparat är inte allmän egendom, utan del av vardag och självständighet. Att flytta hjälpmedel utan lov kan ta ifrån någon möjligheten att förflytta sig.
 
 > ”Vill du ha hjälp med det där?”
 
@@ -1478,7 +1473,7 @@ Två besökare talar om religion: en beskriver trygghet, en annan skadliga relig
 
 Vid personangrepp sätter vittnet gräns. Försoning tvingas inte fram; ibland avslutas samtalet utan förnedring.
 
-Vid hot, trakasserier, förnedring eller begränsning av annans rätt att vara på platsen agerar vittnet. Gränser sätts tydligt, utifrån Flows värdering om allas lika värde, utan att människovärdet någonsin ifrågasätts.
+Vid hot, trakasserier, förnedring eller begränsning av annans rätt att vara på platsen agerar vittnet. Gränser sätts tydligt utan att människovärdet ifrågasätts.
 
 **Att inte ta ställning till varje åsikt är inte passivitet inför kränkningar.**
 
@@ -1496,7 +1491,7 @@ Den sårade tröstar inte oss och accepterar inte ursäkt på krav.
 
 Diskriminering, trakasserier och kränkande behandling skiljs från uppfattning. Det kan vara enskild mening, upprepade handlingar, utfrysning, förlöjligande, förminskande eller systematiskt nekande av samma utrymme.
 
-Exempel på handlingar och tal Refugium Anima inte accepterar:
+Exempel:
 
 - **Rasism:** säga åt någon att åka hem till sitt land; rasistiska tillmälen eller skämt; anta mindre kunskap, pålitlighet eller värde på grund av hudfärg, etnicitet eller nationalitet; härma accent för att förlöjliga.
 - **Sexism:** sexualiserade eller nedvärderande kroppskommentarer; anta förmågor eller uppgifter efter kön; tala över kvinna eller ignorera hennes bidrag; behandla gränser som mindre viktiga på grund av kön.
@@ -1542,22 +1537,13 @@ Beroenden uppmärksammas: barn kan ha svårt att säga emot vuxen; person kan l�
 
 Om besökaren inte vill lämna skadlig situation vägs autonomi mot trygghetsansvar. I akuta situationer kan vittnet agera mot hennes vilja, med minsta möjliga ingripande, respekt för värdighet och stöd av säkerhetsrutiner.
 
-I dessa fall:
-- om eventuellt avbryta ett samtal;
-- sedan kalla på hjälp;
-- skapa avstånd om personen är våldsam;
-- kunna erbjuda en annan plats;
-- vidta en omedelbar skyddsåtgärd som faktiskt är tillåten enligt gällande regler.
-
-Fysiskt tvång och begränsningar av någons rörelsefrihet behöver särskild juridisk granskning.
-
 ### 17. Ingen ny moralisk hierarki
 
 Kunskap om makt, normer och strukturella skillnader kan synliggöra det osynliga. Den kan också skapa nya hierarkier: begreppsbehärskare får tolkningsföreträde, ifrågasättare ses som omedvetna, den utan ”rätt” erfarenhet vågar inte tala.
 
 **Kunskap ger ansvar, inte äganderätt till sanningen. Erfarenhet ger perspektiv, inte automatiskt tolkningsföreträde i alla frågor.**
 
-Ingen behärskar rätt terminologi för att uttrycka upplevelse. Personlig erfarenhet, forskning, praktisk erfarenhet och historisk kunskap berättar olika saker, kompletterar varandra och är inte utbytbara. Alla påståenden blir inte lika välgrundade av övertygelse.
+Ingen behärskar **helt** rätt terminologi för att uttrycka **andras** upplevelse. Personlig erfarenhet, forskning, praktisk erfarenhet och historisk kunskap berättar olika saker, kompletterar varandra och är inte utbytbara. Alla påståenden blir inte lika välgrundade av övertygelse.
 
 Om kunskap eller grupptillhörighet används för att bestämma vem som talar, ifrågasätter eller räknas stannar vi upp:
 
@@ -1615,15 +1601,13 @@ Praktisk aktivitet, till exempel baka tillsammans om kök, material och föruts�
 
 ### 21. Upprepat beteende – tillhörigheten består
 
-Samma besökare kan göra något olämpligt igen nästa vecka. Gräns utan uppföljning blir tandlös. Refugium skyddar mot hot, trakasserier, upprepade kränkningar och handlingar som gör platsen otrygg. 
+Samma besökare kan göra något olämpligt igen nästa vecka. Gräns utan uppföljning blir tandlös. Refugium skyddar mot hot, trakasserier, upprepade kränkningar och handlingar som gör platsen otrygg.
 
 Ingen människa förlorar sitt människovärde eller sin mänskliga tillhörighet för att hon har gjort något skadligt.
 
 Refugium avvisar inte människor slentrianmässigt, för att de är svåra, avvikande, arga, sjuka eller i behov av mycket stöd.
 
-Tillfälliga eller mer långvariga begränsningar av fysisk tillgång kan i undantagsfall behövas för att skydda andra. 
-
-Sådana beslut grundas på konkreta handlingar och påvisbara risker, är proportionerliga och prövas regelbundet.
+Tillfälliga eller mer långvariga begränsningar av fysisk tillgång kan i undantagsfall behövas för att skydda andra. Sådana beslut grundas på konkreta handlingar och påvisbara risker, är proportionerliga och prövas regelbundet.
 
 En begränsning av tillgång är inte en dom över människans värde. Den får inte automatiskt innebära utestängning från hela Flow eller förlust av Baslinjens grundläggande garantier.
 
@@ -1631,21 +1615,19 @@ En begränsning av tillgång är inte en dom över människans värde. Den får 
 - Tillfälliga skyddsåtgärder ska vara proportionerliga, motiverade och omprövas.
 - Verksamheten får aldrig lova obegränsad fysisk tillgång om det skulle innebära att andra människors trygghet äventyras.
 
+Samtidigt består grundprincipen:
+
+**Ingen besökare ska permanent avvisas från Refugium Anima.**
+
 Människor kan vara i djup kris, förvirring, sorg eller sammanbrott. De kommer inte för att visa att de är färdiga, fungerande eller enkla. Skadligt beteende tas på allvar utan att människovärde eller tillhörighet förloras.
-
-Det är inte att ge upp idén om Själens tillflykt.
-
-Det är att ta ansvar för alla människor som behöver den.
 
 Tillfälligt lämnande eller tidsbegränsat besöksuppehåll kan behövas för att skydda andra och återställa trygghet. Det innebär inte förlorad tillhörighet, krav att bli annan människa, bevisa värde eller förtjäna återkomst.
 
-**Vi kan behöva säga: Inte just nu.**
+**Vi kan behöva säga: Inte just nu. Men vi ska inte säga: Aldrig mer.**
 
 #### Tillfällig skyddsåtgärd
 
-Paus är inte straff eller permanent dom, utan konkret skydd. Bedömningen utgår från faktisk händelse, allvar, omedelbar risk och mindre ingripande alternativ. Ingen mekanisk regel om visst antal händelser. 
-
-Allvarlig akut situation kan kräva omedelbar åtgärd; annat hanteras med samtal, stöd, gränser eller ändrad mötesorganisation.
+Paus är inte straff eller permanent dom, utan konkret skydd. Bedömningen utgår från faktisk händelse, allvar, omedelbar risk och mindre ingripande alternativ. Ingen mekanisk regel om visst antal händelser. Allvarlig akut situation kan kräva omedelbar åtgärd; annat hanteras med samtal, stöd, gränser eller ändrad mötesorganisation.
 
 Om paus behövs ska den:
 
@@ -1662,15 +1644,13 @@ Beslut fattas inte godtyckligt av enskilt vittne, utan genom ansvarig trygghetsf
 
 När paus närmar sig slut undersöker Refugium trygg återkomst: samtal, praktiska överenskommelser, annan mötesform eller stöd till både den som orsakat skada och utsatta.
 
-Utsatt person bär inget krav att förlåta, medverkar inte i försoning och träffar inte den andra för att återkomst ska planeras. 
+Utsatt person bär inget krav att förlåta, medverkar inte i försoning och träffar inte den andra för att återkomst ska planeras.
 
-Återvändande besökare löser inte situationen ensam. 
+Återvändande besökare löser inte situationen ensam. Refugium skapar förutsättningar för vistelse utan nya angrepp.
 
-Refugium skapar förutsättningar för vistelse utan nya angrepp.
+Refugium ansvarar för att pröva möjligheten till återkomst och för att inte låta en tillfällig skyddsåtgärd övergå i en permanent begränsning av bekvämlighet eller glömska.
 
-Refugium ansvarar för att pröva möjligheten till återkomst och för att inte låta en tillfällig skyddsåtgärd övergå i en permanent begränsning av bekvämlighet eller glömska. 
-
-Återkomst innebär däremot inte att andra besökare måste utsättas för kontakt, försoning eller risk. 
+Återkomst innebär däremot inte att andra besökare måste utsättas för kontakt, försoning eller risk.
 
 Om en begränsning behöver bestå ska skälen, omfattningen och möjligheten till omprövning vara tydliga.
 
@@ -1732,7 +1712,7 @@ Efteråt får vittnet kollegestöd, händelsen dokumenteras och den som uttalat 
 
 Besökare kommer med följeslagare som svarar på många frågor. Det är oklart om besökaren vill det eller själv komma till tals. Följeslagaren kan vara stöd, tolk eller trygghet – eller ta över. Vittnet antar ingendera.
 
-Tala direkt till besökaren. Uppmärksamma om hon försöker säga något utan utrymme. Erbjud enskilt samtal som naturligt välkomnande, inte misstanke. Fråga om hon vill prata enskilt eller med följeslagare och respektera svaret utan förklaring. **Frågan får inte under några som helst omständigheter innebära fara för besökaren.** 
+Tala direkt till besökaren. Uppmärksamma om hon försöker säga något utan utrymme. Erbjud enskilt samtal som naturligt välkomnande, inte misstanke. Fråga om hon vill prata enskilt eller med följeslagare och respektera svaret utan förklaring.
 
 Refugium bör ha gemensam välkomstrutin där den som kommer med annan erbjuds kort enskilt samtal, lika för alla och utan utpekande:
 
@@ -1800,4 +1780,3 @@ Barnskyddsrutiner granskas mot gällande svenska regler och av relevant kompeten
 **Kapitlet ska inte lära vittnet att ha svar på allt. Det ska hjälpa vittnet att möta en människa utan att ta ifrån henne rätten att vara sig själv.**
 
 ---
-
