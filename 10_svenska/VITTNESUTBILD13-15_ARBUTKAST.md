@@ -435,7 +435,9 @@ Gruppen undersöker **kort** vad som kan ha hänt, vilka som saknar utrymme och 
 
 Därefter återgår gruppen till sakfrågan, om inte en konkret risk kräver ytterligare åtgärd.
 
-Signalen får användas igen om nya omständigheter uppstår, men ska inte bli ett sätt att undvika oenighet eller hindra andra från att tala.
+Signalen får användas igen om nya omständigheter uppstår, men ska inte bli ett sätt att undvika oenighet eller hindra andra åsikter. 
+
+Fjärilsvinge får användas av alla vittnen, men ska inte användas mer än en gång per möte och inte av samma person vid upprepade möten om inte nya omständigheter tillkommit. Om signalen används ska mötesledaren kort dokumentera vad som undersöktes och vad gruppen kom fram till. Missbruk av signalen tas upp som en samarbetsfråga.
 
 ## 4. Att undersöka och dokumentera beslut
 
@@ -524,6 +526,8 @@ Den innebär inte automatiskt att en person är skyldig, att ett mandat upphör 
 Skälet till pausen redovisas så snart situationen tillåter. En annan person eller funktion än den som initierade pausen medverkar till uppföljningen. 
 
 Pausen avslutas när den konkreta risken har hanterats eller när det finns en tydlig grund för fortsatt skyddsåtgärd.
+
+Efter en lokal broms ska en annan person än den som initierade bromsen inom 48 timmar dokumentera vad som hände, vad som undersöktes och om bromsen hävs eller kvarstår. Den berörda personen har rätt att lämna sin version. Om bromsen används felaktigt tas det upp som en samarbetsfråga.
 
 #### Lokal broms är **inte** till för:
 - att stoppa kritik mot egna förslag;
