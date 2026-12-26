@@ -235,6 +235,12 @@ Ingen ska rangordnas efter hur allvarlig någon annans situation uppfattas vara.
 
 Om platsen är full ska organisationen försöka hitta andra sätt att erbjuda stöd eller tillgång, utan att förminska människans behov.
 
+När kapaciteten är full ska verksamheten erbjuda alternativa kontaktvägar och dokumentera avvisningar. 
+
+Prioritering får endast ske utifrån konkret säkerhet och tillgängliga resurser – aldrig utifrån en uppskattning av lidandets allvar, diagnos, bakgrund eller ekonomi. 
+
+Beslut om prioritering ska kunna granskas.
+
 ---
 
 # 6. Refugiums rum och miljöer
@@ -394,7 +400,13 @@ Vittnen är ankare, inte behandlare.
 
 Ingen ska behöva prestera tacksamhet, berätta sin historia eller delta i samtal för att få vistas på Refugium.
 
-Det mer detaljerade ansvaret, utbildningen och organisationen kring vittnesrollen beskrivs i ett separat dokument: **Vittnesträningsprotokollet**.
+Det mer detaljerade ansvaret, utbildningen och organisationen kring vittnesrollen beskrivs i ett separat dokument: **Vittnesutb1-15_arbutkast**.
+
+Vittnen utför inga medicinska eller psykiatriska bedömningar. 
+
+Vid konkret omedelbar fara för liv eller allvarlig skada kontaktas ansvarig och 112 enligt fastställd rutin. 
+
+Vittnet dokumenterar observationer, inte diagnoser.
 
 ---
 
