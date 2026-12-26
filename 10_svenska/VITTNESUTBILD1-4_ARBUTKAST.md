@@ -4,6 +4,10 @@
 
 ---
 
+Besökaren behöver inte göra sig begriplig för att höra hemma här. Verksamheten måste ändå förstå tillräckligt mycket för att kunna ta ansvar för säkerhet, resurser och människors rättigheter. Den kunskapen ska vara så begränsad som möjligt och aldrig användas för att äga människans berättelse.
+
+---
+
 ***Besökarens tillhörighet är inte villkorad. Verksamhetens ansvar är däremot aldrig villkorslöst.***
 
 ***Ingen vittnesperson får ensam definiera vad Refugiums värdegrund kräver i en situation. Etiska bedömningar ska kunna ifrågasättas, granskas och omprövas.***
@@ -37,7 +41,7 @@ Efter kapitlet ska vittnet kunna förklara:
 
 ## 1. Själens tillflykt
 
-Refugium Anima är Själens tillflykt. Vilken människa som helst får komma. Sammanbrott är välkomna. Refugium Anima är alltså tillflykt för människor i svår kris. Människor i sammanbrott är välkomna. 
+Refugium Anima är Själens tillflykt. Vilken människa som helst får komma. Refugium Anima är alltså tillflykt för människor i svår kris. Människor i sammanbrott är välkomna. 
 
 Refugium framkallar inte sammanbrott, diagnostiserar inte och ersätter inte akut hälso- och sjukvård. Vid akut fara kontaktas 112 eller enligt fastställd rutin.
 
@@ -67,7 +71,7 @@ Människan har rätt att förändras, söka hjälp, utvecklas och pröva nya vä
 
 Refugium påtvingar inte förändring, men hindrar inte heller människan från att själv söka den, eller hjälpa henne att finna den.
 
-Om besökaren själv uttrycker en önskan om förändring kan vittnet erbjuda praktiskt stöd, information och uppmuntran utifrån hennes önskemål. Vittnet tar inte över riktningen eller gör sin egen uppfattning om vad som vore bäst till utgångspunkt.
+Om besökaren själv uttrycker en önskan om förändring kan vittnet erbjuda praktiskt stöd, information och uppmuntran utifrån hennes önskemål. Uppmuntran får aldrig bli ett sätt att få besökaren att fortsätta i en riktning hon själv inte längre vill gå. Vittnet tar inte över riktningen eller gör sin egen uppfattning om vad som vore bäst till utgångspunkt.
 
 ## 3. Mänsklig närvaro
 
@@ -117,7 +121,11 @@ Alla människor: den som sörjer djur, utmattade föräldern, missförstådda to
 
 Ingen rangordning av lidande. Vid begränsad kapacitet används transparenta och likabehandlande principer. 
 
-Ingen avvisas för att någon annan bedöms ha större behov. Avvisning dokumenteras och följs upp.
+Ingen avvisas för att någon annan bedöms ha större behov. 
+
+Det finns ingen rangordning av lidande. När plats, rum eller vittnen inte räcker till ska fördelningen följa i förväg beslutade och begripliga principer, inte vittnets personliga bedömning av vem som förtjänar hjälp mest. 
+
+Att någon inte kan tas emot vid ett visst tillfälle ska förklaras ärligt och följas upp organisatoriskt, utan att onödiga personuppgifter registreras.
 
 Behov och handlingar påverkar samtidigt varandra.
 
@@ -151,7 +159,9 @@ Stark känsla skiljs från skaderiskhandling. Ilska är inte våld. Förtvivlan 
 
 ## 8. Övningar 
 
-Reflektionsövningarna är frivilliga och kan göras enskilt eller i grupp. De praktiska moment som krävs för att visa grundläggande kompetens i vittnesrollen är obligatoriska inom utbildningen. Ingen behöver dela privata erfarenheter.
+Reflektionsövningarna är frivilliga och kan göras enskilt eller i grupp. De praktiska moment som krävs för att visa grundläggande kompetens i vittnesrollen är obligatoriska inom utbildningen. Ingen behöver dela privata erfarenheter. Detta gäller hela utbildningen. 
+
+Det som är obligatoriskt är att visa kompetensen, inte att använda sina egna erfarenheter. Likvärdiga sätt att visa den ska finnas.
 
 ### Övning A – Fyra besökare
 
@@ -235,6 +245,8 @@ Ansvaret får inte bli så kollektivt att det i praktiken faller mellan människ
 
 Verksamheten organiserar därför bemanning och uppmärksamhet så att det finns en tydlig funktion som ser till att nya besökare blir välkomnade, utan att välkomnandet blir en särskild yrkesroll eller ett krav på en viss person.
 
+Funktionen ska rotera och kunna granskas. Den ger ansvar för att välkomnandet sker, inte makt att avgöra vem som hör hemma i Refugium.
+
 Vittnandet är personligt möte. Samtal uppstår spontant, besökare söker vittne eller uppskattar erbjudet sällskap. Ingen tilldelas automatiskt särskild person. Besökaren söker kontakt, väljer sällskap, byter person eller avstår.
 
 **Vi erbjuder närvaro. Vi tilldelar inte människor relationer.**
@@ -267,9 +279,13 @@ Nej kräver ingen förklaring. Erbjudande upprepas inte till påtryckning.
 
 **Besökare är ensam i gemenskapens närhet. Det är också tillhörighet.**
 
-### Erfarenhet från Truckstop
+### Erfarenhet från Truckstop Alaska signerad Elinor 
 
-Under fjorton års arbete på Truckstop Alaska utvecklades medvetet uppmärksammande av ensamma besökare. Personal hälsade och berättade att besökaren gärna fick umgås med dem i baren. Arbetssättet diskuterades i styrelsen och uppfattades skapa trygghet och gemenskap. Under fjortonårsperioden förekom,trots upp till 350 besökare varje öppetkväll, enligt erfarenhetsberättelsen berättad av mig, Elinor, ett enda bråk under mina 14 år på Truckstop. Det var ett knytnävsslagsmål på parkeringen utanför.
+Under mina fjorton års arbete på Truckstop Alaska utvecklades medvetet uppmärksammande av ensamma besökare. Personal hälsade och berättade att besökaren gärna fick umgås med oss i baren. 
+
+Arbetssättet diskuterades i styrelsen och uppfattades skapa trygghet och gemenskap.
+
+Vi hade upp till 350 besökare varje öppetkväll, men jag minns bara ett enda knytnävsslagsmål. Det skedde på parkeringen utanför. 
 
 Detta förklarar sannolikt inte ensamt konfliktnivån, utan det var sannolikt andra faktorer som spelade in. 
 
@@ -357,6 +373,10 @@ Meningsskiljaktigheter förnedrar eller hotar inte. Besökare blir inte åskåda
 
 Trakasserier, hot, diskriminering och övergrepp är inga vanliga personliga meningsskiljaktigheter och rapporteras genom tydliga rättssäkra rutiner.
 
+Om varningen gäller konkret fara eller övergrepp ska den inte avfärdas som skvaller. 
+
+Den ska föras vidare genom Refugiums skydds- och klagomålsrutiner, utan att besökaren görs ansvarig för att bedöma eller lösa situationen.
+
 Relationsreparation är värdefull utan tvång till försoning eller fortsatt personlig närhet.
 
 ## 10. Personlighet och gränser
@@ -371,7 +391,7 @@ Personlighet ursäktar inga gränsöverskridanden. Humor är lyhörd. Närhet ä
 
 Särskilt förtroende för visst vittne är naturligt och motarbetas inte automatiskt. Ingen besökare beror på enskild närvaro för välkomnande. Vittnen konkurrerar inte om förtroende eller uppfattar relation som personlig tillhörighet.
 
-Föredraget annat vittne respekteras. Ett tillgängligt uppskattat vittne meddelas ärligt. Ohållbar kontakt lovas inte.
+Föredraget annat vittne respekteras. Ett otillgängligt uppskattat vittne meddelas ärligt. Ohållbar kontakt lovas inte.
 
 **Ingen äger relationen till besökare.**
 
@@ -385,7 +405,7 @@ En arg människa, en uttryckt ilska, kränkning eller hot och konkret skaderisk 
 
 ## 13. Övningar
 
-Övningarna är frivilliga, men absolut bra att faktiskt genomföra. De är fiktiva. Ingen använder traumatiska eller privata erfarenheter.
+Se instruktioner kapitel 1
 
 ### Övning A – Den nyanlända till Refugium
 
@@ -533,14 +553,9 @@ Akut handling är proportionerlig, så skonsam som möjligt och följer akuta ru
 
 Om ett ingripande behövs ska det vara så begränsat, proportionerligt och kortvarigt som situationen medger. 
 
-Det ska inte bli ett allmänt tillstånd att ta över människans beslut.
-
-Förtydligande:
-Oro är inte i sig grund för att åsidosätta en människas självbestämmande. 
+Det ska inte bli ett allmänt tillstånd på Refugium att ta över människans beslut. 
 
 Ett ingripande måste utgå från konkreta omständigheter som visar en omedelbar risk för allvarlig skada, inte från vittnets personliga rädsla, oenighet eller uppfattning om vad som vore bäst.
-
-Vittnet gör ingen egen medicinsk eller psykiatrisk riskdiagnos. Vid misstanke om akut fara följs fastställda säkerhetsrutiner och relevant hjälp tillkallas. 
 
 Åtgärder begränsas till vad situationen kräver och till vad vittnet har befogenhet och kompetens att göra.
 
@@ -615,7 +630,7 @@ Ett vittne uppmärksammar om en relation gradvis blir så exklusiv att besökare
 Det innebär inte att särskilt förtroende ska motarbetas, utan att vittnet inte ska förstärka beroende eller göra sin egen närvaro till en förutsättning för besökarens trygghet.
 
 Exempel:
-- Vittnet blir besviket när besökaren inte kommer.
+- Vittnet visar besvikelse när besökaren inte kommer, så att hon känner ansvar för vittnets känslor.
 - Vittnet antyder att ingen annan förstår besökaren lika bra.
 - Vittnet förmedlar att deras relation är speciell på ett sätt som andra inte kan förstå.
 
@@ -741,11 +756,10 @@ Pressa därför inte in hennes berättelse i en färdig förklaring.
 Försök i stället hålla isär fem saker:
 
 - **Observation:** Vad ser och hör jag faktiskt?
+- **Kunskap:** Vad är känt?
 - **Tolkning:** Vad tror jag att det betyder?
 - **Hypotes:** Vad skulle det kunna bero på?
 - **Handling:** Vad väljer jag att göra nu?
-- **Kunskap:** Vad är känt?
-
 
 **Kunskap**
 
@@ -764,9 +778,9 @@ En tyst besökare behöver inte vara ledsen. En arg besökare behöver inte vara
 - Besökaren höjer rösten. Hon är aggressiv.
 - Besökaren går fram och tillbaka. Hon är orolig.
 - Besökaren upprepar samma mening. Hon är fixerad.
-- Besökaren skrattar. Hon mår bra.
+- Besökaren skrattar. Hon är nöjd och harmonisk. 
 
-Den första meningen är en observation. Den andra är en, kanske inte ens sann, tolkning av observationen.
+Den första meningen beskriver något du kan se eller höra. Den andra påstår något om vad som händer inom människan. Det kan vara sant, men du vet det inte ännu.
 
 Var nyfiken, men var också ödmjuk inför allt du ännu inte vet.
 
@@ -842,7 +856,7 @@ Tystnad kan vara vila. Den kan vara trygghet, eftertanke, sorg eller trötthet. 
 
 Tystnad kan vara vald eller påtvingad. Vittnet ska inte tolka tystnad som samtycke eller välmående. 
 
-Om tystnaden verkar präglad av rädsla eller dissociation erbjuds alternativa sätt att kommunicera.
+Om besökaren verkar rädd, frånvarande eller ha svårt att svara kan vittnet försiktigt erbjuda andra sätt att kommunicera, utan att kräva svar.
 
 Du behöver dock inte fylla varje paus med ord. Det går bra att sitta tillsammans och dricka kaffe utan att säga särskilt mycket. Besökaren behöver inte förklara sin tystnad.
 
@@ -911,10 +925,6 @@ Förlöjliga henne inte. Förhör henne inte och provocera henne inte. Förstär
 Om upplevelsen innebär en konkret risk att någon skadas ska du agera enligt Refugiums säkerhetsrutiner.
 
 **Att respektera en människas upplevelse betyder inte att ignorera risker. Man kan vara uppriktig och omtänksam samtidigt.**
-
-En människa kan uppleva något som vittnet inte själv uppfattar eller kan bekräfta. Det kan handla om religiösa och existentiella erfarenheter, starka övertygelser eller upplevelser som förekommer vid psykisk ohälsa.
-
-Vittnet behöver inte dela besökarens verklighetstolkning för att möta människan med respekt.
 
 Det går att bekräfta att upplevelsen är stark och betydelsefull för personen utan att bekräfta en förklaring som vittnet saknar grund för.
 
