@@ -6,6 +6,8 @@
 
 ***Besökarens tillhörighet är inte villkorad. Verksamhetens ansvar är däremot aldrig villkorslöst.***
 
+***Ingen vittnesperson får ensam definiera vad Refugiums värdegrund kräver i en situation. Etiska bedömningar ska kunna ifrågasättas, granskas och omprövas.***
+
 ---
 
 # Kapitel 1 – Vad är Refugium Anima?
@@ -239,9 +241,9 @@ Nej kräver ingen förklaring. Erbjudande upprepas inte till påtryckning.
 
 ### Erfarenhet från Truckstop
 
-Under fjorton års arbete på Truckstop Alaska utvecklades medvetet uppmärksammande av ensamma besökare. Personal hälsade och berättade att besökaren gärna fick umgås med dem i baren. Arbetssättet diskuterades i styrelsen och uppfattades skapa trygghet och gemenskap. Under fjortonårsperioden förekom, enligt erfarenhetsberättelsen, ett enda bråk.
+Under fjorton års arbete på Truckstop Alaska utvecklades medvetet uppmärksammande av ensamma besökare. Personal hälsade och berättade att besökaren gärna fick umgås med dem i baren. Arbetssättet diskuterades i styrelsen och uppfattades skapa trygghet och gemenskap. Under fjortonårsperioden förekom,trots upp till 350 besökare varje öppetkväll, enligt erfarenhetsberättelsen berättad av mig, Elinor, ett enda bråk under mina 14 år på Truckstop. Det var ett knytnävsslagsmål på parkeringen utanför. 
 
-Det är personlig erfarenhet, inte vetenskapligt belägg att välkomnandet ensamt orsakade låg konfliktnivå. Erfarenheten undersöker vad aktivt frivilligt välkomnande kan betyda.
+Det är min personliga erfarenhet, inte vetenskapligt belägg att välkomnandet ensamt orsakade låg konfliktnivå. Erfarenheten undersöker vad aktivt frivilligt välkomnande kan betyda.
 
 **Gemenskap uppstår inte alltid av sig själv. Ibland öppnar någon dörren och bjuder in. Den andra människan bestämmer om hon kommer.**
 
@@ -427,6 +429,8 @@ Vittnet möter med närvaro, respekt och omsorg. Det formar inte besökarens liv
 
 Vittnet delar stund, inte anspråk på berättelse eller framtid. Autonomi är rätt till egen vilja. Integritet är rätt till gränser, tankar, känslor, erfarenheter och privata livsdelar. Rättigheterna gäller besökare och vittnen.
 
+Autonomi betyder inte att klara sig själv. Autonomi betyder att människans vilja, integritet och inflytande tas på allvar.
+
 ## 1. Deltagare i eget liv
 
 I `DELTAGANDE.md` är människan deltagare i verkligheten och eget liv, aldrig objekt i annans berättelse – även vid stöd-, omsorgs-, sällskaps- eller tillflyktsbehov.
@@ -467,7 +471,15 @@ Nej förhandlas inte bort genom övertalning, upprepade frågor, skuldbeläggnin
 
 Konkret omedelbar risk för liv eller allvarlig skada kan kräva handling trots motsättning. Det är inget allmänt undantag för bestämmande över besökaren.
 
-Oro, oenighet, diagnoser, livsval och olämpligt uppfattade beslut är inte i sig omedelbar fara. Akut handling är proportionerlig, så skonsam som möjligt och följer akuta rutiner i kapitel 10 och 14.
+Oro, oenighet, diagnoser, livsval och olämpligt uppfattade beslut är inte i sig omedelbar fara. 
+
+En avvikande vilja, ett impopulärt beslut, ett ovanligt beteende eller en diagnos ger aldrig i sig rätt att åsidosätta självbestämmandet.
+
+Akut handling är proportionerlig, så skonsam som möjligt och följer akuta rutiner i kapitel 10 och 14.
+
+Om ett ingripande behövs ska det vara så begränsat, proportionerligt och kortvarigt som situationen medger. 
+
+Det ska inte bli ett allmänt tillstånd att ta över människans beslut.
 
 ## 5. Integritet före förståelse
 
@@ -481,6 +493,12 @@ Nyfikenhet, oro eller sammanhangsbehov blir aldrig informationskrav.
 
 **Människan behöver inte vara förstådd för att bli respekterad.**
 
+Vittnet har ingen generell rätt till besökarens privata berättelse. 
+
+Frågor ställs när de behövs för att förstå ett uttryckt önskemål, erbjuda relevant hjälp eller hantera konkret säkerhet. 
+
+Frågorna ska vara så begränsade som möjligt och besökaren ska så långt situationen tillåter få veta varför de ställs.
+
 ## 6. Inga påtvingade åsikter
 
 Refugium sprider inte vittnets värderingar, övertygelser eller levnadsuppfattningar. Oombedda råd ges inte och beslut styrs inte.
@@ -492,6 +510,8 @@ Lyssnande förbereder inte svar under annans tal, letar inte korrigerings-, unde
 **Lyssna mer. Tyck mindre.**
 
 Grimaser, demonstrativa suckar, himlande ögon, tonlägesförändringar och kroppsuttryck visar inte ogillande eller styr beslut. Dömande känns även utan ord. Egna känslor och åsikter är mänskliga; uttrycket i mötet ansvaras för.
+
+Vi ansvarar för hur vi bemöter andra, men vi ska inte göra normal mänsklig variation till ett moraliskt fel.
 
 **Fri vilja respekteras också genom att inte styra med subtila signaler.**
 
@@ -513,7 +533,9 @@ Vittnet har egen vilja, integritet, gränser och behov. Uppdraget är frivilligt
 
 > Jag vill gärna att du får någon som kan lyssna ordentligt. Just nu är jag inte rätt person för det här samtalet. Ska vi se om någon annan kan finnas här?
 
-Respekt och hänsyn visas. Besökaren känner sig inte avvisad, besvärlig eller ansvarig för vittnets känslor. Vid fortsatt samtals- eller sällskapsönskan hjälper vittnet om möjligt till trygg respektfull överlämning.
+Respekt och hänsyn visas. Besökaren ska inte känna sig avvisad, besvärlig eller ansvarig för vittnets känslor. 
+
+Vid fortsatt samtals- eller sällskapsönskan hjälper vittnet om möjligt till trygg respektfull överlämning.
 
 Nej till uppdrag är aldrig bestraffning, markering eller påtryckning. Besökaren avstår vittnets närvaro; vittnet avstår uppdraget.
 
@@ -521,13 +543,20 @@ Nej till uppdrag är aldrig bestraffning, markering eller påtryckning. Besökar
 
 ## 9. Relationer utan äganderätt
 
-Återkommande besökare kanske föredrar samma vittne, förtroende växer och vänskap, uppskattning och saknad känns. Det är inget problem. Relation blir aldrig anspråk.
+Återkommande besökare kanske föredrar samma vittne, förtroende växer och vänskap, uppskattning och saknad känns. Det är inget problem. Relation får aldrig bli anspråk.
+
+Exempel:
+- Vittnet blir besviket när besökaren inte kommer.
+- Vittnet antyder att ingen annan förstår besökaren lika bra.
+- Vittnet förmedlar att deras relation är speciell på ett sätt som andra inte kan förstå.
 
 Besökaren är inte skyldig att återkomma, träffa visst vittne, berätta hur det går, förklara uteblivande, visa tacksamhet, upprätthålla relation eller säga adjö vid vidaregång. Vittnet kräver ingen fortsatt relation eller särskild livsplats.
 
 Människor möts också på gatan, i området eller nästa nodmöte. Förändrad relation är inget dramatiskt avslut och förändras naturligt.
 
 **Omsorg är inte äganderätt. Förtroende är inte anspråk.**
+
+**Förtroende får aldrig användas som ett styrmedel.**
 
 ## 10. Inget projekt
 
@@ -628,6 +657,8 @@ Hon har sin egen verklighet. Den är formad av allt hon har varit med om, männi
 
 **Vi går inte in i en annan människas verklighet för att ta över den. Vi går in för att möta henne där hon befinner sig.**
 
+**Att möta en människas verklighet kräver inte att vittnet gör den till sin egen eller förstår den fullständigt.**
+
 ## 2. Verkligheten före modellen
 
 Varje beskrivning av verkligheten är en karta. Ingen karta är hela landskapet.
@@ -644,8 +675,29 @@ Försök i stället hålla isär fyra saker:
 - **Tolkning:** Vad tror jag att det betyder?
 - **Hypotes:** Vad skulle det kunna bero på?
 - **Handling:** Vad väljer jag att göra nu?
+- **Kunskap:** Vad är känt?
+
+
+**Kunskap**
+
+Det finns sådant som faktiskt är känt.
+Om en besökare säger "Jag har ont i benet" är det känt att hon uppger smärta. 
+
+Det är däremot inte känt vad smärtan beror på.
+
+Den skillnaden är viktig för att inte hamna i ett relativistiskt förhållningssätt där allt blir tolkning.
+
+Men tillbaka till tolkning och observation. 
 
 En tyst besökare behöver inte vara ledsen. En arg besökare behöver inte vara farlig. En människa som berättar samma sak om och om igen har inte nödvändigtvis fastnat.
+
+- Besökaren sitter ensam. Hon känner sig övergiven.
+- Besökaren höjer rösten. Hon är aggressiv.
+- Besökaren går fram och tillbaka. Hon är orolig.
+- Besökaren upprepar samma mening. Hon är fixerad.
+- Besökaren skrattar. Hon mår bra.
+
+Den första meningen är en observation. Den andra är en tolkning av observationen.
 
 Var nyfiken, men var också ödmjuk inför allt du ännu inte vet.
 
@@ -664,6 +716,10 @@ Om hon gråter kan du hämta näsdukar och erbjuda vatten. Det betyder inte att 
 **Du bestämmer inte när en annan människa har berättat färdigt.**
 
 Berättelsen behöver inte bli något annat än vad den är.
+
+**Vittnet avbryter inte för att styra berättelsens innehåll eller skynda fram ett resultat.** 
+
+**Samtal har samtidigt praktiska ramar, och vittnet får avsluta eller lämna över när det behövs.**
 
 ## 4. Följ med utan att styra
 
@@ -687,8 +743,12 @@ Du kan till exempel fråga:
 - Hur skulle det vara om du gjorde på ett annat sätt?
 - Vad är det som gör frågan svår?
 - Vad skulle du själv vilja?
+- Vill du att jag bara lyssnar, eller vill du fundera tillsammans?
+- Är det här något du vill prata vidare om?
+- Vad skulle du vilja att jag förstår?
+- Vill du höra hur jag tänker, eller vill du helst slippa mina synpunkter?
 
-Det är skillnad mellan att fråga ”Har du funderat på att göra som jag föreslår?” och ”Vilka möjligheter ser du själv?”
+Det är skillnad mellan att fråga ”Har du funderat på att göra som jag föreslår?” och ”Vilka öppningar ser du själv?”
 
 Den första frågan låtsas vara öppen, men pekar redan mot ditt svar. Den andra lämnar verkligen över tänkandet till besökaren.
 
@@ -707,6 +767,8 @@ Du behöver inte fylla varje paus med ord. Det går bra att sitta tillsammans oc
 ## 7. Var en människa
 
 Du är ingen samtalsmaskin. Du är ingen professionell rollfigur som måste låta på ett visst sätt.
+
+Ärlighet betyder inte att varje spontan reaktion måste uttryckas.Det är en färdighet att vara uppriktig och samtidigt ta ansvar för hur man uttrycker sig.
 
 Du får skratta. Du får bli berörd och överraskad. Du får visa intresse och vara nyfiken. Du får sakna ord, erkänna att du inte vet och ha din egen personlighet.
 
@@ -752,6 +814,12 @@ En möjlig formulering är:
 
 > Våra verkligheter ser inte helt lika ut just nu.
 
+Ett annat möjligt svar:
+"Det låter som en väldigt stark upplevelse. Hur känns det för dig just nu?"
+
+Eller:
+"Jag märker inte någon sådan kommunikation som du beskriver, men jag hör att det här känns verkligt och viktigt för dig."
+
 Sedan kan du fråga hur hon upplever det, hur det känns för henne, om hon vill berätta mer eller om hon hellre vill prata om något annat.
 
 Förlöjliga henne inte. Förhör henne inte och provocera henne inte. Förstärk inte heller föreställningar som du saknar grund för att bekräfta.
@@ -772,7 +840,7 @@ Om besökaren säger:
 
 kan du svara:
 
-> Oj, det var ju jag som missförstod dig helt! Jag ber så mycket om ursäkt för det. Vill du försöka förklara för mig igen eller vill du hellre få prata med ett annat vittne? Eller känner du att du helst vill ha en stund för dig själv först? Kan jag bjussa på en kopp kaffe eller te?
+> Oj, det var ju jag som missförstod dig helt! Jag ber så mycket om ursäkt. Du har rätt, jag missförstod dig. Förlåt. Vill du försöka förklara igen, eller vill du hellre lämna det?
 
 Du behöver inte försvara din tolkning. Gör inte besökaren ansvarig för att du missförstod. Ett enkelt erkännande och en ursäkt kan räcka långt.
 
