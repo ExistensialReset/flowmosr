@@ -10,6 +10,14 @@
 
 ---
 
+Refugium har inte rätt att betrakta sig självt som undantaget från den granskning som det kräver av andra.
+
+---
+
+En människas rätt att höra hemma i Refugium innebär inte en ovillkorlig rätt att inneha ett vittnesuppdrag. Men ett begränsat eller avslutat vittnesuppdrag får aldrig förvandlas till ett ifrågasättande av människans värde.
+
+---
+
 # Kapitel 1 – Vad är Refugium Anima?
 
 **Omskrivning – arbetsutkast 1, 25 december 2026**  
