@@ -4,6 +4,10 @@
 
 ---
 
+***Besökarens tillhörighet är inte villkorad. Verksamhetens ansvar är däremot aldrig villkorslöst.***
+
+---
+
 # Kapitel 1 – Vad är Refugium Anima?
 
 **Omskrivning – arbetsutkast 1, 25 december 2026**  
@@ -25,6 +29,8 @@ Efter kapitlet ska vittnet kunna förklara:
 
 Refugium Anima är Själens tillflykt. Vilken människa som helst får komma. Sammanbrott är välkomna.
 
+**Det är människan som är välkommen i sitt tillstånd, inte sammanbrottet som är ett mål eller något verksamheten ska försöka framkalla.**
+
 Människan kommer med orolig själ och kropp och är på något vis hemma i det. Hon behöver inte förklara varför hon mår dåligt, behöver inte bevisa lidande, har kanske ingen diagnos, visar ingen vilja att bli bättre, deltar inte i aktiviteter, visar ingen tacksamhet, är inte lugn eller samlad och följer ingen återhämtningsplan.
 
 **Människan lämnar inte sin kollaps för att tillhöra Refugium.**
@@ -42,6 +48,8 @@ Förändring tolkas inte automatiskt som Refugiums resultat. Lättnad är välko
 **Refugiums omsorg är erbjudande, inte behandling med förutbestämt resultat.**
 
 Inga återhämtningskrav betyder inte ignorerade farotecken eller avstående från erbjudande om professionell hjälp när den behövs.
+
+Refugium påtvingar inte förändring, men hindrar inte heller människan från att själv söka den. Vi ska såklart, om besökaren vill, hjälpa och uppmuntra förändring. 
 
 ## 3. Mänsklig närvaro
 
@@ -103,7 +111,9 @@ Det diagnostiserar inte, ordinerar inte behandling och ersätter inte hälso- oc
 
 Medicinsk nödsituation eller konkret fara för liv och hälsa ignoreras inte. Vid akut fara tillkallas nödvändig hjälp. Vid icke-akut oklart vårdbehov hjälper vittnet besökaren hitta rätt kontaktväg om hon önskar. Rutiner utgår från relevant sakkunskap.
 
-**Gränssättning avslutar inte omsorgen.** Otillgodosett behov tar inte respektfullt bemötande.
+**Gränssättning avslutar inte omsorgen.** 
+
+Att Refugium inte kan tillgodose ett behov förändrar aldrig människans rätt till respektfullt bemötande.
 
 ## 7. Vittnets första förståelse
 
