@@ -1617,7 +1617,15 @@ Praktisk aktivitet, till exempel baka tillsammans om kök, material och föruts�
 
 Samma besökare kan göra något olämpligt igen nästa vecka. Gräns utan uppföljning blir tandlös. Refugium skyddar mot hot, trakasserier, upprepade kränkningar och handlingar som gör platsen otrygg. 
 
-Samtidigt: 
+Ingen människa förlorar sitt människovärde eller sin mänskliga tillhörighet för att hon har gjort något skadligt.
+
+Refugium avvisar inte människor slentrianmässigt, för att de är svåra, avvikande, arga, sjuka eller i behov av mycket stöd.
+
+Tillfälliga eller mer långvariga begränsningar av fysisk tillgång kan i undantagsfall behövas för att skydda andra. 
+
+Sådana beslut grundas på konkreta handlingar och påvisbara risker, är proportionerliga och prövas regelbundet.
+
+En begränsning av tillgång är inte en dom över människans värde. Den får inte automatiskt innebära utestängning från hela Flow eller förlust av Baslinjens grundläggande garantier.
 
 - Ingen ska avvisas slentrianmässigt eller för att vara svår.
 - Tillfälliga skyddsåtgärder ska vara proportionerliga, motiverade och omprövas.
@@ -1635,7 +1643,9 @@ Tillfälligt lämnande eller tidsbegränsat besöksuppehåll kan behövas för a
 
 #### Tillfällig skyddsåtgärd
 
-Paus är inte straff eller permanent dom, utan konkret skydd. Bedömningen utgår från faktisk händelse, allvar, omedelbar risk och mindre ingripande alternativ. Ingen mekanisk regel om visst antal händelser. Allvarlig akut situation kan kräva omedelbar åtgärd; annat hanteras med samtal, stöd, gränser eller ändrad mötesorganisation.
+Paus är inte straff eller permanent dom, utan konkret skydd. Bedömningen utgår från faktisk händelse, allvar, omedelbar risk och mindre ingripande alternativ. Ingen mekanisk regel om visst antal händelser. 
+
+Allvarlig akut situation kan kräva omedelbar åtgärd; annat hanteras med samtal, stöd, gränser eller ändrad mötesorganisation.
 
 Om paus behövs ska den:
 
@@ -1657,6 +1667,12 @@ Utsatt person bär inget krav att förlåta, medverkar inte i försoning och tr�
 Återvändande besökare löser inte situationen ensam. 
 
 Refugium skapar förutsättningar för vistelse utan nya angrepp.
+
+Refugium ansvarar för att pröva möjligheten till återkomst och för att inte låta en tillfällig skyddsåtgärd övergå i en permanent begränsning av bekvämlighet eller glömska. 
+
+Återkomst innebär däremot inte att andra besökare måste utsättas för kontakt, försoning eller risk. 
+
+Om en begränsning behöver bestå ska skälen, omfattningen och möjligheten till omprövning vara tydliga.
 
 Om besökare inte kan identifieras efter anonymt besök kan tidigare paus vara svår att verkställa. Begränsningen erkänns öppet och används inte för krav på registrering eller identitetsuppgifter för alla.
 
@@ -1716,7 +1732,7 @@ Efteråt får vittnet kollegestöd, händelsen dokumenteras och den som uttalat 
 
 Besökare kommer med följeslagare som svarar på många frågor. Det är oklart om besökaren vill det eller själv komma till tals. Följeslagaren kan vara stöd, tolk eller trygghet – eller ta över. Vittnet antar ingendera.
 
-Tala direkt till besökaren. Uppmärksamma om hon försöker säga något utan utrymme. Erbjud enskilt samtal som naturligt välkomnande, inte misstanke. Fråga om hon vill prata enskilt eller med följeslagare och respektera svaret utan förklaring.
+Tala direkt till besökaren. Uppmärksamma om hon försöker säga något utan utrymme. Erbjud enskilt samtal som naturligt välkomnande, inte misstanke. Fråga om hon vill prata enskilt eller med följeslagare och respektera svaret utan förklaring. **Frågan får inte under några som helst omständigheter innebära fara för besökaren.** 
 
 Refugium bör ha gemensam välkomstrutin där den som kommer med annan erbjuds kort enskilt samtal, lika för alla och utan utpekande:
 
