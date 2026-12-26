@@ -67,13 +67,32 @@ Besökarens romantiska eller sexuella närmanden betyder inte automatiskt att ho
 
 **Besökarens känslor är inte ett brott mot reglerna. Vittnets ansvar för sin position kvarstår.**
 
+### Barn och unga
+Vittnesuppdraget innebär aldrig någon romantisk eller sexuell möjlighet gentemot barn eller unga besökare! 
+
+Ett avslutat uppdrag förändrar inte detta ansvar. Vittnet använder inte tidigare förtroende, beroende eller tillgång till privat information för att skapa en sådan relation.
+
+Barn och unga ska kunna fortsätta besöka Refugium utan att behöva hantera vuxnas romantiska eller sexuella intressen. 
+
+Eventuella gränsöverskridanden hanteras enligt barnskydds- och säkerhetsrutiner.
+
 ## 5. Privata relationer och uppdrag
 
-Nära vänner, släktingar och partners är inte vittnen åt varandra. Nära vänner är etablerad privat relation, till exempel regelbundet umgänge och privat telefonkontakt.
+Nära vänner, släktingar och partners är inte vittnen åt varandra. 
+
+En tidigare eller pågående privat relation kan innebära intressekonflikt eller beroende även när kontakten är sporadisk. 
+
+Bedömningen utgår från relationens faktiska betydelse, förväntningar, lojaliteter, privat information och möjlighet att agera självständigt. 
+
+Vittnesuppdraget skapar inte en privat kontaktväg vid sidan av Refugium. 
+
+Personliga meddelanden, privata telefonsamtal och sociala medier används inte för att utveckla eller upprätthålla en exklusiv vittnesrelation.
+
+Nödvändig praktisk kontakt sker genom verksamhetens tydliga kontaktvägar. Redan etablerade privata relationer hanteras som intressekonflikter. 
 
 Det är inget förbud mot att känna varandra eller ha privata relationer, utan gräns för lämpligt vittnesuppdrag.
 
-Utvecklas privat relation under Refugiumkontakt avslutar vittnet uppdraget. Besökarens tillgång och stöd påverkas inte. Vittnet berättar ärligt och respektfullt varför; besökaren undrar inte vad som hänt.
+Utvecklas privat relation under Refugiumkontakt avslutar vittnet uppdraget. Besökarens tillgång och stöd påverkas inte. Vittnet berättar ärligt och respektfullt varför; besökaren behöver inte ställa sig frågande.
 
 Besökaren väljer själv nytt vittne, tackar nej till förslag eller önskar annan. Vid önskemål medverkar Refugium till varsam överlämning.
 
@@ -87,7 +106,13 @@ Syftet är tydlig avgränsning och minskad risk för privat kontaktväg vid sida
 
 **Vittnesuppdraget utvecklas inte till privat kontaktväg vid sidan av Refugium.**
 
-## 7. Pengar, gåvor och ekonomi
+Observera att ett avslutat vittnesuppdrag innebär inte automatiskt att tidigare makt- eller beroendeförhållanden har upphört. 
+
+En eventuell privat relation måste bedömas utifrån den faktiska relationens historia, kvarvarande beroende, tillgång till privat information, besökarens möjlighet att säga nej och risken för att tillhörighet eller stöd påverkas.
+
+Ingen privat relation får utvecklas genom att vittnet skyndar på eller formellt avslutar uppdraget för att kringgå vittnesrollens gränser.
+
+## 7. Pengar och ekonomi mellan vittnen och besökare 
 
 Ekonomiska relationer skapar beroenden, förväntningar och maktobalanser. Privata ekonomiska överenskommelser mellan vittnen och besökare är förbjudna: privata lån, betalning av varandras privata utgifter, ekonomiska överenskommelser, att låna eller låta låna pengar och tjänster som skapar personliga skuldförhållanden. Det gäller även om båda säger sig vara överens.
 
@@ -95,11 +120,20 @@ Ekonomiska relationer skapar beroenden, förväntningar och maktobalanser. Priva
 
 Vid svår ekonomisk situation kan gruppen gemensamt organisera stöddag eller insamling. Bidrag går direkt till Refugiums egna kanaler: organisationens konto, Swish, bankgiro eller etablerad insamlingsplattform som GoFundMe. Ingen samlar in privat eller skapar egna ekonomiska mellanhavanden med besökare.
 
+En besökare som bidrar ekonomiskt får inga särskilda fördelar, företräde, insyn i andra besökares uppgifter eller större inflytande över beslut.
+
 **Att bidra ekonomiskt till Refugium innebär inte att äga Refugium.**
 
-### Små personliga gåvor
+### Gåvor 
+Vittnen tar inte emot pengar, presentkort, värdefulla föremål eller gåvor som rimligen kan uppfattas som ersättning, belöning eller försök att påverka relationen.
 
-Ekonomisk överenskommelse skiljs från liten personlig gåva. Besökare får ge sitt vittne högst **en present per kalenderår**, värd maximalt **150 kronor**. Detta är för att sätta ett ungefärligt värde nu när detta skrivs, årsskiftet 2026-2027. Det ska alltså inte vara något oöverstigligt dyrt, är tanken.
+En liten symbolisk eller egenhändigt skapad gåva kan tas emot när den inte skapar förväntningar eller särskilda fördelar. 
+
+Vid osäkerhet hanteras gåvan öppet enligt gemensam rutin, utan att besökaren förödmjukas.
+
+Gemensamma gåvor kan riktas till Refugium som helhet och tillhöra verksamheten, inte enskilt vittne.
+
+Ingen besökare förväntas ge något. Vittnen köper inte gåvor för att skapa personlig tacksamhet eller särskilda relationer.
 
 Vittnen uppmärksammar besökares och varandras födelsedagar med gratulation, sång, uppskattning och språkkunskaper. De behöver inte köpa presenter till besökare.
 
@@ -121,11 +155,13 @@ Makt kan gälla verksamhetens framtid, information, lokaler, resurser eller vems
 
 **Ingen enskild person äger Refugium Anima.**
 
-Att ha bidragit till tillkomsten innebär inte att äga framtiden. Initiativtagare och grundare, författare till utbildning eller grunddokument, idégivare, AI-system, majoriteter, finansiärer och personer med lokaler, nycklar eller resurser får ingen automatisk särskild beslutanderätt.
+Att ha bidragit till tillkomsten innebär inte att äga framtiden. Initiativtagare och grundare, författare till utbildning eller grunddokument, idégivare, AI-system, majoriteter, finansiärer och personer med lokaler, nycklar eller resurser får ingen fördel.
 
-### AI:s roll
+### AI i arbetet med utbildningen 
 
-AI kan bidra med idéer, formuleringar, analyser och kritik. AI har inget eget mänskligt mandat och ersätter inte mänskligt ansvar eller beslutsfattande. Viktiga AI-bidrag döljs inte när materialets framtagande redovisas. Slutligt ansvar för beslut, verksamhet och konsekvenser ligger hos människor med tydligt mandat.
+Arbetsutkastet är ett mänskligt redaktionellt arbete. AI har använts som stöd för analys, struktur, formulering och kritisk granskning. 
+
+AI är inte medförvaltare, beslutsfattare eller ansvarig för utbildningens innehåll. Slutligt redaktionellt ansvar och beslut ligger än sålänge hos mig, Elinor Frejd. Det går givetvis bra att kontakta mig för synpunkter eller diskussion,  elinor.frejd@proton.me 
 
 ### Pengar, nycklar och resurser
 
