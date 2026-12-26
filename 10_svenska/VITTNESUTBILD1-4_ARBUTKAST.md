@@ -29,7 +29,9 @@ Efter kapitlet ska vittnet kunna förklara:
 
 ## 1. Själens tillflykt
 
-Refugium Anima är Själens tillflykt. Vilken människa som helst får komma. Sammanbrott är välkomna.
+Refugium Anima är Själens tillflykt. Vilken människa som helst får komma. Sammanbrott är välkomna. Refugium Anima är alltså tillflykt för människor i svår kris. Människor i sammanbrott är välkomna. 
+
+Refugium framkallar inte sammanbrott, diagnostiserar inte och ersätter inte akut hälso- och sjukvård. Vid akut fara kontaktas 112 eller enligt fastställd rutin.
 
 **Det är människan som är välkommen i sitt tillstånd, inte sammanbrottet som är ett mål eller något verksamheten ska försöka framkalla.**
 
@@ -105,6 +107,10 @@ Alla människor: den som sörjer djur, utmattade föräldern, missförstådda to
 
 **Det finns ingen lidandehierarki.** Ingen visar större eller mer berättigat behov än annan.
 
+Ingen rangordning av lidande. Vid begränsad kapacitet används transparenta och likabehandlande principer. 
+
+Ingen avvisas för att någon annan bedöms ha större behov. Avvisning dokumenteras och följs upp.
+
 Behov och handlingar påverkar samtidigt varandra.
 
 **Alla människors värde är lika. Varje handling tillåts inte och varje behov tillgodoses inte alltid samtidigt.**
@@ -133,11 +139,9 @@ Stark känsla skiljs från skaderiskhandling. Ilska är inte våld. Förtvivlan 
 
 **Närvaro kräver respekt och omdöme.** Vittnet ingriper inte i onödan och använder inte autonomirespekt för att bortse från konkret fara. Autonomi är ett starkt värde, men den ger ingen rätt att ignorera en konkret, påvisbar fara för någon – varken sig själv eller andra.
 
-## 8. Övningar
+## 8. Övningar 
 
-Övningarna är frivilliga, men väldigt bra att faktiskt genomföra. 
-Såhär: Reflektionsövningarna är frivilliga och kan genomföras enskilt eller tillsammans med andra. De praktiska moment som krävs för att visa grundläggande kompetens i vittnesrollen genomförs däremot inom utbildningen. Ingen behöver dela privata erfarenheter för att visa sin förståelse.
-De är självklart fiktiva. 
+Reflektionsövningarna är frivilliga och kan göras enskilt eller i grupp. De praktiska moment som krävs för att visa grundläggande kompetens i vittnesrollen är obligatoriska inom utbildningen. Ingen behöver dela privata erfarenheter.
 
 ### Övning A – Fyra besökare
 
@@ -231,7 +235,7 @@ Varje besökare uppmärksammas och erbjuds personligt välkomnande.
 
 **Ingen gör sig synlig genom lidande för att bli sedd.**
 
-> Hej och välkommen! Jag heter Sara. Här finns kaffe, te och vatten. Du får gärna slå dig ner eller titta runt. Jag finns här om du vill ha hjälp med något.
+> Hej och välkommen! Jag heter xxx. Här finns kaffe, te och vatten. Du får gärna slå dig ner eller titta runt. Jag finns här om du vill ha hjälp med något.
 
 Det är erbjudande, inte förväntan. Besökaren svarar inte, berättar inte varför hon kommit och visar ingen uppskattning på krav. Önskan att inte tilltalas mer respekteras.
 
