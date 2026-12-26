@@ -1,3 +1,9 @@
+# Vittnesutbildningen – kapitel 13–15
+
+**Omskrivning, arbetsversion 26 december 2026**
+
+---
+
 # Kapitel 13 – Makt, ansvar och etik
 
 **Omskrivning – arbetsutkast 1, 25 december 2026**  
@@ -65,34 +71,37 @@ Vid ömsesidiga romantiska känslor avslutas vittnesrelationen innan eventuell p
 
 Besökarens romantiska eller sexuella närmanden betyder inte automatiskt att hon gjort fel. Vittnet sätter tydlig gräns och får stöd.
 
-**Besökarens känslor är inte ett brott mot reglerna. Vittnets ansvar för sin position kvarstår.**
-
 ### Barn och unga
-Vittnesuppdraget innebär aldrig någon romantisk eller sexuell möjlighet gentemot barn eller unga besökare! 
+
+Vittnesuppdraget innebär aldrig någon romantisk eller sexuell möjlighet gentemot barn eller unga besökare.
 
 Ett avslutat uppdrag förändrar inte detta ansvar. Vittnet använder inte tidigare förtroende, beroende eller tillgång till privat information för att skapa en sådan relation.
 
-Barn och unga ska kunna fortsätta besöka Refugium utan att behöva hantera vuxnas romantiska eller sexuella intressen. 
+Barn och unga ska kunna fortsätta besöka Refugium utan att behöva hantera vuxnas romantiska eller sexuella intressen.
 
 Eventuella gränsöverskridanden hanteras enligt barnskydds- och säkerhetsrutiner.
 
+**Besökarens känslor är inte ett brott mot reglerna. Vittnets ansvar för sin position kvarstår.**
+
 ## 5. Privata relationer och uppdrag
 
-Nära vänner, släktingar och partners är inte vittnen åt varandra. 
+Nära vänner, släktingar och partners är inte vittnen åt varandra.
 
-En tidigare eller pågående privat relation kan innebära intressekonflikt eller beroende även när kontakten är sporadisk. 
+En tidigare eller pågående privat relation kan innebära intressekonflikt eller beroende även när kontakten är sporadisk.
 
-Bedömningen utgår från relationens faktiska betydelse, förväntningar, lojaliteter, privat information och möjlighet att agera självständigt. 
+Bedömningen utgår från relationens faktiska betydelse, förväntningar, lojaliteter, privat information och möjlighet att agera självständigt.
 
-Vittnesuppdraget skapar inte en privat kontaktväg vid sidan av Refugium. 
+Vittnesuppdraget skapar inte en privat kontaktväg vid sidan av Refugium.
 
 Personliga meddelanden, privata telefonsamtal och sociala medier används inte för att utveckla eller upprätthålla en exklusiv vittnesrelation.
 
-Nödvändig praktisk kontakt sker genom verksamhetens tydliga kontaktvägar. Redan etablerade privata relationer hanteras som intressekonflikter. 
+Nödvändig praktisk kontakt sker genom verksamhetens tydliga kontaktvägar. Redan etablerade privata relationer hanteras som intressekonflikter.
+
+Det är inget förbud mot att känna varandra eller ha privata relationer, utan gräns för lämpligt vittnesuppdrag. Nära vänner är etablerad privat relation, till exempel regelbundet umgänge och privat telefonkontakt.
 
 Det är inget förbud mot att känna varandra eller ha privata relationer, utan gräns för lämpligt vittnesuppdrag.
 
-Utvecklas privat relation under Refugiumkontakt avslutar vittnet uppdraget. Besökarens tillgång och stöd påverkas inte. Vittnet berättar ärligt och respektfullt varför; besökaren behöver inte ställa sig frågande.
+Utvecklas privat relation under Refugiumkontakt avslutar vittnet uppdraget. Besökarens tillgång och stöd påverkas inte. Vittnet berättar ärligt och respektfullt varför; besökaren undrar inte vad som hänt.
 
 Besökaren väljer själv nytt vittne, tackar nej till förslag eller önskar annan. Vid önskemål medverkar Refugium till varsam överlämning.
 
@@ -106,13 +115,13 @@ Syftet är tydlig avgränsning och minskad risk för privat kontaktväg vid sida
 
 **Vittnesuppdraget utvecklas inte till privat kontaktväg vid sidan av Refugium.**
 
-Observera att ett avslutat vittnesuppdrag innebär inte automatiskt att tidigare makt- eller beroendeförhållanden har upphört. 
+Ett avslutat vittnesuppdrag innebär inte automatiskt att tidigare makt- eller beroendeförhållanden har upphört.
 
 En eventuell privat relation måste bedömas utifrån den faktiska relationens historia, kvarvarande beroende, tillgång till privat information, besökarens möjlighet att säga nej och risken för att tillhörighet eller stöd påverkas.
 
 Ingen privat relation får utvecklas genom att vittnet skyndar på eller formellt avslutar uppdraget för att kringgå vittnesrollens gränser.
 
-## 7. Pengar och ekonomi mellan vittnen och besökare 
+## 7. Pengar, gåvor och ekonomi
 
 Ekonomiska relationer skapar beroenden, förväntningar och maktobalanser. Privata ekonomiska överenskommelser mellan vittnen och besökare är förbjudna: privata lån, betalning av varandras privata utgifter, ekonomiska överenskommelser, att låna eller låta låna pengar och tjänster som skapar personliga skuldförhållanden. Det gäller även om båda säger sig vara överens.
 
@@ -120,14 +129,13 @@ Ekonomiska relationer skapar beroenden, förväntningar och maktobalanser. Priva
 
 Vid svår ekonomisk situation kan gruppen gemensamt organisera stöddag eller insamling. Bidrag går direkt till Refugiums egna kanaler: organisationens konto, Swish, bankgiro eller etablerad insamlingsplattform som GoFundMe. Ingen samlar in privat eller skapar egna ekonomiska mellanhavanden med besökare.
 
-En besökare som bidrar ekonomiskt får inga särskilda fördelar, företräde, insyn i andra besökares uppgifter eller större inflytande över beslut.
-
 **Att bidra ekonomiskt till Refugium innebär inte att äga Refugium.**
 
-### Gåvor 
+### Gåvor
+
 Vittnen tar inte emot pengar, presentkort, värdefulla föremål eller gåvor som rimligen kan uppfattas som ersättning, belöning eller försök att påverka relationen.
 
-En liten symbolisk eller egenhändigt skapad gåva kan tas emot när den inte skapar förväntningar eller särskilda fördelar. 
+En liten symbolisk eller egenhändigt skapad gåva kan tas emot när den inte skapar förväntningar eller särskilda fördelar. Som riktmärke gäller högst en present per kalenderår och högst **150 kronor** i värde. Beloppet är ungefärligt, angivet vid årsskiftet 2026–2027, och valt för att inte vara oöverstigligt dyrt.
 
 Vid osäkerhet hanteras gåvan öppet enligt gemensam rutin, utan att besökaren förödmjukas.
 
@@ -146,7 +154,8 @@ Kaffe och enklare mat finns i gemensamma köket, utan privata betalningssituatio
 Personlig information används inte efter eget tycke. Den hanteras varsamt enligt Refugiums sekretessprinciper.
 
 **Refugiums förtroendeprincip**
-Refugium behandlar personliga uppgifter med strikt återhållsamhet. 
+
+Refugium behandlar personliga uppgifter med strikt återhållsamhet.
 
 Ingen delar en besökares privata berättelse av nyfikenhet, för bekvämlighet eller som allmänt kollegialt samtalsmaterial.
 
@@ -164,13 +173,17 @@ Makt kan gälla verksamhetens framtid, information, lokaler, resurser eller vems
 
 **Ingen enskild person äger Refugium Anima.**
 
-Att ha bidragit till tillkomsten innebär inte att äga framtiden. Initiativtagare och grundare, författare till utbildning eller grunddokument, idégivare, AI-system, majoriteter, finansiärer och personer med lokaler, nycklar eller resurser får ingen fördel.
+### AI i arbetet med utbildningen
 
-### AI i arbetet med utbildningen 
+Arbetsutkastet är ett mänskligt redaktionellt arbete. AI har använts som stöd för analys, struktur, formulering och kritisk granskning.
 
-Arbetsutkastet är ett mänskligt redaktionellt arbete. AI har använts som stöd för analys, struktur, formulering och kritisk granskning. 
+AI är inte medförvaltare, beslutsfattare eller ansvarig för utbildningens innehåll. Slutligt redaktionellt ansvar och beslut ligger än så länge hos mig, Elinor Frejd. Det går givetvis bra att kontakta mig för synpunkter eller diskussion: elinor.frejd@proton.me
 
-AI är inte medförvaltare, beslutsfattare eller ansvarig för utbildningens innehåll. Slutligt redaktionellt ansvar och beslut ligger än sålänge hos mig, Elinor Frejd. Det går givetvis bra att kontakta mig för synpunkter eller diskussion,  elinor.frejd@proton.me 
+Att ha bidragit till tillkomsten innebär inte att äga framtiden. Initiativtagare och grundare, författare till utbildning eller grunddokument, idégivare, AI-system, majoriteter, finansiärer och personer med lokaler, nycklar eller resurser får ingen automatisk särskild beslutanderätt.
+
+### AI:s roll
+
+AI kan bidra med idéer, formuleringar, analyser och kritik. AI har inget eget mänskligt mandat och ersätter inte mänskligt ansvar eller beslutsfattande. Viktiga AI-bidrag döljs inte när materialets framtagande redovisas. Slutligt ansvar för beslut, verksamhet och konsekvenser ligger hos människor med tydligt mandat.
 
 ### Pengar, nycklar och resurser
 
@@ -358,17 +371,7 @@ Refugium verkar inom Flow. `GRÄNSER.md` och `BASLINJEN.md` gäller även här. 
 
 **Gränserna anger vad systemet aldrig får göra mot en människa. Baslinjen anger vad som ska garanteras.**
 
-Gränser skyddar individen mot att grupper, strukturer, beslutsformer eller teknik utvecklas till förtryck, tvång eller otillbörlig kontroll.
-
-Gränser är oföränderliga. Tillämpningen av dem kan däremot behöva undersökas när människor tolkar en situation olika.
-
-Ingen enskild person eller grupp får ensam göra sin tolkning till slutgiltig sanning. 
-
-Vid oenighet redovisas de faktiska omständigheterna, berörda perspektiv, relevanta gränser och skälen för den tillfälliga eller fortsatta åtgärden.
-
-En sådan prövning ändrar inte Gränser. Den undersöker hur de ska skydda människorna i den aktuella situationen.
-
-Refugium är del av Baslinjen, inte fristående verksamhet som väljer bort den.
+Gränser skyddar individen mot att grupper, strukturer, beslutsformer eller teknik utvecklas till förtryck, tvång eller otillbörlig kontroll. Refugium är del av Baslinjen, inte fristående verksamhet som väljer bort den.
 
 - Ingen förlorar tillhörighet eller människovärde för bristande prestation, lydnad eller deltagande.
 - Ingen tvingas underordna sig person eller grupp för Baslinjen.
@@ -379,7 +382,15 @@ Refugium är del av Baslinjen, inte fristående verksamhet som väljer bort den.
 
 Ingen person, vittnesgrupp, cirkel, nod eller annan beslutsform röstar bort, upphäver, kringgår eller skapar undantag från Gränser eller Baslinjen. Inte heller enhälligt beslut gör förbjudet tillåtet.
 
-Vid konflikt omprövas beslutet, strukturen eller rutinen – inte människans rätt till skydd.
+Gränser är oföränderliga. Tillämpningen av dem kan däremot behöva undersökas när människor tolkar en situation olika.
+
+Vid konflikt omprövas beslutet, strukturen eller rutinen – inte människans rätt till skydd. Tillämpningen av dem kan däremot behöva undersökas när människor tolkar en situation olika.
+
+Ingen enskild person eller grupp får ensam göra sin tolkning till slutgiltig sanning.
+
+Vid oenighet redovisas de faktiska omständigheterna, berörda perspektiv, relevanta gränser och skälen för den tillfälliga eller fortsatta åtgärden.
+
+En sådan prövning ändrar inte Gränser. Den undersöker hur de ska skydda människorna i den aktuella situationen.
 
 ### När resurserna inte räcker
 
@@ -387,7 +398,7 @@ Baslinjens garanti skapar inte praktiska resurser av sig själv. Pengar, lokaler
 
 Det löses inte genom tyst ändring av vad människor har rätt att förvänta sig. Kan Baslinjefunktion inte upprätthållas lyfts situationen som gemensamt ansvar: saknade resurser, påverkade människor och möjliga gemensamma lösningar görs synliga.
 
-Noden kan samordna stöd mellan cirklar, men lägger inte ansvar på cirkel utan förutsättningar att bära det.
+Nod kan samordna stöd mellan cirklar, men lägger inte ansvar på cirkel utan förutsättningar att bära det.
 
 **Ansvar utan resurser är inte ett fungerande ansvarssystem.**
 
@@ -409,9 +420,7 @@ Att lämna funktion tar inte värde, tillhörighet eller rätt att bidra annorlu
 
 ## 3. Informell makt och Fjärilsvinge
 
-Beslut fattas inte bara vid möten. Relationer, erfarenheter, popularitet, kunskap, personlighet och information påverkar. 
-
-Inflytande kan komma av omtyckthet, tillit, svårighet att säga emot, historikkunskap, teknik, nycklar eller rutinkännedom. Det behöver inte vara avsiktligt.
+Beslut fattas inte bara vid möten. Relationer, erfarenheter, popularitet, kunskap, personlighet och information påverkar. Inflytande kan komma av omtyckthet, tillit, svårighet att säga emot, historikkunskap, teknik, nycklar eller rutinkännedom. Det behöver inte vara avsiktligt.
 
 Andra kan anpassa sig utan uttrycklig begäran: undvika kritik för att inte göra populär person besviken, låta erfaren kollega bestämma gruppens fråga, avstå förändringsförslag eftersom någon alltid har sista ordet, låta information passera genom viss person eller tystna inför stark ställning.
 
@@ -423,21 +432,15 @@ Ingen behöver särskild vänskap, social ställning eller personlig relation f�
 
 Signalen är ingen anklagelse eller dom. Den som använder den behöver ingen färdig förklaring.
 
-Gruppen frågar vad som händer, vem som saknar utrymme, om någon känner press att hålla med eller dylikt.
+Gruppen frågar vad som händer, vem som saknar utrymme, om någon känner press att hålla med och om undersökning ersatts av följande.
 
-Fjärilsvinge tystar inte obekväma frågor och ersätter inte sakdiskussion. Efter undersökning hjälper mötesledare eller samordnare gruppen tillbaka till frågan, utan permanent avbrott eller indirekt anklagelse. 
-
-Signalen får användas med humor och självdistans; egna beteenden uppmärksammas utan förödmjukelse.
+Fjärilsvinge tystar inte obekväma frågor och ersätter inte sakdiskussion. Efter undersökning hjälper mötesledare eller samordnare gruppen tillbaka till frågan, utan permanent avbrott eller indirekt anklagelse. Signalen får användas med humor och självdistans; egna beteenden uppmärksammas utan förödmjukelse.
 
 Fjärilsvinge ger en kort paus för att undersöka gruppdynamiken. Pausen innebär inte att sakfrågan automatiskt avbryts eller att någon har rätt i sin tolkning.
 
-Gruppen undersöker **kort** vad som kan ha hänt, vilka som saknar utrymme och om någon håller tillbaka. 
+Gruppen undersöker **kort** vad som kan ha hänt, vilka som saknar utrymme och om någon håller tillbaka. Därefter återgår gruppen till sakfrågan, om inte en konkret risk kräver ytterligare åtgärd.
 
-Därefter återgår gruppen till sakfrågan, om inte en konkret risk kräver ytterligare åtgärd.
-
-Signalen får användas igen om nya omständigheter uppstår, men ska inte bli ett sätt att undvika oenighet eller hindra andra åsikter. 
-
-Fjärilsvinge får användas av alla vittnen, men ska inte användas mer än en gång per möte och inte av samma person vid upprepade möten om inte nya omständigheter tillkommit. Om signalen används ska mötesledaren kort dokumentera vad som undersöktes och vad gruppen kom fram till. Missbruk av signalen tas upp som en samarbetsfråga.
+Signalen får användas igen om nya omständigheter uppstår, men ska inte bli ett sätt att undvika oenighet eller hindra andra åsikter.
 
 ## 4. Att undersöka och dokumentera beslut
 
@@ -483,17 +486,9 @@ Representant har avgränsat uppdrag att förmedla erfarenheter, ståndpunkter oc
 
 Representanten känner uppdraget, förmedlar ståndpunkt korrekt, skiljer gruppens beslut från egna reflektioner, återför relevant information och är öppen med oklarheter. Sammanfattning blir inte personlig tolkning utan att det framgår.
 
-När gruppen inte har en gemensam ståndpunkt redovisar representanten oenigheten och de olika perspektiven. 
-
-Representanten hittar inte på en gemensam linje för att göra kommunikationen enklare.
-
-En minoritetsuppfattning får inte försvinna bara för att den är mindre omfattande eller mindre populär.
-
 Ingen går genom särskild representant för information eller förslag.
 
-**Representation är funktion, inte status.** 
-
-Representanten blir ingen permanent mellanhand som kontrollerar gruppens kunskap.
+**Representation är funktion, inte status.** Representanten blir ingen permanent mellanhand som kontrollerar gruppens kunskap.
 
 ## 7. Invändning, reservation och omprövning
 
@@ -511,19 +506,17 @@ Den som begär beskriver vad som undersöks, men bevisar inte i förväg att bes
 
 ### Lokal broms
 
-Vid konkret risk att besökare skadas eller rimliga skäl att Gränser överträds får och ska vittne ingripa. Varje vittne avbryter eller pausar tillfälligt pågående handling för att skydda besökare eller förhindra möjligt övertramp. Inget förhandsgodkännande krävs.
+Vid konkret risk att besökare skadas eller rimliga skäl att Gränserna överträds får och ska vittne ingripa. Varje vittne avbryter eller pausar tillfälligt pågående handling för att skydda besökare eller förhindra möjligt övertramp. Inget förhandsgodkännande krävs.
 
 Det är skyddande paus, inte permanent veto eller övertagande av mandat. Ingripandet står i proportion till risken och undersöks därefter enligt relevanta regler.
 
 Att stoppa pågående handling skiljs från omprövning av fattat beslut. Invändning blockerar inte permanent utan sakliga skäl; grupp fortsätter inte handling bara för att den röstat.
 
-Lokal broms får alltså användas när en konkret handling pågår eller är nära förestående och det finns rimliga skäl att tro att den kan skada en människa eller överskrida Gränser.
+Lokal broms får användas när en konkret handling pågår eller är nära förestående och det finns rimliga skäl att tro att den kan skada en människa eller överskrida Gränser.
 
-Den innebär att just den berörda handlingen pausas tillfälligt. 
+Den innebär att just den berörda handlingen pausas tillfälligt. Den innebär inte automatiskt att en person är skyldig, att ett mandat upphör eller att en annan beslutsordning tar över.
 
-Den innebär inte automatiskt att en person är skyldig, att ett mandat upphör eller att en annan beslutsordning tar över.
-
-Skälet till pausen redovisas så snart situationen tillåter. En annan person eller funktion än den som initierade pausen medverkar till uppföljningen. 
+Skälet till pausen redovisas så snart situationen tillåter. En annan person eller funktion än den som initierade pausen medverkar till uppföljningen.
 
 Pausen avslutas när den konkreta risken har hanterats eller när det finns en tydlig grund för fortsatt skyddsåtgärd.
 
@@ -559,13 +552,11 @@ Två vittnen ansvarar för praktisk ekonomihantering under en månad; därefter 
 
 De hanterar beslutade betalningar, dokumenterar inkomster och utgifter, sparar och redovisar kvitton, håller aktuell information om medel och överlämnar vid månadens slut. De bestämmer inte själva större prioriteringar.
 
-Ekonomisk insyn är gemensam. Behörighet att genomföra betalningar är däremot begränsad till de personer som har ett aktuellt mandat.
+Ekonomisk information är begriplig och tillgänglig för alla vittnen. Ekonomisk insyn är gemensam. Behörighet att genomföra betalningar är däremot begränsad till de personer som har ett aktuellt mandat.
 
-Alla vittnen kan ta del av begriplig redovisning och relevanta underlag. 
+Alla vittnen kan ta del av begriplig redovisning och relevanta underlag. Ingen behöver be en särskild person om lov för att förstå hur verksamhetens ekonomi ser ut.
 
-Ingen behöver be en särskild person om lov för att förstå hur verksamhetens ekonomi ser ut.
-
-Betalningsbehörighet, dubbel kontroll, kvittohantering och överlämning regleras separat. 
+Betalningsbehörighet, dubbel kontroll, kvittohantering och överlämning regleras separat.
 
 Ingen person får ensam kontroll över både beslut, genomförande och granskning av större ekonomiska transaktioner.
 
@@ -573,7 +564,7 @@ Vid månatlig gemensam träff redovisas ekonomin automatiskt; ingen ber särskil
 
 Öppen redovisning räcker inte ensam. Rutiner anger betalningsbehörighet, utgiftsbeslut, kvitton och underlag, överlämning, avvikelser och oklarheter. Dubbel kontroll vid vissa betalningar utformas för insyn utan permanent ekonomisk maktposition.
 
-Även små utgifter spelar roll vid ansträngd ekonomi, men vittnen frågar inte särskild person om lov för varje obetydlig praktisk sak. Rutinen balanserar handlingsutrymme, gemensamt ansvar och kontroll.
+Mindre inköp utan föregående gemensamt beslut är ännu inte slutligt bestämda. Även små utgifter spelar roll vid ansträngd ekonomi, men vittnen frågar inte särskild person om lov för varje obetydlig praktisk sak. Rutinen balanserar handlingsutrymme, gemensamt ansvar och kontroll.
 
 Besökare känner ingen skuld eller tacksamhetsskuld för Refugium, betalar inte tillbaka, bidrar inte ekonomiskt eller lovar framtida arbete för Baslinjen. Privata ekonomiska relationer mellan vittnen och besökare är inte tillåtna enligt kapitel 13. Ekonomisk situation påverkar inte tillgång.
 
@@ -591,11 +582,11 @@ Syftet är sakliga beslut utan misstanke att personliga intressen styr.
 
 Vid akut hot mot liv, hälsa eller säkerhet ageras före vanlig beslutsprocess. Närvarande vittnen fattar omedelbara beslut för att skydda människor: avbryta farlig situation, hjälpa bort från risk, tillkalla ambulans eller akut hjälp, ringa **112** eller **1177** när situationen kräver det och inte lämna person ensam vid konkret risk.
 
-Vid konkret och allvarlig risk för omedelbar skada lämnar vittnet inte personen utan att först säkerställa att en fungerande hjälp- eller skyddskedja tar över. 
+Vid konkret och allvarlig risk för omedelbar skada lämnar vittnet inte personen utan att först säkerställa att en fungerande hjälp- eller skyddskedja tar över.
 
 Personens önskemål om avstånd och integritet respekteras så långt säkerheten tillåter. Vittnet tillkallar relevant akut hjälp och agerar inom sin kompetens.
 
-**Vid nödsituation där omedelbar hjälp behövs rings 112.** 
+**Vid nödsituation där omedelbar hjälp behövs rings 112.**
 
 Vid sjukvårdsfrågor som inte kräver omedelbar räddningsinsats kan 1177 kontaktas för rådgivning.
 
@@ -719,7 +710,7 @@ Vid konkret misstanke om att ett vittne har skadat, hotat eller förödmjukat en
 
 Åtgärden innebär inte att skuld är fastställd. Den ska vara så begränsad som skyddsbehovet medger, följas upp skyndsamt och prövas av den funktion som har mandat enligt kapitel 11.
 
-Om bredare begränsning av vittnesuppdraget behövs ska skälen, omfattningen, tidsramen och möjligheten till omprövning dokumenteras. 
+Om bredare begränsning av vittnesuppdraget behövs ska skälen, omfattningen, tidsramen och möjligheten till omprövning dokumenteras.
 
 Den berörda får information om vad saken gäller och möjlighet att lämna sin version, utan att besökarens skyddade uppgifter sprids mer än nödvändigt.
 
@@ -961,7 +952,7 @@ Tillräckliga vändutrymmen, korta lättorienterade korridorer, inga onödiga ni
 
 **Det viktiga är inte siffra på papper, utan att utrymmen fungerar för människor och hjälpmedel som använder dem.**
 
-Mått, tekniska krav och standarder är nödvändiga utgångspunkter, men de ersätter inte praktisk prövning. 
+Mått, tekniska krav och standarder är nödvändiga utgångspunkter, men de ersätter inte praktisk prövning.
 
 Utrymmen ska både uppfylla tillämpliga krav och fungera för de människor och hjälpmedel som faktiskt använder dem.
 
@@ -969,15 +960,17 @@ Utrymmen ska både uppfylla tillämpliga krav och fungera för de människor och
 
 Sittplatser finns i olika höjder och utformningar.
 
-**Rullstolen är också sittplats.** Ingen flyttar till vanlig stol för att passa in. Rullstolsplatser integreras naturligt i gemensamma utrymmen. Bord är så långt möjligt höj- och sänkbara med utrymme för knän, fötter och armstöd. Material, föremål och hjälpmedel är anpassade för ändamålet. 
+**Rullstolen är också sittplats.** Ingen flyttar till vanlig stol för att passa in. Rullstolsplatser integreras naturligt i gemensamma utrymmen. Bord är så långt möjligt höj- och sänkbara med utrymme för knän, fötter och armstöd. Material, föremål och eluttag nås från sittposition.
 
-Refugium kan erbjuda lånehjälpmedel när lämplig utrustning, kontroll och ansvarig hantering finns. 
+Grundläggande lånehjälpmedel kan omfatta manuella rullstolar i olika storlekar, rollatorer, käppar, fyrpunktskäppar, kryckor, armbågskryckor och reservdoppskor. De kontrolleras regelbundet, hålls rena och hela; bromsar, hjul och handtag fungerar.
 
-Hjälpmedel ska vara hela, säkra, rena och lämpliga för den som använder dem. 
+Refugium kan erbjuda lånehjälpmedel när lämplig utrustning, kontroll och ansvarig hantering finns.
 
-Besökaren ska kunna tacka nej och använda sitt eget hjälpmedel. 
+Hjälpmedel ska vara hela, säkra, rena och lämpliga för den som använder dem.
 
-Vittnen improviserar inte inställningar eller förflyttningar som kräver särskild kompetens. 
+Besökaren ska kunna tacka nej och använda sitt eget hjälpmedel.
+
+Vittnen improviserar inte inställningar eller förflyttningar som kräver särskild kompetens.
 
 Förvaring och laddning för elrullstolar och minicrossrar är lämplig, säker och blockerar inte gång- eller utrymningsvägar. Brandsäkerhet och hjälpmedlens behov styr utformningen.
 
@@ -993,7 +986,7 @@ Vid praktisk hjälp frågar vittnet först och inväntar svar.
 
 ## 6. Hygien, vila och återhämtning
 
-Önskvärt, för att olika människor behöver olika, väl tilltaget tillgängligt hygienutrymme har generösa ytor och olika förflyttningsformer: tillgängligt handfat, spegel från sittande position, fällbara stödhandtag vid toalett, dusch, duschstol, duschbrits, höj- och sänkbar hygienbänk för vuxna, takmonterad personlyft och utrymme för förflyttningshjälpmedel.
+Tillgängligt hygienutrymme har generösa ytor och olika förflyttningsformer: tillgängligt handfat, spegel från sittande position, fällbara stödhandtag vid toalett, dusch, duschstol, duschbrits, höj- och sänkbar hygienbänk för vuxna, takmonterad personlyft och utrymme för förflyttningshjälpmedel.
 
 Alla har inte samma kroppsstorlek eller förflyttningsförmåga. Rena handdukar och hygienprodukter finns, inklusive parfymfria alternativ.
 
@@ -1005,13 +998,13 @@ Varje hygienutrymme har lättåtkomligt nödlarm nåbart från toalett, dusch, a
 
 Larmknapp räcker inte om ingen tar emot signalen. Den når vittnen som agerar. Funktion kontrolleras regelbundet med enkel felupptäcktsrutin.
 
-Varje nödlarm har en definierad mottagare och en fungerande åtgärdskedja. Larmet testas regelbundet och testresultat dokumenteras. 
+Varje nödlarm har en definierad mottagare och en fungerande åtgärdskedja. Larmet testas regelbundet och testresultat dokumenteras.
 
 Fel leder till omedelbar åtgärd eller att utrymmet tas ur bruk tills säker funktion återställts.
 
-Nödåtkomst får endast användas vid konkret säkerhets- eller livräddningsbehov enligt särskild rutin. 
+Nödåtkomst får endast användas vid konkret säkerhets- eller livräddningsbehov enligt särskild rutin.
 
-Den som öppnar ett låst utrymme utan besökarens samtycke dokumenterar skälet och åtgärden. 
+Den som öppnar ett låst utrymme utan besökarens samtycke dokumenterar skälet och åtgärden.
 
 Nödåtkomst används aldrig för rutinmässig tillsyn eller kontroll av besökarens närvaro.
 
@@ -1023,7 +1016,7 @@ Låsning skyddar integritet i vardagen. Säker nödåtkomst med nyckel eller mot
 
 Vilorum är inget sjukrum och kräver ingen sjukdom eller särskilda behov. Alla lägger sig och vilar utan förklaring, kommer och går fritt, lämnar Refugium och återvänder senare.
 
-Vilrummet innebär inte att Refugium erbjuder vård, medicinsk övervakning eller personlig omvårdnad. 
+Vilrummet innebär inte att Refugium erbjuder vård, medicinsk övervakning eller personlig omvårdnad.
 
 Sådana behov hanteras av besökaren själv eller av dennes ordinarie stödpersoner, om inte en särskild kompetent insats har organiserats.
 
@@ -1113,11 +1106,11 @@ Besökaren lämnar ingen diagnos eller registreras för vistelse. Frivillig prak
 
 ### Ansvar vid utrymning
 
-Utrymningsorganisationen prövas mot byggnadens faktiska konstruktion och de hjälpmedel som besökarna kan använda. 
+Utrymningsorganisationen prövas mot byggnadens faktiska konstruktion och de hjälpmedel som besökarna kan använda.
 
 Den ska beskriva hur människor som inte kan utrymma självständigt får hjälp, vilka säkra alternativ som finns, vem som ansvarar och hur kvarvarande hjälpbehov kommuniceras.
 
-Ingen förutsätts kunna bäras manuellt eller flyttas utan lämplig utrustning och kompetens. 
+Ingen förutsätts kunna bäras manuellt eller flyttas utan lämplig utrustning och kompetens.
 
 Utrymningslösningen granskas och övas praktiskt med sakkunnig hjälp.
 
@@ -1169,4 +1162,3 @@ Du hör hemma här. Precis som du är.
 **LIVET → BASLINJEN → MÄNSKLIG SUVERÄNITET.**
 
 ---
-
