@@ -329,6 +329,12 @@ Privata erfarenheter redovisas inte. Kollega säger ”Jag klarar inte det här 
 
 Efter svåra möten pratar vittnen med integritetsrespekt. Personliga berättelser blir inget allmänt samtalsmaterial.
 
+Rätten att avstå från vittnesuppdrag är inte rätten att lämna över en pågående risksituation utan att säkerställa att någon annan tar ansvar.
+
+Det betyder inte att vittnet måste stanna tills situationen är löst.
+
+**Det betyder att avlösning måste vara verklig och organiserad.**
+
 ## 8. När verktyg inte räcker
 
 Vittnen är medmänniskor, inte behandlare. Stark känsla betyder inte automatiskt sjukdom eller fara, men mer stöd krävs ibland.
